@@ -9,13 +9,13 @@ Donations will help keep releases being delivered regularly, and will also be us
 
 #  User Pages 
 
-*   Sample code: [ [[JGraphT:DependencyDemo]([JGraphT:HelloWorld]])], [ [[JGraphT:DirectedGraphDemo]([JGraphT:LabeledEdges]])]
-*   How are you using JGraphT? Tell the world at [[JGraphT:ProjectsUsingJGraphT]].
-*   ''Important'': Correct use of [[JGraphT:EqualsAndHashCode]] for vertex/edge objects
-*   The philosophy behind the structure of JGraphT: [[JGraphT:ClassCollaborationPatterns]]
-*   [[JGraphT:RelatedProjects]]
+*   Sample code: [DependencyDemo](DependencyDemo), [HelloWorld](HelloWorld), [DirectedGraphDemo](DirectedGraphDemo),   [LabeledEdges](LabeledEdges)
+*   How are you using JGraphT? Tell the world at [ProjectsUsingJGraphT](ProjectsUsingJGraphT).
+*   **Important**: Correct use of [EqualsAndHashCode](EqualsAndHashCode) for vertex/edge objects
+*   The philosophy behind the structure of JGraphT: [ClassCollaborationPatterns](ClassCollaborationPatterns)
+*   [RelatedProjects](RelatedProjects)
 
 #  Developer Pages 
 
-*   [[JGraphT:ContributorGuidelines]]
-*   [[JGraphT:LowHangingFruit]]
+*   [ContributorGuidelines](ContributorGuidelines)
+*   [LowHangingFruit](LowHangingFruit)
