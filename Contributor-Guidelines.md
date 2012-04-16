@@ -1,5 +1,4 @@
-
-## Checkin Rules== 
+## Checkin Rules ##
 
 The default ant target "all" must run through with no errors and no warnings. We don't care whether the build seems to work from your IDE; ant is the final criterion for a good checkin. This target will build all library code and tests, run through all tests, run javadoc, and build an archive. Unfortunately, there is no way to get ant to stop on warnings for javac and javadoc, so please scan the ant output carefully. (If you know of a way to fix this, please contribute a buildfile change.)
 
@@ -8,7 +7,7 @@ The ant build is set up to turn on all lint warnings for most packages; for lega
 
 All code submitted needs to be accompanied by working JUnit tests which cover its functionality.
 
-## Coding Conventions== 
+## Coding Conventions ##
 
 In general, JGraphT follows the [coding conventions set by The Eigenbase Project](http://www.luciddb.org/wiki/CodingConventions). Specific refinements include project file headers; please follow the pattern set by existing source files. Also, be sure to preserve existing authorship attribution, and give due credit to all contributors and external sources. And set your editor to use spaces only, never tabs.
 
