@@ -7,6 +7,6 @@ Here are some projects which are easy to get started with, have been frequently 
 
 Already done:
 
-*   Write an EdgeReversedGraph which provides an edge-reversed view of an underlying DirectedGraph. Done by JVS 17-Sept-2006, included in [[JGraphT:Release0.7.1]].
-*   Write an UnweightedGraphView which hides the weights of an underlying WeightedGraph, giving all of the edges uniform weight instead. Done by Lucas Scharenbroich, to be released in 0.7.2.
-*   Write a WeightedGraphView which applies a Map<E,Double> to an unweighted graph; the map superimposes the edge weights on top, creating a WeightedGraph. Done by Lucas Scharenbroich, to be released in 0.7.2.
+*   Write an EdgeReversedGraph which provides an edge-reversed view of an underlying DirectedGraph. Done by JVS 17-Sept-2006, included in 0.7.1.
+*   Write an UnweightedGraphView which hides the weights of an underlying WeightedGraph, giving all of the edges uniform weight instead. Done by Lucas Scharenbroich, included in 0.7.2.
+*   Write a WeightedGraphView which applies a Map<E,Double> to an unweighted graph; the map superimposes the edge weights on top, creating a WeightedGraph. Done by Lucas Scharenbroich, included in 0.7.2.
