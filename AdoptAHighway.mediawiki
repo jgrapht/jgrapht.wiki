@@ -1,7 +1,68 @@
 = JGraphT Needs You =
 
-JGraphT is an open source library of graph-theoretic data structures and algorithms.  This generic functionality is commonly needed, yet it is entirely missing from the basic Java Collections framework; as a result, JGraphT has become a dependency for quite a few applications, as well as other libraries.  Try a Google search for phrases such as "JGraphT bioinformatics", "JGraphT SPARQL", "JGraphT chemistry", or "JGraphT routing".  It has been used in a number of university projects and classes, and shows up as a standard reference in books on Java programming.  Also check out the the [http://www.ohloh.net/p/jgrapht Ohloh analysis] of the project, as well as [https://sourceforge.net/projects/jgrapht/reviews/ reviews on sourceforge], where it has been downloaded over 100,000 times (recent averages over 3000 times per month).
+[http://www.jgrapht.org JGraphT] is an open source library of graph-theoretic data structures and algorithms.  This generic functionality is commonly needed, yet it is entirely missing from the basic Java Collections framework; as a result, JGraphT has become a dependency for quite a few applications, as well as other libraries.  Try a Google search for phrases such as "JGraphT bioinformatics", "JGraphT SPARQL", "JGraphT chemistry", or "JGraphT routing".  It has been used in a number of university projects and classes, and shows up as a standard reference in books on Java programming.  Also check out the the [http://www.ohloh.net/p/jgrapht Ohloh analysis] of the project, as well as [https://sourceforge.net/projects/jgrapht/reviews/ reviews on sourceforge], where it has been downloaded over 100,000 times (with recent averages over 3000 times per month).
 
 The project was orginally started by Barak Naveh in 2003, and has had many contributors over its history.  It is currently maintained on a minimalist basis by John Sichi, with no one else available for reviewing ongoing contributions and bug reports.  Frequent requests for important infrastructure improvements such as Maven artifact upload have gone unfulfilled for years.
 
 It's a shame that a project with such consistent organic growth and adoption is getting so little love on the maintenance side.  In the spirit of "Adopt A Highway" programs used for collective maintenance of public infrastructure, this wiki page is an invitation for you to get involved with keeping JGraphT available as a useful resource for everyone to share.
+
+= How Can You Help? =
+
+* Be a slacktivist:  click the Like button for [https://www.facebook.com/jgrapht.adopt.a.highway this Facebook Page]!  You'll feel warm and fuzzy, and maybe one of your techie friends who happens to have used JGraphT will see it in your feed.
+* Be a volunteer:  adopt one of the initiatives below and get your name in lights next to it, then drive it to successful completion.  To get started, email [mailto:perfecthash@users.sourceforge.net John Sichi]
+
+(There's also a [https://sourceforge.net/project/project_donations.php?group_id=86459 Sourceforge donation page], but money isn't really the problem here.)
+
+= Initiative List =
+
+Below are some of the initiatives you can get involved with.  Feel free to make additional suggestions.
+
+== Maven Build ==
+
+Convert build from ant to Maven since it's only a matter of time before everyone drinks the Koolaid.
+
+<b>Owner</b>:  Andreas Schnaiter
+
+== Maven Artifact Publication ==
+
+Get the latest JGraphT releases published, and set up automation to make it easy for future releases.  This is the top request outstanding from people developing against JGraphT.  If you're really feeling ambitious, volunteer to become release manager for future releases.
+
+<b>Owner</b>:  Owen Jacobson
+
+== Github Move ==
+
+Move the source code from Sourceforge svn to github.  This will make it easier to review and accept new changes, and will also help drag JGraphT kicking and screaming into the Century of the Fruitbat.  This involves updating existing release procedures to become git-based.
+
+<b>Owners</b>:  Andreas Schnaiter, Owen Jacobson, John Sichi, Oliver Schrenk
+
+== Issues Cleanup ==
+
+Review all of the existing issues in the Sourceforge tracker; close ones that are no longer applicable; get the rest onto a new prioritized roadmap wiki page; and help find people who can resolve them.
+
+If undertaken as part of Github Move, also transfer remaining issues to Github issue tracking and turn off the Sourceforge tracker.
+
+<b>Owner</b>:  YOUR NAME HERE
+
+== Committership ==
+
+Help fix bugs, implement new features, and improve code/documentation quality.
+
+<b>Owner</b>:  YOUR NAME HERE
+
+== Continuous Integration ==  
+
+Set up a public Jenkins instance to keep the build and tests healthy (currently this is a manual responsibility for committers).
+
+<b>Owner</b>:  YOUR NAME HERE
+
+== Relicensing ==
+
+Currently, we're only able to release the software as LGPL because the copyright ownership is fragmented across myriad contributors.  Many people have asked if we could use a friendlier license such as the Apache Software License.  If you want to take on this one, it's a big job, making an exhaustive effort to obtain approval from all past contributors (as well as getting consensus on what additional licenses are desired).
+ 
+<b>Owner</b>:  YOUR NAME HERE
+
+== Administrator Usurpation ==
+
+The current project administrator is going to die one day, so it would be good if someone else takes over before then.
+
+<b>Owner</b>:  YOUR NAME HERE
