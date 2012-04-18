@@ -5,10 +5,10 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
 *   Sample code: [[DependencyDemo]], [[HelloWorld]], [[DirectedGraphDemo]], [[LabeledEdges]]
 *   How are you using JGraphT? Tell the world at [[ProjectsUsingJGraphT]].
 *   **Important**: Correct use of [[EqualsAndHashCode]] for vertex/edge objects
-*   The philosophy behind the structure of JGraphT: [[Class-Collaboration-Patterns]]
+*   The philosophy behind the structure of JGraphT: [[Class Collaboration|Class-Collaboration-Patterns]]
 *   [[RelatedProjects]]
 
 #  Developer Pages 
 
-*   [[Contributor-Guidelines]]
+*   [[Contributor Guidelines|Contributor-Guidelines]]
 *   [[LowHangingFruit]]
