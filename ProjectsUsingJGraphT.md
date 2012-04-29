@@ -8,3 +8,4 @@ Here are some projects which use JGraphT (add yours here):
 - [Ontology example](http://sujitpal.blogspot.com/2008/05/modeling-ontology-in-memory-with.html)
 - [GrALoG - a tool to edit/visualize mathematical structures and algorithms running on them](http://gralog.sourceforge.net/)
 - [Cascading](http://www.cascading.org/)
+- [Morphoo](https://github.com/Isisoft/Morphoo) - An object transformation framework for java
