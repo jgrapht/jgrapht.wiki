@@ -2,12 +2,13 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
 
 #  User Pages 
 
-*   Sample code: [[DependencyDemo]], [[HelloWorld]], [[DirectedGraphDemo]], [[LabeledEdges]]
-*   How are you using JGraphT? Tell the world at [[ProjectsUsingJGraphT]].
-*   **Important**: Correct use of [[EqualsAndHashCode]] for vertex/edge objects
-*   The philosophy behind the structure of JGraphT: [[Class Collaboration|Class-Collaboration-Patterns]]
-*   [[MigrationTo0.7]]
-*   [[RelatedProjects]]
+* Sample code: [[DependencyDemo]], [[HelloWorld]], [[DirectedGraphDemo]], [[LabeledEdges]]
+* How are you using JGraphT? Tell the world at [[ProjectsUsingJGraphT]].
+* **Important**: Correct use of [[EqualsAndHashCode]] for vertex/edge objects
+* The philosophy behind the structure of JGraphT: [[Class Collaboration|Class-Collaboration-Patterns]]
+* [[MigrationTo0.7]]
+* [[RelatedProjects]]
+* [[UseInAcademics]]
 
 #  Developer Pages 
 
