@@ -8,7 +8,7 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
 * The philosophy behind the structure of JGraphT: [[Class Collaboration|Class-Collaboration-Patterns]]
 * [[MigrationTo0.7]]
 * [[RelatedProjects]]
-* [[UseInAcademics]]
+* [[Use In Academics|Using JGraphT In Academics]]
 
 #  Developer Pages 
 
