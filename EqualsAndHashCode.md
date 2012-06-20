@@ -1,9 +1,15 @@
 ### equals/hashCode for graphs
-Since version 0.8.4 JGraphT supports <code>equals(Object)</code> and <code>hashCode()</code> methods for graphs. So you can successfully use graph objects in java collections (sets, hash tables, etc.) without any exceptions.
+Since version 0.8.4 JGraphT supplies <code>equals(Object)</code> and <code>hashCode()</code> methods for graphs.
 
-The _hash code_ of graph is defined to be the sum of the hash codes of vertices and edges in the graph. It is also based on graph topology and edges weights. It is very important to know the general contract of hash codes for graphs - "equality of two graphs **means** that they have the same hash codes since inequality of two graphs **doesn't mean** that they have a different hash codes".
+The _hash code_ of graph is defined based on the sum of the hash codes of vertices and edges in the graph. It is also based on graph topology and edges weights. It is very important to know the general contract of hash codes - "equality of two graphs **means** that they have the same hash codes, however inequality of two graphs **doesn't mean** that they have different hash codes".
 
-An _equality_ of two graphs means they are instances of the same graph class, have identical vertices and edges sets with the same weights. There is only one exception you should know about equality of weighted graphs with custom edges. Here is an example of broken <code>equals(Object)</code> logic.
+An _equality_ of two graphs means they are instances of the same graph class, and have equal vertex and edges sets with the same weights.  Note that set equality here is based on equality of the component vertices and edges across the two graphs.  For example, if your vertex class does not override equals, then the **same** vertex objects must be used in both graphs, since in that case Java object identity (System.identityHashCode) is used for the vertex equality test.  The same goes for edges.
+
+In general, an exact copy of a graph object via Graphs.addGraph will be equal to the original.  However, for copy via serialization followed by deserialization, this won't hold unless both the vertex and edge classes override equals/hashCode.
+
+Also note that graph equality comparison is **not** the same as a graph isomorphism detection, which would be prohibitively expensive.
+
+There is one exception you should know about regarding equality of weighted graphs with a custom edge class which overrides equals/hashCode.  (If your custom edge class does not override equals/hashCode, you do not need to worry about this exception.)  Here is an example of broken <code>equals(Object)</code> logic.
 
 ```java
 // user defined weighted edge class 
@@ -59,9 +65,11 @@ CustomWeightedEdge e212 = new CustomWeightedEdge("v1-v2");
 g3.addEdge(v1, v2, e212);
 g3.setEdgeWeight(e212, 20.0);
 
-g1.equals(g2); // returns "true"
+g1.equals(g2); // returns "true" where you would expect it to return "false"
 ```
-This case is one of the pitfalls already associated with <code>DefaultWeightedEdge</code> (e.g. you can't reuse an instance in two graphs, otherwise the weight will change in both), even without custom edge sub-classing. The main reason for this behavior is that <code>DefaultWeightedEdges</code> stores edge weight itself and method <code>AbstractGraph.getEdgeWeight(E)</code> just retrieves weight from argument. So a comparison of weight for two identical edges in <code>equals(Object)</code> in fact compares weights of the same edge. 
+This case is one of the pitfalls already associated with <code>DefaultWeightedEdge</code> (e.g. you can't reuse an instance in two graphs, otherwise the weight will change in both), even without custom edge sub-classing. The main reason for this behavior is that <code>DefaultWeightedEdge</code> stores edge weight itself and method <code>AbstractGraph.getEdgeWeight(E)</code> just retrieves its weight. So a comparison of weight for two identical edges in <code>equals(Object)</code> in fact compares weights of the same edge. 
+
+So if you need graph equals to work correctly, then either your custom edge class should not override equals/hashCode, or else it should not subclass DefaultWeightedEdge.
 
 ### equals/hashCode for vertex/edge objects
 There are many articles available on the web (e.g. [http://www.ibm.com/developerworks/java/library/j-jtp05273.html](http://www.ibm.com/developerworks/java/library/j-jtp05273.html)) explaining the need to keep equals and hashCode methods consistent for each class, and other important rules such as avoiding the use of mutable classes as keys.
