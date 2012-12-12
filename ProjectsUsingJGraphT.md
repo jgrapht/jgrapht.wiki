@@ -9,3 +9,4 @@ Here are some projects which use JGraphT (add yours here):
 - [GrALoG - a tool to edit/visualize mathematical structures and algorithms running on them](http://gralog.sourceforge.net/)
 - [Cascading](http://www.cascading.org/)
 - [Morphoo](https://github.com/Isisoft/Morphoo) - An object transformation framework for java
+- [http://www.graphclasses.org](http://www.graphclasses.org) - The Information System on Graph Classes and their Inclusions (ISGCI) uses JGraphT to record the relations between graph classes.
