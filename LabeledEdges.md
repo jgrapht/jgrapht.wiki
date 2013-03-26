@@ -35,13 +35,13 @@ A simple example for dealing with labeling edges. Each edge has one of two label
 	        // But Sarah doesn't really like James
 	        graph.addEdge("Sarah", "James", new RelationshipEdge<String>("Sarah", "James", enemy));
 
-	        for (RelationshipEdge edge : graph.edgeSet()) {
-	            if (edge.equals(enemy)) {
-	                System.out.printf("`s is an enemy of `s\n", edge.getV1(), edge.getV2());
-	            } else if (edge.equals(friend)) {
-	                System.out.printf("`s is a friend of `s\n", edge.getV1(), edge.getV2());
-	            }
-	        }
+	         for (RelationshipEdge edge : graph.edgeSet()) {
+            if (edge.toString().equals("enemy")) {
+                System.out.printf(edge.getV1()+"is an enemy of "+ edge.getV2()+"\n");
+            } else if (edge.toString().equals("friend")) {
+                System.out.printf( edge.getV1()+" is a friend of "+ edge.getV2()+"\n");
+            }
+        }
 	    }
 
 	    public static class RelationshipEdge<V> extends DefaultEdge {
