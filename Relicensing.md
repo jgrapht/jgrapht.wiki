@@ -10,21 +10,21 @@ It is not proposed to relicense JGraphT under BSD, MIT, or Apache 2.0 license as
 
 It is proposed to relicense JGraphT under the following terms:
 
-> JGraphT Licensing Information
-=============================
+    JGraphT Licensing Information
+    =============================
 
-> JGraphT may be used under the terms of either the
->
->  * GNU Lesser General Public License (LGPL) 2.1
-    http://www.gnu.org/licenses/lgpl-2.1.html
->
-> or the
->
->  * Eclipse Public License (EPL)
-    http://www.eclipse.org/org/documents/epl-v10.php
->
-> As a recipient of JGraphT, you may choose which license to receive the code
-under.
+    JGraphT may be used under the terms of either the
+
+     * GNU Lesser General Public License (LGPL) 2.1
+       http://www.gnu.org/licenses/lgpl-2.1.html
+
+    or the
+
+     * Eclipse Public License (EPL)
+       http://www.eclipse.org/org/documents/epl-v10.php
+
+    As a recipient of JGraphT, you may choose
+    which license to receive the code under.
 
 This also includes future commits. All commiters have to agree that their code is covered under *both* licenses and that a user may freely choose between one of the licenses.
 
