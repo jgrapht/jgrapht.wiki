@@ -59,7 +59,7 @@ Set up a public Jenkins instance to keep the build and tests healthy (currently 
 
 Currently, we're only able to release the software as LGPL because the copyright ownership is fragmented across myriad contributors.  Many people have asked if we could use a friendlier license such as the Apache Software License.  If you want to take on this one, it's a big job, making an exhaustive effort to obtain approval from all past contributors (as well as getting consensus on what additional licenses are desired).
  
-<b>Owner</b>:  YOUR NAME HERE
+<b>Owner</b>:  Oliver Kopp
 
 == Administrator Usurpation ==
 
