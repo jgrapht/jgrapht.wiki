@@ -26,7 +26,7 @@ It is proposed to relicense JGraphT under the following terms:
     As a recipient of JGraphT, you may choose
     which license to receive the code under.
 
-This also includes future commits. All commiters have to agree that their code is covered under *both* licenses and that a user may freely choose between one of the licenses.
+This also includes future commits. All committers have to agree that their code is covered under *both* licenses and that a user may freely choose between one of the licenses.
 
 ## Current Status
 
