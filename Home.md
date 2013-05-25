@@ -9,6 +9,7 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
 * [[MigrationTo0.7]]
 * [[RelatedProjects]]
 * [[Use In Academics|Using JGraphT In Academics]]
+* [[Relicensing]]
 
 #  Developer Pages 
 
