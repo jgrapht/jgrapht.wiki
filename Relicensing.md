@@ -3,7 +3,15 @@
 Currently, the JGraphT project is released under the LGPL.
 The Eclipse Software Foundation, however, decided to disallow LGPL libraries in their projects (http://mmilinkov.wordpress.com/2009/04/30/lgpl-pain/). A similar issue applies for projects under the umbrella of the Apache Software Foundation (http://www.apache.org/legal/3party.html).
 
-As a reciprocal license, LGPL requires anyone redistributing JGraphT to publish any source code changes they make. As the Eclipse Public License ([EPL](http://www.eclipse.org/legal/epl-v10.html)) also requires this, and is compatible with the regulations of the Apache Software Foundation ("Category B: Reciprocal Licenses" in http://www.apache.org/legal/3party.html), it seems like a good choice for resolving the incompatibilities. Hence we've started this initiative to *dual license* JGraphT under LGPL and EPL. This has been successfully done for the [Logback project](http://logback.qos.ch/license.html) and the [qooxdoo project](http://qooxdoo.org/license).
+As a reciprocal license, LGPL requires anyone redistributing JGraphT to publish any source code changes they make. As the Eclipse Public License ([EPL](http://www.eclipse.org/legal/epl-v10.html)) also requires this, it seems like a good choice for resolving the incompatibilities. Hence we've started this initiative to *dual license* JGraphT under LGPL and EPL. This has been successfully done for the [Logback project](http://logback.qos.ch/license.html) and the [qooxdoo project](http://qooxdoo.org/license).
+
+### Why dual licensing?
+
+[The EPL and the GPL are inherently incompatible licenses.](http://mmilinkov.wordpress.com/2010/04/06/epl-gpl-commentary/) Licensing JGraphT solely under the terms of the EPL would make it impossible to use JGraphT in GPL-licensed projects. Therefore, the EPL is added as license choice to JGraphT and not intended to replace the LGPL license.
+
+### Why the Eclipse Public License?
+
+[The Eclipse Public License is a weak copyleft licence](http://www.oss-watch.ac.uk/resources/epl) and thus also ensures that changes in the code are made available in case a binary is distributed. Furthermore, the EPL is compatible with the regulations of the Apache Software Foundation ("Category B: Reciprocal Licenses" in http://www.apache.org/legal/3party.html), which allows JGraphT to be used in Apache 2.0 projects.
 
 ### Why not some other license?
 
