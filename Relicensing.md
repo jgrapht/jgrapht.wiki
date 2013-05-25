@@ -43,6 +43,6 @@ This also includes future commits. Contributions will only be accepted with the 
 
 Contributions to JGraphT have up to this point been LGPL-only, with no Copyright License Assignment (CLA) required from contributors.  As such, relicensing requires seeking the consent of all contributors (or possibly removing contributions for which such consent has been withheld).  We will make a best effort to contact all past contributors and request their consent.  JGraphT has a long history (going back ten years to 2003), including many small contributions from one-time contributors.  If we don't hear back from someone within a few months, we'll assume *Qui tacet consentiret*.  Until copyright expiration, this may leave a very small amount of unavoidable legal risk for those who choose to rely on the EPL licensing option.  There is no risk for those who continue to use JGraphT under the LGPL option.
 
-## Current Status
+## Discussion
 
 This proposal is [under discussion on the mailing list](http://sourceforge.net/mailarchive/message.php?msg_id=30893675).
