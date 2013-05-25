@@ -37,4 +37,4 @@ Contributions to JGraphT have up to this point been LGPL-only, with no Copyright
 
 ## Current Status
 
-This proposal is under discussion on the mailing list.
+This proposal is [under discussion on the mailing list](http://sourceforge.net/mailarchive/message.php?msg_id=30893675).
