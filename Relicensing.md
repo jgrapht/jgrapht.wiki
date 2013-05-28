@@ -46,3 +46,12 @@ Contributions to JGraphT have up to this point been LGPL-only, with no Copyright
 ## Discussion
 
 This proposal is [under discussion on the mailing list](http://sourceforge.net/mailarchive/message.php?msg_id=30893675).
+
+## Current Status
+
+* Total unique contributors: 58
+* Email contact data missing: 2
+
+* Acceptances received: 34
+* Rejections received: 0
+* Pending answers: 22 (+2)
