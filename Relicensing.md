@@ -52,6 +52,6 @@ This proposal is [under discussion on the mailing list](http://sourceforge.net/m
 * Total unique contributors: 58
 * Email contact data missing: 2
 
-* Acceptances received: 34
+* Acceptances received: 35
 * Rejections received: 0
-* Pending answers: 22 (+2)
+* Pending answers: 21 (+2)
