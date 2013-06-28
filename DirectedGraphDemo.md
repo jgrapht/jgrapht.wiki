@@ -36,28 +36,28 @@
 	public class DirectedGraphDemo {
 	    public static void main(String args[]) {
 	        // constructs a directed graph with the specified vertices and edges
-	        DirectedGraph&lt;String, DefaultEdge&gt; directedGraph =
-	            new DefaultDirectedGraph&lt;String, DefaultEdge&gt;
+	        DirectedGraph<String, DefaultEdge> directedGraph =
+	            new DefaultDirectedGraph<String, DefaultEdge>
 	            (DefaultEdge.class);
-	        directedGraph.addVertex(&quot;a&quot;);
-	        directedGraph.addVertex(&quot;b&quot;);
-	        directedGraph.addVertex(&quot;c&quot;);
-	        directedGraph.addVertex(&quot;d&quot;);
-	        directedGraph.addVertex(&quot;e&quot;);
-	        directedGraph.addVertex(&quot;f&quot;);
-	        directedGraph.addVertex(&quot;g&quot;);
-	        directedGraph.addVertex(&quot;h&quot;);
-	        directedGraph.addVertex(&quot;i&quot;);
-	        directedGraph.addEdge(&quot;a&quot;, &quot;b&quot;);
-	        directedGraph.addEdge(&quot;b&quot;, &quot;d&quot;);
-	        directedGraph.addEdge(&quot;d&quot;, &quot;c&quot;);
-	        directedGraph.addEdge(&quot;c&quot;, &quot;a&quot;);
-	        directedGraph.addEdge(&quot;e&quot;, &quot;d&quot;);
-	        directedGraph.addEdge(&quot;e&quot;, &quot;f&quot;);
-	        directedGraph.addEdge(&quot;f&quot;, &quot;g&quot;);
-	        directedGraph.addEdge(&quot;g&quot;, &quot;e&quot;);
-	        directedGraph.addEdge(&quot;h&quot;, &quot;e&quot;);
-	        directedGraph.addEdge(&quot;i&quot;, &quot;h&quot;);
+	        directedGraph.addVertex("a");
+	        directedGraph.addVertex("b");
+	        directedGraph.addVertex("c");
+	        directedGraph.addVertex("d");
+	        directedGraph.addVertex("e");
+	        directedGraph.addVertex("f");
+	        directedGraph.addVertex("g");
+	        directedGraph.addVertex("h");
+	        directedGraph.addVertex("i");
+	        directedGraph.addEdge("a", "b");
+	        directedGraph.addEdge("b", "d");
+	        directedGraph.addEdge("d", "c");
+	        directedGraph.addEdge("c", "a");
+	        directedGraph.addEdge("e", "d");
+	        directedGraph.addEdge("e", "f");
+	        directedGraph.addEdge("f", "g");
+	        directedGraph.addEdge("g", "e");
+	        directedGraph.addEdge("h", "e");
+	        directedGraph.addEdge("i", "h");
 
 	        // computes all the strongly connected components of the directed graph
 	        StrongConnectivityInspector sci =
@@ -65,24 +65,24 @@
 	        List stronglyConnectedSubgraphs = sci.stronglyConnectedSubgraphs();
 
 	        // prints the strongly connected components
-	        System.out.println(&quot;Strongly connected components:&quot;);
-	        for (int i = 0; i &lt; stronglyConnectedSubgraphs.size(); i++) {
+	        System.out.println("Strongly connected components:");
+	        for (int i = 0; i < stronglyConnectedSubgraphs.size(); i++) {
 	            System.out.println(stronglyConnectedSubgraphs.get(i));
 	        }
 	        System.out.println();
 
 	        // Prints the shortest path from vertex i to vertex c. This certainly
 	        // exists for our particular directed graph.
-	        System.out.println(&quot;Shortest path from i to c:&quot;);
+	        System.out.println("Shortest path from i to c:");
 	        List path =
-	            DijkstraShortestPath.findPathBetween(directedGraph, &quot;i&quot;, &quot;c&quot;);
-	        System.out.println(path + &quot;\n&quot;);
+	            DijkstraShortestPath.findPathBetween(directedGraph, "i", "c");
+	        System.out.println(path + "\n");
 
 	        // Prints the shortest path from vertex c to vertex i. This path does
 	        // NOT exist for our particular directed graph. Hence the path is
-	        // empty and the variable &quot;path&quot; must be null.
-	        System.out.println(&quot;Shortest path from c to i:&quot;);
-	        path = DijkstraShortestPath.findPathBetween(directedGraph, &quot;c&quot;, &quot;i&quot;);
+	        // empty and the variable "path"; must be null.
+	        System.out.println("Shortest path from c to i:");
+	        path = DijkstraShortestPath.findPathBetween(directedGraph, "c", "i");
 	        System.out.println(path);
 	    }
 	}
