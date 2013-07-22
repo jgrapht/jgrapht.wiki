@@ -50,8 +50,8 @@ This proposal is [under discussion on the mailing list](http://sourceforge.net/m
 ## Current Status
 
 * Total unique contributors: 58
-* Email contact data missing: 6
+* Email contact data missing: 3
 
-* Acceptances received: 48
+* Acceptances received: 50
 * Rejections received: 0
-* Pending answers: 10 (4+6)
+* Pending answers: 8 (5+3)
