@@ -27,7 +27,7 @@ Convert build from ant to Maven since it's only a matter of time before everyone
 
 Get the latest JGraphT releases published, and set up automation to make it easy for future releases.  This is the top request outstanding from people developing against JGraphT.  If you're really feeling ambitious, volunteer to become release manager for future releases.
 
-<b>Owner</b>:  Owen Jacobson
+<b>Owner</b>:  YOUR NAME HERE
 
 == Github Move ==
 
