@@ -5,6 +5,8 @@ Here are some projects which are easy to get started with, have been frequently 
 *   Exporters and importers for more graph formats.
 *   Write more unit tests for existing classes!
 
+See also [[AdoptAHighway]].
+
 Already done:
 
 *   Write an EdgeReversedGraph which provides an edge-reversed view of an underlying DirectedGraph. Done by JVS 17-Sept-2006, included in 0.7.1.
