@@ -19,6 +19,8 @@ Below are some of the initiatives you can get involved with.  Feel free to make 
 
 == Maven Build ==
 
+''Mostly Done''
+
 Convert build from ant to Maven since it's only a matter of time before everyone drinks the Koolaid.
 
 <b>Owner</b>:  Andreas Schnaiter
@@ -27,9 +29,11 @@ Convert build from ant to Maven since it's only a matter of time before everyone
 
 Get the latest JGraphT releases published, and set up automation to make it easy for future releases.  This is the top request outstanding from people developing against JGraphT.  If you're really feeling ambitious, volunteer to become release manager for future releases.
 
-<b>Owner</b>:  YOUR NAME HERE
+<b>Owner</b>:  Isaac Kleinman
 
 == Github Move ==
+
+''Complete''
 
 Move the source code from Sourceforge svn to github.  This will make it easier to review and accept new changes, and will also help drag JGraphT kicking and screaming into the Century of the Fruitbat.  This involves updating existing release procedures to become git-based.
 
