@@ -10,3 +10,4 @@ Here are some projects which use JGraphT (add yours here):
 - [Cascading](http://www.cascading.org/)
 - [Morphoo](https://github.com/Isisoft/Morphoo) - An object transformation framework for java
 - [http://www.graphclasses.org](http://www.graphclasses.org) - The Information System on Graph Classes and their Inclusions (ISGCI) uses JGraphT to record the relations between graph classes.
+- [REWOO Scope](http://www.rewoo.de) We use JGraphT as an important part of our enterprise content management system REWOO Scope, to model dependencies created by an excel-like formula language.
