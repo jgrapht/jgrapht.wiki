@@ -1,9 +1,9 @@
 ## Background
 
-Currently, the JGraphT project is released under the LGPL.
+Originally, the JGraphT project was released under the LGPL.
 The Eclipse Software Foundation, however, decided to disallow LGPL libraries in their projects (http://mmilinkov.wordpress.com/2009/04/30/lgpl-pain/). A similar issue applies for projects under the umbrella of the Apache Software Foundation (http://www.apache.org/legal/3party.html).
 
-As a reciprocal license, LGPL requires anyone redistributing JGraphT to publish any source code changes they make. As the Eclipse Public License ([EPL](http://www.eclipse.org/legal/epl-v10.html)) also requires this, it seems like a good choice for resolving the incompatibilities. Hence we've started this initiative to *dual license* JGraphT under LGPL and EPL. This has been successfully done for the [Logback project](http://logback.qos.ch/license.html) and the [qooxdoo project](http://qooxdoo.org/license).
+As a reciprocal license, LGPL requires anyone redistributing JGraphT to publish any source code changes they make. As the Eclipse Public License ([EPL](http://www.eclipse.org/legal/epl-v10.html)) also requires this, it seems like a good choice for resolving the incompatibilities. Hence we've completed this initiative to *dual license* JGraphT under LGPL and EPL. As an example of other projects for which this has been successfully done, see the [Logback project](http://logback.qos.ch/license.html) and the [qooxdoo project](http://qooxdoo.org/license).
 
 ### Why dual licensing?
 
@@ -19,7 +19,7 @@ It is not proposed to relicense JGraphT under BSD, MIT, or Apache 2.0 license as
 
 ## Proposal 
 
-It is proposed to relicense JGraphT under the following terms:
+It was proposed to relicense JGraphT under the following terms:
 
     JGraphT Licensing Information
     =============================
@@ -41,13 +41,13 @@ This also includes future commits. Contributions will only be accepted with the 
 
 ## Contribution History
 
-Contributions to JGraphT have up to this point been LGPL-only, with no Copyright License Assignment (CLA) required from contributors.  As such, relicensing requires seeking the consent of all contributors (or possibly removing contributions for which such consent has been withheld).  We will make a best effort to contact all past contributors and request their consent.  JGraphT has a long history (going back ten years to 2003), including many small contributions from one-time contributors.  If we don't hear back from someone within a few months, we'll assume *Qui tacet consentiret*.  Until copyright expiration, this may leave a very small amount of unavoidable legal risk for those who choose to rely on the EPL licensing option.  There is no risk for those who continue to use JGraphT under the LGPL option.
+Contributions to JGraphT were historically LGPL-only, with no Copyright License Assignment (CLA) required from contributors.  As such, relicensing required seeking the consent of all contributors (or possibly removing contributions for which such consent has been withheld).  We made a best effort to contact all past contributors and request their consent.  JGraphT has a long history (going back ten years to 2003), including many small contributions from one-time contributors.  If we didn't hear back from someone within a few months, we assumed *Qui tacet consentiret*.  Until copyright expiration, this may leave a very small amount of unavoidable legal risk for those who choose to rely on the EPL licensing option.  There is no risk for those who continue to use JGraphT under the LGPL option.
 
 ## Discussion
 
-This proposal is [under discussion on the mailing list](http://sourceforge.net/mailarchive/message.php?msg_id=30893675).
+This proposal was [discussed on the mailing list](http://sourceforge.net/mailarchive/message.php?msg_id=30893675).
 
-## Current Status
+## Final Status
 
 * Total unique contributors: 58
 * Current email contact data missing: 5
@@ -55,3 +55,5 @@ This proposal is [under discussion on the mailing list](http://sourceforge.net/m
 * Acceptances received: 53
 * Rejections received: 0
 * Pending answers: 5
+
+Given that we were able to get consent from all but a very small number of contributors, we decided to proceed with the dual licensing and completed that for the 0.9.0 release.
