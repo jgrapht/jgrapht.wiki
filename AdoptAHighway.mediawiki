@@ -59,7 +59,7 @@ Help fix bugs, implement new features, and improve code/documentation quality.
 
 Set up a public Jenkins or Travis instance to keep the build and tests healthy (currently this is a manual responsibility for committers).
 
-<b>Owner</b>:  YOUR NAME HERE
+<b>Owner</b>:  Peter Goldstein
 
 https://github.com/jgrapht/jgrapht/pull/12
 
