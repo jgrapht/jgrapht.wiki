@@ -57,6 +57,8 @@ Help fix bugs, implement new features, and improve code/documentation quality.
 
 == Continuous Integration ==  
 
+''Complete''
+
 Set up a public Jenkins or Travis instance to keep the build and tests healthy (currently this is a manual responsibility for committers).
 
 <b>Owner</b>:  Peter Goldstein
