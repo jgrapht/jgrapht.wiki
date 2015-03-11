@@ -9,7 +9,7 @@ All code submitted needs to be accompanied by working JUnit tests which cover it
 
 ## Coding Conventions ##
 
-In general, JGraphT follows the [coding conventions from LucidDB](http://www.hydromatic.net/wiki/CodingConventions). Specific refinements include project file headers; please follow the pattern set by existing source files. Also, be sure to preserve existing authorship attribution, and give due credit to all contributors and external sources. And set your editor to use spaces only, never tabs.
+In general, JGraphT follows the [coding conventions from the defunct LucidDB project](http://www.hydromatic.net/wiki/CodingConventions). Unfortunately, some of those docs are no longer available, so follow the pattern set by existing source files; don't worry about the details, because we use Jalopy to automatically format all of the code as part of each release. Also, be sure to preserve existing authorship attribution, and give due credit to all contributors and external sources. And set your editor to use spaces only, never tabs.
 
 ## Eclipse Setup ##
 
