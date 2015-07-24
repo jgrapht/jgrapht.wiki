@@ -1,7 +1,7 @@
 ## Background
 
 Originally, the JGraphT project was released under the LGPL.
-The Eclipse Software Foundation, however, decided to disallow LGPL libraries in their projects (http://mmilinkov.wordpress.com/2009/04/30/lgpl-pain/). A similar issue applies for projects under the umbrella of the Apache Software Foundation (http://www.apache.org/legal/3party.html).
+The Eclipse Software Foundation, however, decided to disallow LGPL libraries in their projects (http://mmilinkov.wordpress.com/2009/04/30/lgpl-pain/). A similar issue applies for projects under the umbrella of the Apache Software Foundation (http://www.apache.org/legal/resolved.html).
 
 As a reciprocal license, LGPL requires anyone redistributing JGraphT to publish any source code changes they make. As the Eclipse Public License ([EPL](http://www.eclipse.org/legal/epl-v10.html)) also requires this, it seems like a good choice for resolving the incompatibilities. Hence we've completed this initiative to *dual license* JGraphT under LGPL and EPL. As an example of other projects for which this has been successfully done, see the [Logback project](http://logback.qos.ch/license.html) and the [qooxdoo project](http://qooxdoo.org/license).
 
