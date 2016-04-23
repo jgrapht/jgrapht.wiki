@@ -1,5 +1,6 @@
 A simple example for dealing with labeling edges. Each edge has one of two labels - "friend" and "enemy". A custom RelationshipEdge class takes care of the nitty gritty. Comments/suggestions are welcome.
 
+```java
 	import java.util.ArrayList;
 	import org.jgrapht.**;
 	import org.jgrapht.graph.**;
@@ -68,3 +69,4 @@ A simple example for dealing with labeling edges. Each edge has one of two label
 	        }
 	    }
 	}
+```
