@@ -23,9 +23,9 @@
  ** Inc.,
  ** 59 Temple Place, Suite 330, Boston, MA 02111-1307, USA.
  **/
-/** &#8212;&#8212;&#8212;&#8212;&#8212;&#8211;
+/** ——————
  ** HelloJGraphT.java
- ** &#8212;&#8212;&#8212;&#8212;&#8212;&#8211;
+ ** ——————
  ** (C) Copyright 2003-2006, by Barak Naveh and Contributors.
  **
  ** Original Author:  Barak Naveh
@@ -34,7 +34,7 @@
  ** $Id: HelloJGraphT.java 504 2006-07-03 02:37:26Z perfecthash $
  **
  ** Changes
- ** &#8212;&#8212;-
+ ** ——
  ** 27-Jul-2003 : Initial revision (BN);
  **
  */
@@ -54,13 +54,13 @@ import org.jgrapht.graph.**;
 public final class HelloJGraphT
 {
 
-    //~ Constructors &#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;-
+    //~ Constructors ———————————————————
 
     private HelloJGraphT()
     {
     } // ensure non-instantiability.
 
-    //~ Methods &#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;
+    //~ Methods ———————————————————
 
     /***
      ** The starting point for the demo.
