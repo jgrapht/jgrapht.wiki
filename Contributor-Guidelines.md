@@ -4,8 +4,7 @@ The command "mvn install" must run through with no errors and no warnings. We do
 
 The build is set up to turn on all lint warnings for most packages; for legacy code such as some of the experimental classes and the JGraph adapter, the build is set up to disable warnings from javac. Likewise, this code has explicit `@SuppressWarnings` annotations to disable the warnings per-method in IDE's. If you are using Eclipse, verify that your changes do not cause any unsupressed warnings for a full build. New code really shouldn't be adding any new warnings unless you are working on an existing class which was already failing lint, so try not to add any new SuppressWarnings annotations (instead, raise the problem on the jgrapht-developers list and get help; there may be a solution)
 
-
-All code submitted needs to be accompanied by working JUnit tests which cover its functionality.
+All code submitted needs to be accompanied by working JUnit tests which cover its functionality.  Tests should not require any network resources; if you've already gotten everything working with full network connectivity, you should then be able to unplug your network cable, walk into a Faraday cage on Mars, type `mvn test`, and see BUILD SUCCESS at the end.
 
 ## Coding Conventions ##
 
