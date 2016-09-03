@@ -12,15 +12,18 @@ In general, JGraphT follows the [coding conventions from the defunct LucidDB pro
 
 ## Eclipse Setup ##
 
-NOTE:  this section needs to be updated now that we're using Maven instead of ant.
+These instructions are based on the Neon release of Eclipse.
 
--  Create a project by importing the ant buildfile; pick the third javac in the list when prompted
-- Open project properties window
-- For Java build path, add the testsrc directory
-- For Java compiler, set compiler compliance level to `6.0`
-- For Java Code Style, Formatter, import `jgrapht/etc/eclipse-formatter-settings.xml`
-- For Java Code Style, Organize Imports, set number of imports needed for `.*` to `0` so that imports are always collapsed (please forget those dire warnings your grandmother told you about this being dangerous; it's a myth!)
+- From the Workbench File menu, choose Import
+- From Maven, select "Existing Maven Projects"
+- Browse to jgrapht directory
+- The root pom.xml and all subprojects should be automatically selected
+- Click the `Finish` button
+- If it tries to tell you to install some Tycho gunk, hit Cancel to skip that
+
+For the Java Code Style project settings, be sure to apply our project-specific settings (either globally in your workspace, or to all JGraphT subprojects):
+
+* For Java Code Style, Formatter, import jgrapht/etc/eclipse-formatter-settings.xml
+* For Java Code Style, Organize Imports, set number of imports needed for .* to 0 so that imports are always collapsed (please forget those dire warnings your grandmother told you about this being dangerous; it's a myth!)
 
 If you use a different IDE, please use equivalent settings. If you are enlightened enough to use Emacs,  contact jvs@lingeringsocket.com to get a .emacs file which matches these settings.
-
-Please note that the Eclipse code format settings above don't exactly match our coding conventions. In particular, Eclipse doesn't wrap long lines correctly for initializer statements. So don't use these settings to reformat existing code; use them to format your new code, and then make changes as necessary to stay under the standard 80-character line length.
