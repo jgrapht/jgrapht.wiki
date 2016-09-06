@@ -26,4 +26,4 @@ For the Java Code Style project settings, be sure to apply our project-specific 
 * For Java Code Style, Formatter, import jgrapht/etc/eclipse-formatter-settings.xml
 * For Java Code Style, Organize Imports, set number of imports needed for .* to 0 so that imports are always collapsed (please forget those dire warnings your grandmother told you about this being dangerous; it's a myth!)
 
-If you use a different IDE, please use equivalent settings. If you are enlightened enough to use Emacs,  contact jvs@lingeringsocket.com to get a .emacs file which matches these settings.
+If you use a different IDE, please use equivalent settings.
