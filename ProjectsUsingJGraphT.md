@@ -1,6 +1,5 @@
 Here are some projects which use JGraphT (add yours here):
 
-- [Farrago](http://farrago.sf.net): we use JGraphT as an all-purpose graph data structure library.
 - Aaron Harnly at Columbia University is using JGraphT for [role prediction based on analysis of email content and communication topology](http://harnly.net/research.html).
 - The [Volta project](http://volta.sourceforge.net/) uses JGraphT for modeling control flow graphs in Java.
 - [http://mapmyindia.com](http://mapmyindia.com)
