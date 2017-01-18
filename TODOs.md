@@ -3,7 +3,7 @@ A detailed list of improvements/additions, that the JGraphT developers have alre
 identified, follows. The list is by no means exhaustive, feel free to enhance functionality in 
 some other area and submit a pull-request.
 
-##Algorithms
+## Algorithms
 
 ### Shortest paths
    - Implement Johnson's algorithm for all-pairs shortest paths
@@ -81,6 +81,8 @@ some other area and submit a pull-request.
    - Move perf classes into jgrapht-benchmarks submodule
 
 ## Demos
+   - Write visualization demo of various algorithms in action. For example, the 
+     ability to single-step a shortest-path traversal.
    - Write demo which transforms from DOT into GraphML
    - Write demo to execute shortest paths using A* and the ALT heuristic
 
