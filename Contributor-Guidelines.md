@@ -73,5 +73,7 @@ These instructions are based on the 2016.3 version of IntelliJ IDEA.
 - Right click on the `jgrapht-ext` project and run `Maven->Generate Sources and Update Folders`
 - Build project from the `Build` menu.
 
+See also the [help page](https://www.jetbrains.com/help/idea/2016.3/importing-project-from-maven-model.html) from JetBrains website.
+
 Setup the Java formatting rules and imports style to be similar with the ones we are using in Eclipse.
 
