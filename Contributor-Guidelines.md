@@ -28,7 +28,7 @@ mvn javadoc:aggregate
 
 should complete with no errors.
 
-## Eclipse Setup ##
+## Developing using Eclipse ##
 
 These instructions are based on the Neon release of Eclipse.
 
@@ -37,7 +37,6 @@ These instructions are based on the Neon release of Eclipse.
 - Browse to jgrapht directory
 - The root pom.xml and all subprojects should be automatically selected
 - Click the `Finish` button
-- If it tries to tell you to install some Tycho gunk, hit Cancel to skip that
 
 For the Java Code Style project settings, be sure to apply our project-specific settings (either globally in your workspace, or to all JGraphT subprojects):
 
@@ -45,3 +44,34 @@ For the Java Code Style project settings, be sure to apply our project-specific 
 * For Java Code Style, Organize Imports, set number of imports needed for .* to 0 so that imports are always collapsed (please forget those dire warnings your grandmother told you about this being dangerous; it's a myth!)
 
 If you use a different IDE, please use equivalent settings.
+
+## Developing using Netbeans ##
+
+These instructions are based on the 8.1 version of Netbeans.
+
+- From the File menu, choose Open Project
+- Browse to jgrapht directory
+- Select the jgrapht root directory
+- Click the `Open Project` button
+
+Setup the Java formatting rules and imports style to be similar with the ones we are using in Eclipse.
+
+## Developing using IntelliJ IDEA ##
+
+These instructions are based on the 2016.3 version of IntelliJ IDEA.
+
+- Select Import Project
+- Browse to jgrapht directory
+- Select the jgrapht root directory
+- In the Import Project dialog, 
+   - Select `Import project from external model` and `Maven` as the external model. Hit Next.
+   - In the import options screen keep all options as default. Hit Next.
+   - In the profiles dialog screen keep all options unselected. Hit Next.
+   - In the next screen select only the `org.jgrapht:jgrapht` project. Hit Next.
+   - Select the project's SDK. You must select at least 1.8. If there is no 1.8 or higher version, you need to install one. See your operating system's documentation. Hit Next.
+   - Keep the project name and file location as is. Hit Finish.
+- Right click on the `jgrapht-ext` project and run `Maven->Generate Sources and Update Folders`
+- Build project from the `Build` menu.
+
+Setup the Java formatting rules and imports style to be similar with the ones we are using in Eclipse.
+
