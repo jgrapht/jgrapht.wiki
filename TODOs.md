@@ -77,10 +77,6 @@ some other area and submit a pull-request.
    - Add attributes support in GMLImporter (some work has already been done in PR #326 but
      has some issues which need to be resolved)
 
-## Packaging and Build System
-   - Split ext submodule into ext and io submodule.
-   - Move perf classes into jgrapht-benchmarks submodule
-
 ## Demos
    - Write visualization demo of various algorithms in action. For example, the 
      ability to single-step a shortest-path traversal.
