@@ -48,7 +48,6 @@ some other area and submit a pull-request.
    - Move them into separate package 
 
 ### Centrality Measures
-   - Implement closeness centrality computation
    - Implement betweeness centrality (vertex and edge wise)
 
 ### K-cores
