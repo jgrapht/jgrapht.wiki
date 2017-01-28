@@ -5,7 +5,7 @@ some other area and submit a pull-request.
 
 ## Algorithms
 
-### Shortest paths
+### Shortest paths (package org.jgrapht.alg.shortestpath)
    - Implement Johnson's algorithm for all-pairs shortest paths
    - Implement Bidirectional A* 
    - Add Eppstein's k-shortest paths algorithm
