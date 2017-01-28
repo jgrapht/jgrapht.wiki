@@ -3,24 +3,45 @@ A detailed list of improvements/additions, that the JGraphT developers have alre
 identified, follows. The list is by no means exhaustive, feel free to enhance functionality in 
 some other area and submit a pull-request.
 
+## Demos
+   - Write visualization demo of various algorithms in action. For example, the 
+     ability to single-step a shortest-path traversal.
+   - Write demo which transforms from DOT into GraphML
+   - Write demo to execute shortest paths using A* and the ALT heuristic
+
+## Importers/Exporters
+
+### GraphML
+   - support GraphML version 1.1
+   - support SVG extensions
+   - support yEd extensions (ygraphml)
+
+### Pajek
+   - Add Pajek exporter
+   - Add Pajek importer
+
+### GML 
+   - Add attributes support in GMLImporter (some work has already been done in PR #326 but
+     has some issues which need to be resolved)
+
 ## Algorithms
 
-### Shortest paths (package org.jgrapht.alg.shortestpath)
+### Shortest paths (org.jgrapht.alg.shortestpath)
    - Implement Johnson's algorithm for all-pairs shortest paths
    - Implement Bidirectional A* 
    - Add Eppstein's k-shortest paths algorithm
    - Add shortest path hierarchies
 
-### Matchings (package org.jgrapht.alg.matching)
+### Matchings (org.jgrapht.alg.matching)
 
   - Implement weighted version of Edmonds algorithm with blossoms. 
     We already have a version which is not weighted.
 
-### Simple cycles (package org.jgrapht.alg.cycle)
+### Simple cycles (org.jgrapht.alg.cycle)
    - Add interface which returns cycles as list of edges or a GraphPath
      and change the 4 algorithms to follow the interface.
 
-### Colorings (package org.jgrapht.experimental.alg.color)
+### Colorings (org.jgrapht.experimental.alg.color)
    - Revise, refactor, and test Brown backtracking algorithm. Move stable version out of the experimental package.
    - Consider implementing the improved backtracking algorithm by Brélaz. See the following [document](https://www.google.gr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=7&ved=0ahUKEwiF9J2HndDRAhWsNpoKHeedBRMQFggtMAY&url=https%3A%2F%2Fwww.mathematik.tu-clausthal.de%2Ffileadmin%2FAG-GraphentheorieKombinatorik%2Fpapers%2Fgca.ps&usg=AFQjCNFJjiuv1ZZsMo3V-ptpaJ_WtOtbyA&bvm=bv.144224172,d.bGs&cad=rja) for algorithmic details.
 
@@ -58,24 +79,4 @@ some other area and submit a pull-request.
    - Examine whether efficiency can be improved
    - If possible, move it out of experimental
 
-## Importers/Exporters
-
-### GraphML
-   - support GraphML version 1.1
-   - support SVG extensions
-   - support yEd extensions (ygraphml)
-
-### Pajek
-   - Add Pajek exporter
-   - Add Pajek importer
-
-### GML 
-   - Add attributes support in GMLImporter (some work has already been done in PR #326 but
-     has some issues which need to be resolved)
-
-## Demos
-   - Write visualization demo of various algorithms in action. For example, the 
-     ability to single-step a shortest-path traversal.
-   - Write demo which transforms from DOT into GraphML
-   - Write demo to execute shortest paths using A* and the ALT heuristic
 
