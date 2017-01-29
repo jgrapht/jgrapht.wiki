@@ -35,7 +35,7 @@ some other area and submit a pull-request.
 ### Matchings (org.jgrapht.alg.matching)
 
   - Implement weighted version of Edmonds algorithm with blossoms. 
-    We already have a version which is not weighted.
+    We already have a version which is not weighted. The c++ graph library Lemon includes [implementations](http://lemon.cs.elte.hu/pub/doc/latest-svn/a00852.html)of this algorithm. It would be good to do a performance comparison.
 
 ### Simple cycles (org.jgrapht.alg.cycle)
    - Add interface which returns cycles as list of edges or a GraphPath
