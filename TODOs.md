@@ -12,13 +12,15 @@ some other area and submit a pull-request.
 ## Importers/Exporters
 
 ### GraphML
-   - support GraphML version 1.1
-   - support SVG extensions
-   - support yEd extensions (ygraphml)
+Class [GraphMLImporter](https://github.com/jgrapht/jgrapht/blob/master/jgrapht-io/src/main/java/org/jgrapht/io/GraphMLImporter.java) supports GraphML version 1.0. Add subclasses for the following cases:
+   - GraphML version 1.1
+   - SVG extensions
+   - yEd extensions (ygraphml)
 
 ### Pajek
+See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.htm) for the format's description.
    - Add Pajek exporter
-   - Add Pajek importer
+   - Add Pajek importer, using antlr for the parser.
 
 ### GML 
    - Add attributes support in GMLImporter (some work has already been done in PR #326 but
@@ -35,7 +37,7 @@ some other area and submit a pull-request.
 ### Matchings (org.jgrapht.alg.matching)
 
   - Implement weighted version of Edmonds algorithm with blossoms (also includes perfect matchings). 
-    We already have a version which is not weighted. The c++ graph library Lemon includes [implementations](http://lemon.cs.elte.hu/pub/doc/latest-svn/a00852.html)of this algorithm. It would be good to do a performance comparison.
+    We already have a version which is not weighted. The c++ graph library Lemon includes [implementations](http://lemon.cs.elte.hu/pub/doc/latest-svn/a00852.html) of this algorithm. It would be good to do a performance comparison.
 
 ### Simple cycles (org.jgrapht.alg.cycle)
    - Add interface which returns cycles as list of edges or a GraphPath
@@ -46,14 +48,12 @@ some other area and submit a pull-request.
    - Consider implementing the improved backtracking algorithm by Brélaz. See the following [document](https://www.google.gr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=7&ved=0ahUKEwiF9J2HndDRAhWsNpoKHeedBRMQFggtMAY&url=https%3A%2F%2Fwww.mathematik.tu-clausthal.de%2Ffileadmin%2FAG-GraphentheorieKombinatorik%2Fpapers%2Fgca.ps&usg=AFQjCNFJjiuv1ZZsMo3V-ptpaJ_WtOtbyA&bvm=bv.144224172,d.bGs&cad=rja) for algorithmic details.
 
 ### Least Common Ancestors
-   - Add proper interface and unify the different implementations
-   - Cleanup code
+   - Add proper interface, unify the different implementations and cleanup code.
    - Move to org.jgrapht.alg.lca package
 
 ### Hamiltonial Cycles
    - Revise Hamilton cycles algorithm (org.jgrapht.alg.HamiltonianCycle)
-   - Improve the interface
-   - Improve the documentation
+   - Improve the interface and the documentation
    - Test invariant for complete graph using GraphTests class
 
 ### Graph Generators (org.jgrapht.generate)
