@@ -29,7 +29,6 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 ## Algorithms
 
 ### Shortest paths (org.jgrapht.alg.shortestpath)
-   - Implement Johnson's algorithm for all-pairs shortest paths
    - Implement Bidirectional A* 
    - Add Eppstein's k-shortest paths algorithm
    - Add shortest path hierarchies
