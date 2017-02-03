@@ -59,10 +59,6 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
    - Add faster Gnp generator for sparse graphs (see Vladimir Batagelj and Ulrik Brandes, “Efficient generation of large random networks”, Phys. Rev. E, 71, 036113, 2005.)
    - Add graph generator based on the Barabási-Albert model
 
-### Edge accessor
-   - Create edge accessor interface and implementation (issue #298)
-   - Refactor code all over the library which needs this pattern
-
 ### Graph indexes
    - Revise, refactor and cleanup graph indexes
    - Move them into separate package 
