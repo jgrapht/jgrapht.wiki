@@ -70,7 +70,7 @@ These instructions are based on the 2016.3 version of IntelliJ IDEA.
    - In the next screen select only the `org.jgrapht:jgrapht` project. Hit Next.
    - Select the project's SDK. You must select at least 1.8. If there is no 1.8 or higher version, you need to install one. See your operating system's documentation. Hit Next.
    - Keep the project name and file location as is. Hit Finish.
-- Right click on the `jgrapht-ext` project and run `Maven->Generate Sources and Update Folders`
+- Right click on the `jgrapht-io` project and run `Maven->Generate Sources and Update Folders`
 - Build project from the `Build` menu.
 
 See also the [help page](https://www.jetbrains.com/help/idea/2016.3/importing-project-from-maven-model.html) from JetBrains website.
