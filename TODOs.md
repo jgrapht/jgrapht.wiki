@@ -50,11 +50,6 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
    - Add proper interface, unify the different implementations and cleanup code.
    - Move to org.jgrapht.alg.lca package
 
-### Hamiltonial Cycles
-   - Revise Hamilton cycles algorithm (org.jgrapht.alg.HamiltonianCycle)
-   - Improve the interface and the documentation
-   - Test invariant for complete graph using GraphTests class
-
 ### Graph Generators (org.jgrapht.generate)
    - Add faster Gnp generator for sparse graphs (see Vladimir Batagelj and Ulrik Brandes, “Efficient generation of large random networks”, Phys. Rev. E, 71, 036113, 2005.)
    - Add graph generator based on the Barabási-Albert model
