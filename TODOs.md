@@ -34,7 +34,6 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
    - Add shortest path hierarchies
 
 ### Matchings (org.jgrapht.alg.matching)
-
   - Implement weighted version of Edmonds algorithm with blossoms (also includes perfect matchings). 
     We already have a version which is not weighted. The c++ graph library Lemon includes [implementations](http://lemon.cs.elte.hu/pub/doc/latest-svn/a00852.html) of this algorithm. It would be good to do a performance comparison.
 
@@ -60,9 +59,6 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 
 ### Centrality Measures
    - Implement betweeness centrality (vertex and edge wise)
-
-### K-cores
-   - Implement k-cores algorithm from: Vladimir Batagelj, Matjaz Zaversnik: An O(m) Algorithm for Cores Decomposition of Networks.
 
 ### Graph square
    - Revise, refactor and test org.jgrapht.experimental.GraphSquare
