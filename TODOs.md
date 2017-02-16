@@ -26,6 +26,9 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
    - Add attributes support in GMLImporter (some work has already been done in PR #326 but
      has some issues which need to be resolved)
 
+### XGMML
+   - Add support for [XGMML](http://cgi5.cs.rpi.edu/research/groups/pb/punin/public_html/XGMML)
+
 ## Algorithms
 
 ### Shortest paths (org.jgrapht.alg.shortestpath)
