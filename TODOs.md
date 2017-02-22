@@ -54,7 +54,6 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 
 ### Graph Generators (org.jgrapht.generate)
    - Add faster Gnp generator for sparse graphs (see Vladimir Batagelj and Ulrik Brandes, “Efficient generation of large random networks”, Phys. Rev. E, 71, 036113, 2005.)
-   - Add graph generator based on the Barabási-Albert model
 
 ### Graph indexes
    - Revise, refactor and cleanup graph indexes
