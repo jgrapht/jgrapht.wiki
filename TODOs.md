@@ -62,9 +62,3 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 ### Centrality Measures
    - Implement betweeness centrality (vertex and edge wise)
 
-### Graph square
-   - Revise, refactor and test org.jgrapht.experimental.GraphSquare
-   - Examine whether efficiency can be improved
-   - If possible, move it out of experimental
-
-
