@@ -22,10 +22,6 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
    - Add Pajek exporter
    - Add Pajek importer, using antlr for the parser.
 
-### GML 
-   - Add attributes support in GMLImporter (some work has already been done in PR #326 but
-     has some issues which need to be resolved)
-
 ### XGMML
    - Add support for [XGMML](http://cgi5.cs.rpi.edu/research/groups/pb/punin/public_html/XGMML)
 
