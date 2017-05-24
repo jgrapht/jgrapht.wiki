@@ -55,10 +55,7 @@ Notes:
 
 - if you get an error `--allow-script-in-comments` while trying to build Javadoc, upgrade your JDK to Java 8 u121 or later.
 - When building javadoc, it may happen that you get the error: `not valid html`. This happens for instance when you try to compile the following (valid) javadoc:
-> /**
-> * My javadoc
-> * \[\begin{align} 4+5 & 6+7 \end{align}\]
-> */
+`/** My javadoc \[\begin{align} 4+5 & 6+7 \end{align}\] */`
 Although correct, the javadoc parser doesn't recognize the math block. In this case, the error is thrown is because of the `&` sign. Replacing `&` by the html encoding `&amp;` solves the issue.
 
 
