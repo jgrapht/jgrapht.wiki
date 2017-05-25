@@ -69,3 +69,7 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
    - add an algorithm which tests for planarity of a graph. If the graph is planar, then provide a graph embedding. This algorithm may also provide a method to check whether the graph contains for instance a Kuratowski subgraph (not containing such a subgraph is a necessary condition for planarity)
    - add to the class GraphTests a boolean method isPlanar
 
+### Line graphs
+   - add method isLineGraph to GraphTests class
+   - add a method to compute a line graph from a given graph and vice versa
+
