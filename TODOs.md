@@ -73,3 +73,5 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
    - add method isLineGraph to GraphTests class
    - add a method to compute a line graph from a given graph and vice versa
 
+### Chordal graphs
+   - add to the class GraphTests a boolean method isChordal
