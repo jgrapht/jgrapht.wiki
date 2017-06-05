@@ -75,3 +75,7 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 
 ### Chordal graphs
    - add to the class GraphTests a boolean method isChordal
+
+### graph connectivity
+   - add method to `GraphTests` to check whether a graph is k-connected
+   - add algorithms to find the edge-connectivity and vertex connectivity of a graph. A good starting point is the paper "Computing Vertex Connectivity: New Bounds from Old Techniques" by Henzinger, Rao, Gabow, 2000
