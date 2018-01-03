@@ -131,7 +131,7 @@ Java, Linear Programming & Duality
 Hard
 
 
-###Improve the cycles support of JGraphT
+### Improve the cycles support of JGraphT
 
 The JGraphT library has a cycles package with basic algorithmic
 support. Two main tasks are related to this:
