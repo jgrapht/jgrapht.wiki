@@ -1,9 +1,8 @@
-
 This page contains various project ideas related to the JGraphT library regarding the [2018 Google Summer of Code](https://developers.google.com/open-source/gsoc).
 
 #### Why Choose JGraphT?
 
-JGraphT is a free Java graph library that provides mathematical graph-theory objects and algorithms. Here's what students can expect from collaborating with us:
+JGraphT is a [popular](http://mvnrepository.com/artifact/org.jgrapht/jgrapht-core/usages) open-source Java library that provides mathematical graph-theory objects and algorithms. Here's what students can expect from collaborating with us:
 
  - [write code for a mature and stable project](https://www.openhub.net/p/jgrapht), used by numerous organizations worldwide in their production systems
  - write highly efficient code using Java 8 features
