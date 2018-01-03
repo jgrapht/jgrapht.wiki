@@ -1,0 +1,180 @@
+
+# Google Summer of Code 2018 - Project Ideas
+
+This page contains various project ideas related to the JGraphT library regarding the 2018 Google Summer of Code.
+
+## Why Choose JGraphT?
+
+JGraphT is a free Java graph library that provides mathematical graph-theory objects and algorithms. 
+
+ - write code for a mature and stable project, used by several organizations worldwide in their production systems
+ - write highly efficient code using Java 8 features
+ - implement highly efficient data structures and algorithms
+ - do your work on Github
+ - graphs are fun!
+ 
+##  Project Ideas
+
+### Website Redesign & Improvements
+
+While the JGraphT project has been vibrant during the last decace, the website has started showing its age. Addressing this issue involves the redesign and development of a new website.
+
+#### Expected results
+
+A nice looking website using the latest trends in web design.
+
+#### Knowledge prerequisite
+
+HTML5, CSS, Javascript, Jekyll + designer skills.
+
+#### Skill Level
+
+Easy-Medium
+
+### Improvements of I/O package
+
+The input/output package needs the addition of a few more importers/exporters.
+
+#### Expected results
+
+Class [GraphMLImporter](https://github.com/jgrapht/jgrapht/blob/master/jgrapht-io/src/main/java/org/jgrapht/io/GraphMLImporter.java) supports GraphML version 1.0. Add subclasses for the following cases:
+   - GraphML version 1.1
+   - SVG extensions
+   - yEd extensions (ygraphml)
+
+Add support for Pajek. See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.htm) for the format's description.
+   - Add Pajek exporter
+   - Add Pajek importer, using antlr for the parser. 
+
+Add support for [XGMML](http://cgi5.cs.rpi.edu/research/groups/pb/punin/public_html/XGMML)
+
+#### Knowledge prerequisite
+
+Java, ANTLR
+
+#### Skill Level
+
+Medium
+
+### Shortest Path Algorithms
+
+Improve the extensive support for shortest paths that JGraphT provides by implementing a few more specialized algorithms.
+
+   - Implement Bidirectional A*. We already have a bidirectional Dijkstra implementation. Some additional care is needed to implement properly the termination criteria in the case of A*. 
+   - Implement contraction hierarchies (see https://en.wikipedia.org/wiki/Contraction_hierarchies).
+
+#### Expected results
+
+Advanced routing algorithms
+
+#### Knowledge prerequisite
+
+Java and the ability to read and understand research papers
+
+#### Skill Level
+
+Hard
+
+### Graph Generators & Named Graphs
+
+Add some additional graph generators which are commonly used in the graph world. 
+
+   - Add faster Gnp generator for sparse graphs (see Vladimir Batagelj and Ulrik Brandes, “Efficient generation of large random networks”, Phys. Rev. E, 71, 036113, 2005). The library already contains a basic Gnp generator, but this one is needed for very large graphs.
+   - Add named graphs. The result should be: `Graph<V,E> graph=NamedGraphs.PetersenGraph();` An overview of many named graphs can be found here: [sage](http://doc.sagemath.org/html/en/reference/graphs/sage/graphs/graph_generators.html#sage.graphs.graph_generators.GraphGenerators.ButterflyGraph). Note that the sage implementation is open source, so we might be able to reuse their named graph definitions.
+
+#### Expected results
+
+Additional graph generators and static methods for the construction of special named graphs.
+
+#### Knowledge prerequisite
+
+Java
+
+#### Skill Level
+
+Medium
+
+### Coloring Algorithms
+
+JGraphT contains a largely untested and experimental implementation of the backtracking algorithm of Brown. The project is to revise, refactor, and test the current Brown backtracking algorithm. Finally to move the stable version out of the experimental package. 
+Even better would be to implement the improved backtracking algorithm by Brélaz. See the following [document](https://www.google.gr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=7&ved=0ahUKEwiF9J2HndDRAhWsNpoKHeedBRMQFggtMAY&url=https%3A%2F%2Fwww.mathematik.tu-clausthal.de%2Ffileadmin%2FAG-GraphentheorieKombinatorik%2Fpapers%2Fgca.ps&usg=AFQjCNFJjiuv1ZZsMo3V-ptpaJ_WtOtbyA&bvm=bv.144224172,d.bGs&cad=rja) for algorithmic details.
+
+#### Expected results
+
+An exact backtracking coloring algorithm.
+
+#### Knowledge prerequisite
+
+Java
+
+#### Skill Level
+
+Medium-Hard
+
+### Min-Weight Perfect Matching
+
+The main algorithm that is missing from JGraphT is to compute
+a minimum weight perfect matching in a general weighted graph.
+The current state-of-the-art algorithm can be found here: Kolmogorov, V. Blossom V: a new implementation of a minimum cost perfect matching algorithm. Math. Prog. Comp. (2009) 1: 43. doi:10.1007/s12532-009-0002-8
+
+As these algorithms are rather difficult to be implemented, even 
+the previous state-of-the-art algorithm Blossom IV (http://www.math.uwaterloo.ca/~bico/blossom4/) would be a great
+addition to the library.
+
+#### Expected results
+
+A fast algorithm for the computation of a minimum weight perfect 
+matching.
+
+#### Knowledge prerequisite
+
+Java, Linear Programming & Duality
+
+#### Skill Level
+
+Hard
+
+
+### Improve the cycles support of JGraphT
+
+The JGraphT library has a cycles package with basic algorithmic
+support. Two main tasks are related to this:
+
+   - Add interface which returns cycles as list of edges or a GraphPath and change the 4 algorithms to follow the interface.
+   - Add algorithm to compute the girth of a graph. In undirected graphs, the girth is the length of the shortest cycle or INF if the graph has no cycle. In digraphs, the girth is the length of the shortest directed cycle. For a O(nm) algorithm, see http://webcourse.cs.technion.ac.il/234247/Winter2003-2004/ho/WCFiles/Girth.pdf. For an algorithm with an average n^2 runtime complexity, see Itai, A. Rodeh, M. Finding a minimum circuit in a graph.
+
+#### Expected results
+
+Better support for finding cycles.
+
+#### Knowledge prerequisite
+
+Java & Ability to read and understand graph algorithms from research papers
+
+#### Skill Level
+
+Medium-Hard
+
+### Test graph invariants
+
+JGraphT is currently missing code to test for various standard types of graphs such as planar, line, chordal, k-connected graphs.
+
+   - Add an algorithm which tests for planarity of a graph. If the graph is planar, then provide a graph embedding. This algorithm may also provide a method to check whether the graph contains for instance a Kuratowski subgraph (not containing such a subgraph is a necessary condition for planarity). Add to the class GraphTests a boolean method isPlanar.
+   - Add method isLineGraph to GraphTests class
+   - Add a method to compute a line graph from a given graph and vice versa
+   - Add to the class GraphTests a boolean method isChordal
+   - Add method to `GraphTests` to check whether a graph is k-connected
+   - Add algorithms to find the edge-connectivity and vertex connectivity of a graph. A good starting point is the paper "Computing Vertex Connectivity: New Bounds from Old Techniques" by Henzinger, Rao, Gabow, 2000
+
+#### Expected results
+
+Additional algorithms which test whether a graph satisfies certain invariants.
+
+#### Knowledge prerequisite
+
+Java & Ability to read and understand graph algorithms from research papers
+
+#### Skill Level
+
+Medium-Hard
+
