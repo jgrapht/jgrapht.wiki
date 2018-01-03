@@ -1,9 +1,7 @@
 
-# Google Summer of Code 2018 - Project Ideas
-
 This page contains various project ideas related to the JGraphT library regarding the 2018 Google Summer of Code.
 
-## Why Choose JGraphT?
+#### Why Choose JGraphT?
 
 JGraphT is a free Java graph library that provides mathematical graph-theory objects and algorithms. 
 
@@ -13,9 +11,7 @@ JGraphT is a free Java graph library that provides mathematical graph-theory obj
  - do your work on Github
  - graphs are fun!
  
-##  Project Ideas
-
-### Website Redesign & Improvements
+## Website Redesign & Improvements
 
 While the JGraphT project has been vibrant during the last decace, the website has started showing its age. Addressing this issue involves the redesign and development of a new website.
 
@@ -31,7 +27,7 @@ HTML5, CSS, Javascript, Jekyll + designer skills.
 
 Easy-Medium
 
-### Improvements of I/O package
+## Improvements of I/O package
 
 The input/output package needs the addition of a few more importers/exporters.
 
@@ -56,7 +52,7 @@ Java, ANTLR
 
 Medium
 
-### Shortest Path Algorithms
+## Shortest Path Algorithms
 
 Improve the extensive support for shortest paths that JGraphT provides by implementing a few more specialized algorithms.
 
@@ -75,7 +71,7 @@ Java and the ability to read and understand research papers
 
 Hard
 
-### Graph Generators & Named Graphs
+## Graph Generators & Named Graphs
 
 Add some additional graph generators which are commonly used in the graph world. 
 
@@ -94,7 +90,7 @@ Java
 
 Medium
 
-### Coloring Algorithms
+## Coloring Algorithms
 
 JGraphT contains a largely untested and experimental implementation of the backtracking algorithm of Brown. The project is to revise, refactor, and test the current Brown backtracking algorithm. Finally to move the stable version out of the experimental package. 
 Even better would be to implement the improved backtracking algorithm by Brélaz. See the following [document](https://www.google.gr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=7&ved=0ahUKEwiF9J2HndDRAhWsNpoKHeedBRMQFggtMAY&url=https%3A%2F%2Fwww.mathematik.tu-clausthal.de%2Ffileadmin%2FAG-GraphentheorieKombinatorik%2Fpapers%2Fgca.ps&usg=AFQjCNFJjiuv1ZZsMo3V-ptpaJ_WtOtbyA&bvm=bv.144224172,d.bGs&cad=rja) for algorithmic details.
@@ -111,7 +107,7 @@ Java
 
 Medium-Hard
 
-### Min-Weight Perfect Matching
+## Min-Weight Perfect Matching
 
 The main algorithm that is missing from JGraphT is to compute
 a minimum weight perfect matching in a general weighted graph.
@@ -135,7 +131,7 @@ Java, Linear Programming & Duality
 Hard
 
 
-### Improve the cycles support of JGraphT
+###Improve the cycles support of JGraphT
 
 The JGraphT library has a cycles package with basic algorithmic
 support. Two main tasks are related to this:
@@ -155,7 +151,7 @@ Java & Ability to read and understand graph algorithms from research papers
 
 Medium-Hard
 
-### Test graph invariants
+## Test graph invariants such as planarity, k-connected, etc.
 
 JGraphT is currently missing code to test for various standard types of graphs such as planar, line, chordal, k-connected graphs.
 
