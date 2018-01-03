@@ -96,7 +96,7 @@ Medium
 
 ## Coloring Algorithms
 
-JGraphT contains a largely untested and experimental implementation of the backtracking algorithm of Brown. The project is to revise, refactor, and test the current Brown backtracking algorithm. Finally to move the stable version out of the experimental package. 
+JGraphT contains a largely untested and experimental implementation of the backtracking algorithm of Brown. The project is to revise, refactor, and test the current Brown backtracking algorithm, then finally move the stable version out of the experimental package. 
 Even better would be to implement the improved backtracking algorithm by Brélaz. See the following [document](https://www.google.gr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=7&ved=0ahUKEwiF9J2HndDRAhWsNpoKHeedBRMQFggtMAY&url=https%3A%2F%2Fwww.mathematik.tu-clausthal.de%2Ffileadmin%2FAG-GraphentheorieKombinatorik%2Fpapers%2Fgca.ps&usg=AFQjCNFJjiuv1ZZsMo3V-ptpaJ_WtOtbyA&bvm=bv.144224172,d.bGs&cad=rja) for algorithmic details.
 
 #### Expected results
@@ -113,18 +113,16 @@ Medium-Hard
 
 ## Min-Weight Perfect Matching
 
-The main algorithm that is missing from JGraphT is to compute
-a minimum weight perfect matching in a general weighted graph.
+An important algorithm that is missing from JGraphT is to compute a minimum weight perfect matching in a general weighted graph.
 The current state-of-the-art algorithm can be found here: Kolmogorov, V. Blossom V: a new implementation of a minimum cost perfect matching algorithm. Math. Prog. Comp. (2009) 1: 43. doi:10.1007/s12532-009-0002-8
 
-As these algorithms are rather difficult to be implemented, even 
+As these algorithms are rather difficult to implement, even 
 the previous state-of-the-art algorithm Blossom IV (http://www.math.uwaterloo.ca/~bico/blossom4/) would be a great
 addition to the library.
 
 #### Expected results
 
-A fast algorithm for the computation of a minimum weight perfect 
-matching.
+A fast algorithm for the computation of a minimum weight perfect matching.
 
 #### Knowledge prerequisite
 
@@ -137,8 +135,7 @@ Hard
 
 ## Improve the cycles support of JGraphT
 
-The JGraphT library has a cycles package with basic algorithmic
-support. Two main tasks are related to this:
+The JGraphT library has a cycles package with basic algorithmic support. Two main tasks are involved:
 
    - Add interface which returns cycles as list of edges or a GraphPath and change the 4 algorithms to follow the interface.
    - Add algorithm to compute the girth of a graph. In undirected graphs, the girth is the length of the shortest cycle or INF if the graph has no cycle. In digraphs, the girth is the length of the shortest directed cycle. For a O(nm) algorithm, see http://webcourse.cs.technion.ac.il/234247/Winter2003-2004/ho/WCFiles/Girth.pdf. For an algorithm with an average n^2 runtime complexity, see Itai, A. Rodeh, M. Finding a minimum circuit in a graph.
