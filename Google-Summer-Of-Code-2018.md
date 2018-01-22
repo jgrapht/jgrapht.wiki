@@ -208,6 +208,6 @@ Java & Ability to read and understand graph algorithms from research papers.
 Medium-Hard
 
 
-## Project <Open>
+## Project `Open`
 Aside from the previously stated projects, we are open to additional graph-theoretical projects. Open projects will be evaluated based on their relevance, scope, applicability and user interest. Note that new (algorithmic) projects must be based on well-established algorithms, or accepted papers in respected academic journals. 
 
