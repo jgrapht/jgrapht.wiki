@@ -59,8 +59,11 @@ Medium
 
 Improve the extensive support for shortest paths that JGraphT provides by implementing a few more specialized algorithms.
 
-   - Implement Bidirectional A*. We already have a bidirectional Dijkstra implementation. Some additional care is needed to implement properly the termination criteria in the case of A*. 
-   - Implement contraction hierarchies (see https://en.wikipedia.org/wiki/Contraction_hierarchies).
+   - Implement Bidirectional A*. We already have a bidirectional Dijkstra implementation. Some additional care is needed to implement properly the termination criteria in the case of A*.
+   - Implement shortest path algorithms for large scale (transportation) networks.
+      * Comparison of algorithms can be found in the paper [Route Planning in Transportation Networks](https://arxiv.org/pdf/1504.05140.pdf)
+      * transit node routing (Bast et al), [contraction hierarchies](https://en.wikipedia.org/wiki/Contraction_hierarchies), A-star in combination with arc flags and landmarks (Goldberg et al, see: [[1]](http://www.fabianfuchs.com/fabianfuchs_ALT.pdf), [[2]](https://ad-wiki.informatik.uni-freiburg.de/teaching/EfficientRoutePlanningSS2012)), etc
+
 
 #### Expected results
 
