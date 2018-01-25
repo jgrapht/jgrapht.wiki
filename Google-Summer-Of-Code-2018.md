@@ -57,6 +57,7 @@ Java, ANTLR
 
 Medium
 
+___
 ## Shortest Path Algorithms
 
 Improve the extensive support for shortest paths that JGraphT provides by implementing a few more specialized algorithms.
@@ -79,6 +80,7 @@ Java and the ability to read and understand research papers
 
 Hard
 
+___
 ## Graph Generators & Named Graphs
 
 Add some additional graph generators which are commonly used in the graph world. 
@@ -98,6 +100,7 @@ Java
 
 Medium
 
+___
 ## Coloring Algorithms
 
 JGraphT contains a largely untested and experimental implementation of the backtracking algorithm of Brown. The project is to revise, refactor, and test the current Brown backtracking algorithm, then finally move the stable version out of the experimental package. 
@@ -115,6 +118,7 @@ Java
 
 Medium-Hard
 
+___
 ## Min-Weight Perfect Matching
 
 An important algorithm that is missing from JGraphT is to compute a minimum weight perfect matching in a general weighted graph.
@@ -136,7 +140,7 @@ Java, Linear Programming & Duality
 
 Hard
 
-
+___
 ## Improve the cycles support of JGraphT
 
 The JGraphT library has a cycles package with basic algorithmic support. Two main tasks are involved:
@@ -156,6 +160,7 @@ Java & Ability to read and understand graph algorithms from research papers
 
 Medium-Hard
 
+___
 ## Test graph invariants such as planarity, k-connected, etc.
 
 JGraphT is currently missing code to test for various standard types of graphs such as planar, line, chordal, k-connected graphs.
@@ -179,6 +184,7 @@ Java & Ability to read and understand graph algorithms from research papers
 
 Medium-Hard
 
+___
 ## Parallel Data Structures
 Develop a thread-safe graph implementation, which implements the `Graph` interface. Read/write operations should be performed as efficient as possible.
 
@@ -193,6 +199,7 @@ Java, with a strong emphasis on parallelism.
 
 Medium
 
+___
 ## Parallel graph algorithms
 Implementation of various classical, parallel algorithms for graphs. The goal of this project is to harness the power of multi-threaded CPUs. Examples of such algorithms are:
   - Meyer's and Sander's delta-stepping (https://www.cs.utexas.edu/~pingali/CS395T/2012sp/papers/delta-stepping.pdf)
@@ -212,7 +219,7 @@ Java & Ability to read and understand graph algorithms from research papers.
 
 Medium-Hard
 
-
+___
 ## Project `Open`
 Aside from the previously stated projects, we are open to additional graph-theoretical projects. Open projects will be evaluated based on their relevance, scope, applicability and user interest. Note that new (algorithmic) projects must be based on well-established algorithms, or accepted papers in respected academic journals. 
 
