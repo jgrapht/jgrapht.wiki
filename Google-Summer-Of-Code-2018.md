@@ -9,7 +9,8 @@ JGraphT is a [popular](http://mvnrepository.com/artifact/org.jgrapht/jgrapht-cor
  - implement highly efficient data structures and algorithms
  - do all your work on Github with review and support from a community of experts in the field
  - graphs are fun!
- 
+
+___ 
 ## Website Redesign & Improvements
 
 While the JGraphT project has been vibrant during the last decade, the website has started showing its age. Addressing this issue involves the redesign and development of a new website.
@@ -30,6 +31,7 @@ HTML5, CSS, Javascript, Jekyll + designer skills.
 
 Easy-Medium
 
+___
 ## Improvements of I/O package
 
 The input/output package needs the addition of a few more importers/exporters.
