@@ -220,6 +220,26 @@ Java & Ability to read and understand graph algorithms from research papers.
 Medium-Hard
 
 ___
+## Graph Drawing
+
+As graph visualization is becoming more and more important, we would like to include some basic support for
+[Graph drawing](https://en.wikipedia.org/wiki/Graph_drawing) in the library. The goal of this project is to
+correctly model basic graph drawing problems like 2d and 3d embeddings, book embeddings, etc.
+
+#### Expected results
+
+Basic interfaces and classes for graph drawing and a few classic graph layout algorithms such as force-based layout, 
+circular layout, etc.
+
+#### Knowledge prerequisite
+
+Java & Ability to read and understand graph algorithms from research papers.
+
+#### Skill Level
+
+Medium
+
+___
 ## Project `Open`
 Aside from the previously stated projects, we are open to additional graph-theoretical projects. Open projects will be evaluated based on their relevance, scope, applicability and user interest. Note that new (algorithmic) projects must be based on well-established algorithms, or accepted papers in respected academic journals. 
 
