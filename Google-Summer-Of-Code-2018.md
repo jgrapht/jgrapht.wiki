@@ -220,16 +220,15 @@ Java & Ability to read and understand graph algorithms from research papers.
 Medium-Hard
 
 ___
-## Graph Drawing
+## Graph Drawing Algorithms
 
 As graph visualization is becoming more and more important, we would like to include some basic support for
 [Graph drawing](https://en.wikipedia.org/wiki/Graph_drawing) in the library. The goal of this project is to
-correctly model basic graph drawing problems like 2d and 3d embeddings, book embeddings, etc.
+correctly model basic problems like 2d and 3d embeddings, book embeddings, etc. 
 
 #### Expected results
 
-Basic interfaces and classes for graph drawing and a few classic graph layout algorithms such as force-based layout, 
-circular layout, etc.
+Basic interfaces and classes for graph layouts and a few classic graph layout algorithms such as force-based layout, circular layout, etc. See also the Wolfram [introduction](http://reference.wolfram.com/language/tutorial/GraphDrawingIntroduction.html) on the subject.
 
 #### Knowledge prerequisite
 
