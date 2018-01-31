@@ -45,7 +45,6 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 ### Simple cycles (org.jgrapht.alg.cycle)
    - Add interface which returns cycles as list of edges or a GraphPath
      and change the 4 algorithms to follow the interface.
-   - Add algorithm to compute the girth of a graph. In undirected graphs, the girth is the length of the shortest cycle or INF if the graph has no cycle. In digraphs, the girth is the length of the shortest directed cycle. For a O(nm) algorithm, see http://webcourse.cs.technion.ac.il/234247/Winter2003-2004/ho/WCFiles/Girth.pdf. For an algorithm with an average n^2 runtime complexity, see Itai, A. Rodeh, M. Finding a minimum circuit in a graph.
 
 ### Colorings (org.jgrapht.experimental.alg.color)
    - Revise, refactor, and test Brown backtracking algorithm. Move stable version out of the experimental package.
@@ -54,16 +53,6 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 ### Least Common Ancestors
    - Add proper interface, unify the different implementations and cleanup code.
    - Move to org.jgrapht.alg.lca package
-
-### Graph Generators (org.jgrapht.generate)
-   - Add faster Gnp generator for sparse graphs (see Vladimir Batagelj and Ulrik Brandes, “Efficient generation of large random networks”, Phys. Rev. E, 71, 036113, 2005.)
-
-### Graph indexes
-   - Revise, refactor and cleanup graph indexes
-   - Move them into separate package 
-
-### Centrality Measures
-   - Implement betweeness centrality (vertex and edge wise)
 
 ### Planarity
    - add an algorithm which tests for planarity of a graph. If the graph is planar, then provide a graph embedding. This algorithm may also provide a method to check whether the graph contains for instance a Kuratowski subgraph (not containing such a subgraph is a necessary condition for planarity)
