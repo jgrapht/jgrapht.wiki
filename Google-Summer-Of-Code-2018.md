@@ -1,4 +1,4 @@
-This page contains various project ideas related to the JGraphT library regarding the [2018 Google Summer of Code](https://developers.google.com/open-source/gsoc).  JGraphT has been accepted as a mentoring organization, so if you would like to submit a proposal, [find out what's involved on our GSoC org page](https://summerofcode.withgoogle.com/organizations/6239180250677248/).
+This page contains various project ideas related to the JGraphT library regarding the [2018 Google Summer of Code](https://developers.google.com/open-source/gsoc).  JGraphT has been accepted as a mentoring organization, so if you would like to start working on a student project proposal, [find out what's involved on our GSoC org page](https://summerofcode.withgoogle.com/organizations/6239180250677248/).
 
 #### Why Choose JGraphT?
 
