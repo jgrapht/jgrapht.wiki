@@ -8,6 +8,8 @@ The build is set up to turn on all lint warnings for most packages; for legacy c
 
 All code submitted needs to be accompanied by working JUnit tests which cover its functionality.  Tests should not require any network resources; if you've already gotten everything working with full network connectivity, you should then be able to unplug your network cable, walk into a Faraday cage on Mars, type `mvn test`, and see BUILD SUCCESS at the end.
 
+Please use JUnit 4 annotations for all test cases (we've removed all references to the old JUnit 3 TestCase inheritance).
+
 ## Coding Conventions ##
 
 The coding conventions for JGraphT are specified in `etc/eclipse-formatter-settings.xml`; follow the patterns you see in existing source files, but don't worry too much about the details, because we use Eclipse to automatically reformat all of the code as part of each release. Also, be sure to preserve existing authorship attribution, and give due credit to all contributors and external sources. And set your editor to use spaces only, never tabs.
