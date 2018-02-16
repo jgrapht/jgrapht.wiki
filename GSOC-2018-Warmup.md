@@ -20,6 +20,6 @@ The result should be written to standard output.
 * use the latest release of JGraphT via Maven dependencies
 * publish your code as a new public repository in your own github account (do not submit it to the JGraphT project)
 
-If you have questions during development, please ask them on the jgrapht-users mailing list so that you can get help from the community.  Do NOT send development-related questions to admin@jgrapht.org.
+If you have questions during development, please ask them on the jgrapht-gsoc forum so that you can get help from the community.  Do NOT send development-related questions to admin@jgrapht.org.
 
 Once you are happy with the final result, please send your github repository URL to admin@jgrapht.org and we'll take a look, give you some feedback, and possibly give you a followup exercise.
