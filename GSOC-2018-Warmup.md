@@ -19,6 +19,7 @@ The result should be written to standard output.
 * you can use your favorite IDE, or just a text editor, to write your code, and provide instructions for compiling it from the command line
 * use the latest release of JGraphT via Maven dependencies
 * publish your code as a new public repository in your own github account (do not submit it to the JGraphT project)
+* this is *NOT* a speed contest. Please check/analyze/... your code thoroughly as if you were preparing a real code submission.
 
 If you have questions during development, please ask them on the jgrapht-gsoc forum so that you can get help from the community.  Do NOT send development-related questions to admin@jgrapht.org.
 
