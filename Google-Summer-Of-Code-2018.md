@@ -237,7 +237,22 @@ Java & Ability to read and understand graph algorithms from research papers.
 #### Skill Level
 
 Medium
+___
+## Graph Edit Distance
 
+The Graph Edit Distance (GED) between two graphs G and G' is defined as the minimum number of elementary operations (vertex and edge insertion/deletion/substitution) required to transform graph G into G'. Computing the GED is known to be NP-hard for most graph types. Nevertheless, there exist a number of exact algorithms, as well as several efficient approximation methods. A good starting point is the wiki page https://en.wikipedia.org/wiki/Graph_edit_distance, and in particular the references at the bottom.
+
+#### Expected results
+
+Implementation of exact and approximate algorithms to compute the GED
+
+#### Knowledge prerequisite
+
+Java & Ability to read and understand graph algorithms from research papers.
+
+#### Skill Level
+
+Hard
 ___
 ## Project `Open`
 Aside from the previously stated projects, we are open to additional graph-theoretical projects. Open projects will be evaluated based on their relevance, scope, applicability and user interest. Note that new (algorithmic) projects must be based on well-established algorithms, or accepted papers in respected academic journals. 
