@@ -240,7 +240,7 @@ Medium
 ___
 ## Graph Edit Distance
 
-The Graph Edit Distance (GED) between two graphs G and G' is defined as the minimum number of elementary operations (vertex and edge insertion/deletion/substitution) required to transform graph G into G'. Computing the GED is known to be NP-hard for most graph types. Nevertheless, there exist a number of exact algorithms, as well as several efficient approximation methods. A good starting point is the wiki page https://en.wikipedia.org/wiki/Graph_edit_distance, and in particular the references at the bottom.
+The Graph Edit Distance (GED) between two graphs G and G' is defined as the minimum number of elementary operations (vertex and edge insertion/deletion/substitution) required to transform graph G into G'. Computing the GED is known to be NP-hard for most graph types. Nevertheless, there exist a number of exact algorithms, as well as several efficient approximation methods. A good starting point is the wiki page https://en.wikipedia.org/wiki/Graph_edit_distance, and in particular the references at the bottom. Also the book Structural Pattern Recognition with Graph Edit Distance (https://link.springer.com/book/10.1007%2F978-3-319-27252-8)
 
 #### Expected results
 
