@@ -47,7 +47,7 @@ Add support for Pajek. See this [document](http://vlado.fmf.uni-lj.si/pub/networ
    - Add Pajek exporter
    - Add Pajek importer, using antlr for the parser. 
 
-Add support for [XGMML](http://cgi5.cs.rpi.edu/research/groups/pb/punin/public_html/XGMML)
+Add support for [XGMML](http://wiki.cytoscape.org/XGMML)
 
 #### Knowledge prerequisite
 
