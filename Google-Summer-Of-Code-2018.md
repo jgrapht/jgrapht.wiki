@@ -171,6 +171,7 @@ JGraphT is currently missing code to test for various standard types of graphs s
    - Add to the class `GraphTests` a boolean method `isChordal`
    - Add method to `GraphTests` to check whether a graph is k-connected
    - Add algorithms to find the edge-connectivity and vertex connectivity of a graph. A good starting point is the paper "Computing Vertex Connectivity: New Bounds from Old Techniques" by Henzinger, Rao, Gabow, 2000
+   - Add a method to test whether a graph is a median graph (https://en.wikipedia.org/wiki/Median_graph)
 
 #### Expected results
 
@@ -253,6 +254,28 @@ Java & Ability to read and understand graph algorithms from research papers.
 #### Skill Level
 
 Hard
+___
+## Very Large Graph Algorithms
+Many conventional algorithms are simply too expensive to run on very large graphs (VLGs).  VLGs are frequently encountered in the context of social networks, communication networks, or computational biology. To resolve this, very fast heuristics, or approximation methods are needed. Some approximation algorithms rely on sampling small chunks of the graph (say k vertices at a time) and utilize statistical properties of the sampled areas. Deciding whether a large graph is 7-colorable, computing a vertex cover, or deciding whether a graph is planar are all very hard to accomplish. Some decision problems on large graphs can be expressed with an adjustable confidence interval, e.g. "with 99.95% certainty, this graph is bipartite". The level of confidence required directly affects the computational effort involved.
+A good starting point is this easy-to-read presentation: -
+ - http://www.cs.huji.ac.il/~nati/PAPERS/reading_big_graphs.pdf
+ - Also some books on 'network biology' could provide some useful references. 
+ - Lovasz, L. Very Large Graphs, https://arxiv.org/pdf/0902.0132.pdf
+ - Practical algorithms for triangle computations in very large (sparse (power-law)) graphs, https://www-complexnetworks.lip6.fr/~latapy/Publis/triangles_short.pdf
+ - On maximum clique problems in very large graphs, http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.17.5786&rep=rep1&type=pdf
+This is a relatively young research area, so some research has to be devoted to identifying well-established algorithms and procedures for VLGs (the above references may not be very good in terms of algorithmic quality).
+
+#### Expected results
+ - Implementation of algorithms for very large graphs
+ - Some feedback on how jgrapht scales for large graphs. What are the bottlenecks?
+ - Recommendations of a potential follow-up project: limitations encountered, algorithms which are missing?
+
+#### Knowledge prerequisite
+
+Java & Ability to read and understand graph algorithms from research papers.
+
+#### Skill Level
+Medium/hard
 ___
 ## Project `Open`
 Aside from the previously stated projects, we are open to additional graph-theoretical projects. Open projects will be evaluated based on their relevance, scope, applicability and user interest. Note that new (algorithmic) projects must be based on well-established algorithms, or accepted papers in respected academic journals. 
