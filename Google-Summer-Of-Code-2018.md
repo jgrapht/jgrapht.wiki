@@ -15,6 +15,8 @@ ___
 
 While the JGraphT project has been vibrant during the last decade, the website has started showing its age. Addressing this issue involves the redesign and development of a new website.
 
+(Please note that this project is not sufficient on its own; it should be combined with a relevant Java coding project such as graph visualization improvements.)
+
 #### Expected results
 
 A nice looking website using modern web design.  The site should quickly give visitors a good understanding of 
