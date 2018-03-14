@@ -6,7 +6,7 @@ In order to visualize any graph created by jGraphT using jGraph, we need to init
      // create a visualization using JGraph, via the adapter
       JGraph jgraph = new JGraph( new JGraphModelAdapter( g ) );
 ```
-### A full working Example
+### A Full Working Example
 ```java
 package org.jgrapht.demo;
 
