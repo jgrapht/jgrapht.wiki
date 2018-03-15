@@ -19,14 +19,13 @@
 
 import java.util.List;
 
-import org.jgrapht.DirectedGraph;
-import org.jgrapht.alg.KosarajuStrongConnectivityInspector;
+import org.jgrapht.alg.connectivity.KosarajuStrongConnectivityInspector;
 import org.jgrapht.alg.interfaces.ShortestPathAlgorithm.SingleSourcePaths;
 import org.jgrapht.alg.interfaces.StrongConnectivityAlgorithm;
 import org.jgrapht.alg.shortestpath.DijkstraShortestPath;
 import org.jgrapht.graph.DefaultDirectedGraph;
 import org.jgrapht.graph.DefaultEdge;
-import org.jgrapht.graph.DirectedSubgraph;
+import org.jgrapht.Graph;
 
 /**
  * This class demonstrates some of the operations that can be performed on directed graphs. After
@@ -39,12 +38,12 @@ import org.jgrapht.graph.DirectedSubgraph;
  * @author Minh Van Nguyen
  * @since 2008-01-17
  */
-public class DirectedGraphDemo
+public class DirectedgraphDemo
 {
     public static void main(String args[])
     {
         // constructs a directed graph with the specified vertices and edges
-        DirectedGraph<String, DefaultEdge> directedGraph =
+        DefaultDirectedGraph<String, DefaultEdge> directedGraph =
             new DefaultDirectedGraph<String, DefaultEdge>(DefaultEdge.class);
         directedGraph.addVertex("a");
         directedGraph.addVertex("b");
@@ -69,8 +68,8 @@ public class DirectedGraphDemo
         // computes all the strongly connected components of the directed graph
         StrongConnectivityAlgorithm<String, DefaultEdge> scAlg =
             new KosarajuStrongConnectivityInspector<>(directedGraph);
-        List<DirectedSubgraph<String, DefaultEdge>> stronglyConnectedSubgraphs =
-            scAlg.stronglyConnectedSubgraphs();
+        List<Graph<String, DefaultEdge>> stronglyConnectedSubgraphs =
+            scAlg.getStronglyConnectedComponents();
 
         // prints the strongly connected components
         System.out.println("Strongly connected components:");
