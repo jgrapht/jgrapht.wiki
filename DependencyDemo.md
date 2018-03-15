@@ -9,15 +9,15 @@ Contributed by Rob Janes:
 	import org.jgrapht.graph.DefaultEdge;
 
 	/***
-	 This class is a demonstration program for creating a depencency chart,
+	 This class is a demonstration program for creating a dependency chart,
 	 directed graph, then locating and outputting any implicit loops,
 	 cycles.
 	 **/
-	public class jgrapht_demo {
+	public class DependencyDemo {
 
 	   /**
 	    Test creating a directed graph, checking it for cycles and either
-	    outputting cycle information or ordering.
+	    outputting cycles detected or topological ordering if not.
 
 	    @param createCycles true - create a directed graph which contains
 	    cycles.  false - create a directed graph which does not contain
@@ -30,21 +30,15 @@ Contributed by Rob Janes:
 	      g = new DefaultDirectedGraph<String, DefaultEdge>(
 	         DefaultEdge.class);
 
-	      // Add vertices, e.g. equations.
+	      // Add vertices
 	      g.addVertex("a");
 	      g.addVertex("b");
 	      g.addVertex("c");
 	      g.addVertex("d");
 	      g.addVertex("e");
 
-	      // Add edges, e.g. dependencies.
-	      // 2 cycles,
-	      //    a = f(b)
-	      //    b = f(c)
-	      //    c = f(a)
-	      // and
-	      //    d = f(e)
-	      //    e = f(d)
+	      // Add edges
+	      
 	      g.addEdge("b", "a");
 	      g.addEdge("c", "b");
 	      if (createCycles) {
@@ -55,10 +49,12 @@ Contributed by Rob Janes:
 	         g.addEdge("d", "e");
 	      }
 
+              // Printing the vetrices and the edges
 	      System.out.println(g.toString());
 
-	      // Are there cycles in the dependencies.
+	      // Checking for cycles in the dependencies
 	      cycleDetector = new CycleDetector<String, DefaultEdge>(g);
+
 	      // Cycle(s) detected.
 	      if (cycleDetector.detectCycles()) {
 	         Iterator<String> iterator;
@@ -83,21 +79,20 @@ Contributed by Rob Janes:
 	            subCycle = cycleDetector.findCyclesContainingVertex(cycle);
 	            for (String sub : subCycle) {
 	               System.out.println("   " + sub);
-	               // Remove vertex so that this cycle is not encountered
-	               // again.
+	               // Remove vertex so that this cycle is not encountered again
 	               cycleVertices.remove(sub);
 	            }
 	         }
 	      }
 
-	      // No cycles.  Just output properly ordered vertices.
+	      // If no cycles are detected, output vertices topologically ordered
 	      else {
 	         String v;
 	         TopologicalOrderIterator<String, DefaultEdge> orderIterator;
 
 	         orderIterator =
 	            new TopologicalOrderIterator<String, DefaultEdge>(g);
-	         System.out.println("\nOrdering:");
+	         System.out.println("\nTopological Ordering:");
 	         while (orderIterator.hasNext()) {
 	            v = orderIterator.next();
 	            System.out.println(v);
@@ -106,7 +101,7 @@ Contributed by Rob Janes:
 	   }
 
 	   /**
-	    Generate two cases, one with cycles, this is depencencies and one
+	    Generate two cases, one with cycles, this is dependencies and one
 	    without.
 
 	    @param args Ignored.
