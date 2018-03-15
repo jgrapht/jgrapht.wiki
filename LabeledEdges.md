@@ -2,15 +2,16 @@ A simple example for dealing with labeling edges. Each edge has one of two label
 
 ```java
 import java.util.ArrayList;
-import org.jgrapht.**;
-import org.jgrapht.graph.**;
+import org.jgrapht.graph.ClassBasedEdgeFactory;
+import org.jgrapht.graph.DirectedMultigraph;
+import org.jgrapht.graph.DefaultEdge;
 
 public class LabeledEdges {
     private static final String friend = "friend";
     private static final String enemy = "enemy";
 
     public static void main(String[] args) {
-        DirectedGraph<String, RelationshipEdge> graph =
+        DirectedMultigraph<String, RelationshipEdge> graph =
             new DirectedMultigraph<String, RelationshipEdge>(
                     new ClassBasedEdgeFactory<String, RelationshipEdge>(RelationshipEdge.class));
 
@@ -23,7 +24,8 @@ public class LabeledEdges {
         // John is everyone's friend
         for (String person : people) {
             graph.addVertex(person);
-            graph.addEdge(people.get(0), person, new RelationshipEdge<String>(people.get(0), person, friend));
+            if(!person.equals(people.get(0)))
+                graph.addEdge(people.get(0), person, new RelationshipEdge<String>(people.get(0), person, friend));
         }
 
         // Apparently James doesn't really like John
@@ -64,6 +66,7 @@ public class LabeledEdges {
             return v2;
         }
 
+        @Override
         public String toString() {
             return label;
         }
