@@ -38,7 +38,7 @@ import org.jgrapht.Graph;
  * @author Minh Van Nguyen
  * @since 2008-01-17
  */
-public class DirectedgraphDemo
+public class DirectedGraphDemo
 {
     public static void main(String args[])
     {
