@@ -12,7 +12,6 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
 
 #  Developer Pages 
 
-* [[JGraphT Needs You|AdoptAHighway]]
 * [[Contributor Guidelines|Contributor-Guidelines]]
 * [[TODOs]]
 * [[Google Summer of Code 2018 - Project Ideas|Google-Summer-Of-Code-2018]]
