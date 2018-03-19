@@ -3,18 +3,22 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
 #  User Pages 
 
 * Sample code: [[DependencyDemo]], [[HelloWorld]], [[DirectedGraphDemo]], [[LabeledEdges]]
-* [Adapter Support for Graph Visualization using jGraph](http://jgrapht.org/visualizations.html)
+* [Adapter Support for Graph Visualization using JGraph](http://jgrapht.org/visualizations.html)
 * How are you using JGraphT? Tell the world at [[ProjectsUsingJGraphT]].
 * **Important**: Correct use of [[EqualsAndHashCode]] for vertex/edge objects
 * The philosophy behind the structure of JGraphT: [[Class Collaboration|Class-Collaboration-Patterns]]
-* [[MigrationTo0.7]]
 * [[RelatedProjects]]
 * [[Use In Academics|Using JGraphT In Academics]]
-* [[Relicensing]]
 
 #  Developer Pages 
 
-*   [[JGraphT Needs You|AdoptAHighway]]
-*   [[Contributor Guidelines|Contributor-Guidelines]]
-*   [[TODOs]]
-*   [[Google Summer of Code 2018 - Project Ideas|Google-Summer-Of-Code-2018]]
+* [[JGraphT Needs You|AdoptAHighway]]
+* [[Contributor Guidelines|Contributor-Guidelines]]
+* [[TODOs]]
+* [[Google Summer of Code 2018 - Project Ideas|Google-Summer-Of-Code-2018]]
+
+# Historical Pages
+
+* [[JGraphT Needs You|AdoptAHighway]]
+* [[Relicensing]]
+* [[MigrationTo0.7]]
