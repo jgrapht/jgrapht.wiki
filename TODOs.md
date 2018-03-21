@@ -9,6 +9,13 @@ some other area and submit a pull-request.
    - Write demo which transforms from DOT into GraphML
    - Write demo to execute shortest paths using A* and the ALT heuristic
 
+## Documentation
+   - Under 'User pages' write a page on how to use jgrapht is a new project. This includes some text on how to import the library into a new project through maven, or using the jar files. We should distinguish different IDEs (eclipse, intellij and netbeans)
+   - Update the demo code under 'User pages'. The current code is outdated as it refers to older interfaces that no longer exist. Moreover, a reference should be made to the test classes as they contain a lot of valuable examples. It would be infeasible to include and maintain an exhaustive set of demo pages.
+   - The developer guidelines (https://github.com/jgrapht/jgrapht/wiki/Contributor-Guidelines)  should be restructured. This currently is one very long page and the order of topics is not particularly intuitive. Having some quick links at the top would help too.
+   - Include some new wiki pages on git commands which are useful for contributors. See e.g. https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request
+   - ensure that all javadoc pages have proper math formatting (see for details: https://github.com/jgrapht/jgrapht/wiki/Contributor-Guidelines)
+
 ## Importers/Exporters
 
 ### GraphML
