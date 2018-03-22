@@ -23,4 +23,4 @@ The result should be written to standard output.
 
 If you have questions during development, please ask them on the jgrapht-gsoc forum so that you can get help from the community.  Do NOT send development-related questions to admin@jgrapht.org.
 
-Once you are happy with the final result, please send your github repository URL to admin@jgrapht.org and we'll take a look, give you some feedback, and possibly give you a followup exercise.
+Previously, GSoC mentors were reviewing warmup submissions, but we've stopped doing so now that the proposal submission deadline is close.  The warmup is still a useful exercise for familiarizing yourself with JGraphT, but there's no need to send us your solution at this point.
