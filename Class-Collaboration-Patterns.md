@@ -10,6 +10,7 @@ Most of the implementation classes which make up the JGraphT library fall into o
 *   Indexing algorithms: algorithms which compute and store properties of graphs, edges, and vertices for quick retrieval (e.g. NeighborIndex)
 *   Extenders: classes which extend JGraphT to interoperate with other packages (e.g. JGraphModelAdapter, MatrixExporter)
 *   Utilities: various generically useful methods
+
 With those categories in mind, the sections below explain some of the most common patterns.
 
 ## Avoid modifying an iterator or algorithm if you can achieve the same effect with a view ##
