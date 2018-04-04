@@ -74,6 +74,7 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
    - Implement methods for finding the maximum clique and the chromatic number of a chordal graph. This can be done with the perfect elimination order produced by ChordalityInspector.
    - Implement a WeakChordalityInspector. See http://www.cs.uoi.gr/~stavros/C-Papers/C-2004-SODA.pdf, http://doc.sagemath.org/html/en/reference/graphs/sage/graphs/weakly_chordal.html, http://www.ii.uib.no/~skeide/rec_wcg.pdf, https://webdocs.cs.ualberta.ca/~hayward/papers/iawcg.pdf. Wrt the last 2 references: the algorithms are a little bit more sophisticated and have own trade-offs. Both have O(m^2) running time complexity but different memory complexity - O(m^2) and O(n + m) respectively.
    - Implement minimum triangulation (http://www.ii.uib.no/~pinar/MCS-M.pdf). Use MCS and LexBFS for that.
+   - Add a `StrongChordalityInspector` (and `GraphTests.isStronglyChordal` method). See https://en.wikipedia.org/wiki/Strongly_chordal_graph
 
 ### graph connectivity
    - add method to `GraphTests` to check whether a graph is k-connected
