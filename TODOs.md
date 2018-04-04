@@ -63,7 +63,7 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 
 ### Planarity
    - add an algorithm which tests for planarity of a graph. If the graph is planar, then provide a graph embedding. This algorithm may also provide a method to check whether the graph contains for instance a Kuratowski subgraph (not containing such a subgraph is a necessary condition for planarity)
-   - add to the class GraphTests a boolean method isPlanar
+   - add a method `GraphTests.isPlanar`
 
 ### Line graphs
    - add method isLineGraph to GraphTests class
@@ -77,5 +77,15 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
    - Add a `StrongChordalityInspector` (and `GraphTests.isStronglyChordal` method). See https://en.wikipedia.org/wiki/Strongly_chordal_graph
 
 ### graph connectivity
-   - add method to `GraphTests` to check whether a graph is k-connected
+   - add method `GraphTests.isKConnected` to check whether a graph is k-connected
    - add algorithms to find the edge-connectivity and vertex connectivity of a graph. A good starting point is the paper "Computing Vertex Connectivity: New Bounds from Old Techniques" by Henzinger, Rao, Gabow, 2000
+
+### Graph Tests
+Several graph tests are still missing, including, but not limited to:
+   - `GraphTests.isPerfect`, `GraphTests.isWeaklyPerfect`, `GraphTests.isStronglyPerfect`. See http://mathworld.wolfram.com/PerfectGraph.html 
+   - `GraphTests.isMedian`. See https://en.wikipedia.org/wiki/Median_graph
+   - `GraphTests.isPlanar` (see planarity topic above)
+   - `GraphTests.isOuterPlanar` See https://en.wikipedia.org/wiki/Planar_graph#Outerplanar_graphs
+   - `GraphTests.isMaximalPlanar` See https://en.wikipedia.org/wiki/Planar_graph#Maximal_planar_graphs. A maximal planar graph is sometimes also called a Triangulated Graph (http://mathworld.wolfram.com/TriangulatedGraph.html), so perhaps a isTriangulated method would make sense. Notice that the term 'triangulated' also occurs in the context of chords. It needs to be verified (and clarified) what the relation is, to avoid any sort of confusion (see note number 2 in this wiki article https://en.wikipedia.org/wiki/Chordal_graph). 
+   - `GraphTests.isKConnected` (see connectivity topic above)
+   - `GraphTests.isLineGraph` (see line graph topic above)
