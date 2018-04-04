@@ -80,8 +80,12 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
    - add method `GraphTests.isKConnected` to check whether a graph is k-connected
    - add algorithms to find the edge-connectivity and vertex connectivity of a graph. A good starting point is the paper "Computing Vertex Connectivity: New Bounds from Old Techniques" by Henzinger, Rao, Gabow, 2000
 
-### Tutte polynomial
-   - Add an algorithm to compute the Tutte polynomial of a graph. For this we need a data structure to store and represent polynomials. Check compatibility with other algorithmic packages. See https://en.wikipedia.org/wiki/Tutte_polynomial and Computing Tutte Polynomials. Gary Haggard, David J. Pearce and Gordon Royle. In ACM Transactions on Mathematical Software, Volume 37(3), article 24, 2010. Preprint: http://homepages.ecs.vuw.ac.nz/~djp/files/TOMS10.pdf
+### Polynomials
+   - Tutte Polynomial: Add an algorithm to compute the Tutte polynomial of a graph. For this we need a data structure to store and represent polynomials. Check compatibility with other algorithmic packages. See https://en.wikipedia.org/wiki/Tutte_polynomial and Computing Tutte Polynomials. Gary Haggard, David J. Pearce and Gordon Royle. In ACM Transactions on Mathematical Software, Volume 37(3), article 24, 2010. Preprint: http://homepages.ecs.vuw.ac.nz/~djp/files/TOMS10.pdf
+   - Chromatic Polynomial: http://mathworld.wolfram.com/ChromaticPolynomial.html
+   - Flow Polynomial: http://mathworld.wolfram.com/FlowPolynomial.html
+   - Rank Polynomial: http://mathworld.wolfram.com/RankPolynomial.html
+   - Reliability Polynomial: http://mathworld.wolfram.com/ReliabilityPolynomial.html
 
 ### Graph Tests
 Several graph tests are still missing, including, but not limited to:
