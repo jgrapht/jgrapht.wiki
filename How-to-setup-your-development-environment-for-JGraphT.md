@@ -55,7 +55,7 @@ These instructions are based on the 2016.3 version of IntelliJ IDEA.
 
 See also the [help page](https://www.jetbrains.com/help/idea/2016.3/importing-project-from-maven-model.html) from JetBrains website.
 
-Setup the Java formatting rules and imports style to be similar with the ones we are using in Eclipse.
+Setup the Java formatting rules and imports style to be similar with the ones we are using in [Eclipse](#developing-using-eclipse).
 
 ### Developing using Netbeans ###
 
@@ -66,4 +66,4 @@ These instructions are based on the 8.1 version of Netbeans.
 - Select the jgrapht root directory
 - Click the `Open Project` button
 
-Setup the Java formatting rules and imports style to be similar with the ones we are using in Eclipse.
+Setup the Java formatting rules and imports style to be similar with the ones we are using in [Eclipse](#developing-using-eclipse).
