@@ -19,6 +19,9 @@ This tutorial explains how to setup your development environment such that you c
 * [Intellij IDEA](#developing-using-intellij-idea)
 * [Netbeans](#developing-using-netbeans)
 
+---
+---
+
 ### Developing using Eclipse ###
 
 These instructions are based on the Neon release of Eclipse.
