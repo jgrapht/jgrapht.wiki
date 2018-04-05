@@ -57,7 +57,7 @@ See also the [help page](https://www.jetbrains.com/help/idea/2016.3/importing-pr
 
 Setup the Java formatting rules and imports style to be similar with the ones we are using in Eclipse.
 
-### Developing using Netbeans{#netbeans_instructions} ###
+### Developing using Netbeans ###
 
 These instructions are based on the 8.1 version of Netbeans.
 
