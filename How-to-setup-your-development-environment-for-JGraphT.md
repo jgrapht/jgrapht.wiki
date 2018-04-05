@@ -1,0 +1,69 @@
+This tutorial explains how to setup your development environment such that you can start contributing to JGraphT. First, follow the general guidelines. Then following the guidelines for the IDEA of your choice.
+
+## General Guidelines ##
+
+1. Required software. The following software is required:
+    - recent version of [java SDK](http://www.oracle.com/technetwork/java/javase/downloads/)
+    - Some kind of IDE, e.g. [Intellij IDEA](https://www.jetbrains.com/idea/download/) or [Eclipse](https://www.eclipse.org/downloads/). We do not recommend using Netbeans due to its poor interoperability with Maven.
+    - [Apache Maven 3](https://maven.apache.org/download.cgi)
+    - [Git-scm](https://git-scm.com/download)
+
+2. Since JGraphT is hosted on Github, it is essential that you learn the basics of Git version control system. Here's a nice visual [tutorial](https://learngitbranching.js.org/)
+
+3. Create a Github [account](https://github.com/), [fork](https://help.github.com/articles/fork-a-repo/) jgrapht to your own repository and make a local [clone](https://help.github.com/articles/cloning-a-repository/) of the forked repository. Don't forget to [star](https://help.github.com/articles/about-stars/) the JGraphT repository :).
+
+4. Before you start developing, create a new working [branch](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging). Keep your master branch clean and in [sync](https://help.github.com/articles/syncing-a-fork/) with the upstream master of jgrapht; do **NOT** make modifications to your master branch. You will thank me later for this advice!
+
+5. Setup your IDE using the instructions below:
+* [Eclipse](#Developing-using-Eclipse)
+* [Intellij IDEA](#Developing-using-IntelliJ-IDEA)
+* [Netbeans](#Developing-using-Netbeans)
+
+### Developing using Eclipse ###
+
+These instructions are based on the Neon release of Eclipse.
+
+- From the Workbench File menu, choose Import
+- From Maven, select "Existing Maven Projects"
+- Browse to jgrapht directory
+- The root pom.xml and all subprojects should be automatically selected
+- Click the `Finish` button
+
+For the Java Code Style project settings, be sure to apply our project-specific settings (either globally in your workspace, or to all JGraphT subprojects):
+
+* For Java Code Style, Formatter, import jgrapht/etc/eclipse-formatter-settings.xml
+* For Java Code Style, Organize Imports, set number of imports needed for .* to 0 so that imports are always collapsed (please forget those dire warnings your grandmother told you about this being dangerous; it's a myth!)
+
+If you use a different IDE, please use equivalent settings.
+
+### Developing using IntelliJ IDEA ###
+
+These instructions are based on the 2016.3 version of IntelliJ IDEA.
+
+- Select Import Project
+- Browse to jgrapht directory
+- Select the jgrapht root directory
+- In the Import Project dialog, 
+   - Select `Import project from external model` and `Maven` as the external model. Hit Next.
+   - In the import options screen keep all options as default. Hit Next.
+   - In the profiles dialog screen keep all options unselected. Hit Next.
+   - In the next screen select only the `org.jgrapht:jgrapht` project. Hit Next.
+   - Select the project's SDK. You must select at least 1.8. If there is no 1.8 or higher version, you need to install one. See your operating system's documentation. Hit Next.
+   - Keep the project name and file location as is. Hit Finish.
+- Right click on the `jgrapht-io` project and run `Maven->Generate Sources and Update Folders`
+- Build project from the `Build` menu.
+
+See also the [help page](https://www.jetbrains.com/help/idea/2016.3/importing-project-from-maven-model.html) from JetBrains website.
+
+Setup the Java formatting rules and imports style to be similar with the ones we are using in Eclipse.
+
+### Developing using Netbeans{#netbeans_instructions} ###
+
+These instructions are based on the 8.1 version of Netbeans.
+
+- From the File menu, choose Open Project
+- Browse to jgrapht directory
+- Select the jgrapht root directory
+- Click the `Open Project` button
+
+Setup the Java formatting rules and imports style to be similar with the ones we are using in Eclipse.
