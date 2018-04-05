@@ -14,7 +14,7 @@ This tutorial explains how to setup your development environment such that you c
 
 4. Before you start developing, create a new working [branch](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging). Keep your master branch clean and in [sync](https://help.github.com/articles/syncing-a-fork/) with the upstream master of jgrapht; do **NOT** make modifications to your master branch. You will thank me later for this advice!
 
-5. Setup your IDE using the instructions below:
+5. Follow the instructions for your specific IDE:
 * [Eclipse](#developing-using-eclipse)
 * [Intellij IDEA](#developing-using-intellij-idea)
 * [Netbeans](#developing-using-netbeans)
