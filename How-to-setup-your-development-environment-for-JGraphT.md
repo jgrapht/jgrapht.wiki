@@ -1,6 +1,6 @@
-This tutorial explains how to setup your development environment such that you can start contributing to JGraphT. First, follow the general guidelines. Then follow the guidelines for the IDEA of your choice.
+This tutorial explains how to setup your development environment such that you can start contributing to JGraphT. First, follow the general Instructions. Then follow the guidelines for the IDEA of your choice.
 
-## General Guidelines ##
+## General Instructions ##
 
 1. Required software. The following software is required:
     - recent version of [java SDK](http://www.oracle.com/technetwork/java/javase/downloads/)
