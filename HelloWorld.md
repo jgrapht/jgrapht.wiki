@@ -53,7 +53,8 @@ public final class HelloJGraphT
     }
 
     /**
-     * Creates a toy directed graph based on URL objects that represents link structure.
+     * Creates a toy directed graph based on URL objects that represents link
+     * structure.
      *
      * @return a graph based on URL objects.
      */
