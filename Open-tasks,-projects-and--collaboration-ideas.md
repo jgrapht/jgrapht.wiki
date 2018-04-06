@@ -35,6 +35,14 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 ### Named graphs
    - Add named graphs. The result should be: `Graph<V,E> graph=NamedGraphs.PetersenGraph();` An overview of many named graphs can be found here: [sage](http://doc.sagemath.org/html/en/reference/graphs/sage/graphs/graph_generators.html#sage.graphs.graph_generators.GraphGenerators.ButterflyGraph). Note that the sage implementation is open source, so we may be able to reuse their named graph definitions. More named graphs: http://mathworld.wolfram.com/TuttePolynomial.html
 
+## Adapters
+
+### Mathematica Adapter
+   - Add an adapter which enables mathematica and JGraphT using [Mathematica's Java interface](http://reference.wolfram.com/language/JLink/guide/JavaInterface.html). This can be similar to our Guava interface and should be done in a separate module.
+
+### Matlab Adapter
+   - Add an adapter which enables Matlab and JGraphT using [Matlabs's Java interface](https://www.mathworks.com/help/matlab/matlab-engine-api-for-java.html). This can be similar to our Guava interface and should be done in a separate module. Matlab has limited support for [graph theory objects](https://www.mathworks.com/help/symbolic/graph-theory-1.html).
+
 ## Algorithms
 
 ### Shortest paths (org.jgrapht.alg.shortestpath)
@@ -83,7 +91,7 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 ### Graph Polynomials
 Add algorithms to compute a number of well-known [graph polynomials](https://en.wikipedia.org/wiki/Graph_polynomial). For this we need a new data structure to store and represent polynomials. This data structure needs to be compatible with other algorithmic packages. Consider using [Apache commons math](http://commons.apache.org/proper/commons-math/userguide/overview.html) and in particular the classes [PolynomialFunction](http://commons.apache.org/proper/commons-math/javadocs/api-3.6.1/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.html). Need to check whether a Multivariate version of the PolynomialFunction exists.
    - Tutte Polynomial: https://en.wikipedia.org/wiki/Tutte_polynomial and Computing Tutte Polynomials. Gary Haggard, David J. Pearce and Gordon Royle. In ACM Transactions on Mathematical Software, Volume 37(3), article 24, 2010. Preprint: http://homepages.ecs.vuw.ac.nz/~djp/files/TOMS10.pdf
-   - Chromatic Polynomial: http://mathworld.wolfram.com/ChromaticPolynomial.html
+   - Chromatic Polynomial: http://mathworld.wolfram.com/ChromaticPolynomial.html. Birkhoff and Lewis, Chromatic Polynomials, Trans. AMS, Vol. 60, p.355–451, 1946.
    - Flow Polynomial: http://mathworld.wolfram.com/FlowPolynomial.html
    - Rank Polynomial: http://mathworld.wolfram.com/RankPolynomial.html
    - Reliability Polynomial: http://mathworld.wolfram.com/ReliabilityPolynomial.html
