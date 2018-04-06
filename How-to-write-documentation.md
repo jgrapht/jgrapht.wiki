@@ -33,7 +33,9 @@ Here is a complete example:
 ```
 
 Another Partial Example:
-> ...This implementation of Edmond's algorithm has a runtime complexity of $O(m \alpha(m,n))$. Edmonds' original algorithm first appeared in Edmonds, J. Paths, trees, and flowers. Canadian Journal of Mathematics 17, 1965, pp. 449-467. This implementation however follows more closely the description provided in Tarjan, R.E. Data Structures and Network Algorithms. Society for Industrial and Applied Mathematics, 1983, chapter 9. In addition, the following sources were used for the implementation:...
+```
+...This implementation of Edmond's algorithm has a runtime complexity of $O(m \alpha(m,n))$. Edmonds' original algorithm first appeared in Edmonds, J. Paths, trees, and flowers. Canadian Journal of Mathematics 17, 1965, pp. 449-467. This implementation however follows more closely the description provided in Tarjan, R.E. Data Structures and Network Algorithms. Society for Industrial and Applied Mathematics, 1983, chapter 9. In addition, the following sources were used for the implementation:...
+```
 
 ## Inline comments ##
 It is important that you document long sequences of code and private functions. This enables other developers to understand your implementation, to extend your code with additional functionality, or to simply find and fix bugs.
