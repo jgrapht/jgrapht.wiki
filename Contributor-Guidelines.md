@@ -11,6 +11,9 @@ Tests should not require any network resources; if you've already gotten everyth
 
 Please use JUnit 4 annotations for all test cases (we've removed all references to the old JUnit 3 TestCase inheritance).
 
+## Javadoc and comments ##
+All classes and methods should be properly documented. See [["How to write documentation"|How-to-write-documentation]] for details.
+
 ## Coding Conventions ##
 
 The coding conventions for JGraphT are specified in `etc/eclipse-formatter-settings.xml`; follow the patterns you see in existing source files, but don't worry too much about the details, because we use Eclipse to automatically reformat all of the code as part of each release. Also, be sure to preserve existing authorship attribution, and give due credit to all contributors and external sources. And set your editor to use spaces only, never tabs.
@@ -30,6 +33,3 @@ mvn javadoc:aggregate
 ```
 
 should complete with no errors.
-
-## Javadoc and comments
-All classes and methods should be properly documented. See [["How to write documentation"|How-to-write-documentation]] for details.
