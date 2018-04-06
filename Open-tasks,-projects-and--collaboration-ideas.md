@@ -80,8 +80,8 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
    - add method `GraphTests.isKConnected` to check whether a graph is k-connected
    - add algorithms to find the edge-connectivity and vertex connectivity of a graph. A good starting point is the paper "Computing Vertex Connectivity: New Bounds from Old Techniques" by Henzinger, Rao, Gabow, 2000
 
-### Polynomials
-Add algorithms to compute a number of well-known graph polynomials. For this we need a new data structure to store and represent polynomials. This data structure needs to be compatible with other algorithmic packages.
+### Graph Polynomials
+Add algorithms to compute a number of well-known [graph polynomials](https://en.wikipedia.org/wiki/Graph_polynomial). For this we need a new data structure to store and represent polynomials. This data structure needs to be compatible with other algorithmic packages. Consider using [Apache commons math](http://commons.apache.org/proper/commons-math/userguide/overview.html) and in particular the classes [PolynomialFunction](http://commons.apache.org/proper/commons-math/javadocs/api-3.6.1/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.html). Need to check whether a Multivariate version of the PolynomialFunction exists.
    - Tutte Polynomial: https://en.wikipedia.org/wiki/Tutte_polynomial and Computing Tutte Polynomials. Gary Haggard, David J. Pearce and Gordon Royle. In ACM Transactions on Mathematical Software, Volume 37(3), article 24, 2010. Preprint: http://homepages.ecs.vuw.ac.nz/~djp/files/TOMS10.pdf
    - Chromatic Polynomial: http://mathworld.wolfram.com/ChromaticPolynomial.html
    - Flow Polynomial: http://mathworld.wolfram.com/FlowPolynomial.html
