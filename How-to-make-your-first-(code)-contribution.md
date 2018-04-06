@@ -19,19 +19,19 @@ It is very important that you strictly stick to this format. Copyright headers a
 ### b. Augmenting existing code. 
 Whenever you are making modifications to existing code, e.g. fixing a bug, or adding additional functionality, follow these steps:
   1. Make your modifications to the existing code. Keep style and structure consistent. Do **not** modify HISTORY.md or CONTRIBUTORS.md yourself; we do that for you. This prevents a lot of merge conflicts.
-  2. In case you added new functionality, write proper [[documentation|How-to-write-documentation]] and corresponding unit tests. ADD LINK TO TEST DESCR
+  2. In case you added new functionality, write proper [[documentation|How-to-write-documentation]] and corresponding unit [[tests|Contributor-Guidelines#unit-tests]].
   3. Run the existing unit tests to ensure that you didn't break anything.
   4. In case you made considerable modifications to a file (not just a typo), consider adding yourself to the `@author` list. Do **not** modify the Copyright header by adding your name to it! You are covered by the "and Contributors" clause in the copyright header.
   
 
 ### Finishing your contribution
 1. [Add, commit and push](https://help.github.com/articles/adding-a-file-to-a-repository-using-the-command-line/) your changes to your repository.
-2. Run:
+2. Verify whether your code passes all our tests, and meets our [[style|Contributor-Guidelines#style]] and [[code conventions|Contributor-Guidelines#code-conventions]]. To do this, run:
    ```
    mvn test
    mvn checkstyle:check -P checkstyle
    mvn javadoc:aggregate
    ```
    In case of errors/warnings, go back and fix them.
-3. Once you are satisfied (i.e completed your code, [[documentation|How-to-write-documentation]], and tests following the instructions above), create a [Pull Request](https://help.github.com/articles/creating-a-pull-request/). Provide a proper description for the reviewers: what is it that you are submitting? Are you fixing a bug? If so, describe the bug, and how you fixed it.
+3. Once you are satisfied (i.e completed your code, [[documentation|How-to-write-documentation]], and [[tests|Contributor-Guidelines#unit-tests]] following the instructions above), create a [Pull Request](https://help.github.com/articles/creating-a-pull-request/). Provide a proper description for the reviewers: what is it that you are submitting? Are you fixing a bug? If so, describe the bug, and how you fixed it.
 4. Wait for a code review. This may take some time. In case changes are required, add, commit and push your changes to your branch. The Pull Request gets [automatically updated](https://help.github.com/articles/committing-changes-to-a-pull-request-branch-created-from-a-fork/)
