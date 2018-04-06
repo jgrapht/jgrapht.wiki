@@ -3,8 +3,8 @@ Documentation and inline comments are obligatory. To make documentation as consi
 ## Javadoc
 All classes and methods should be properly documented. The javadoc at the beginning of a class should specifically mention:
 
-- First line is a short summary of the class, e.g. > Floyd-Warshall all-pairs shortest path algorithm.
-- Next lines/paragraphs define the concept, e.g. > A shortest-path in a graph is ...
+- First line is a short summary of the class, e.g. "Floyd-Warshall all-pairs shortest path algorithm".
+- Next lines/paragraphs define the concept, e.g. "A shortest-path in a graph is ..."
 - Next lines/paragraphs describe the class, e.g. a description of what the algorithm does.
 
 In case the class implements an algorithm, the Javadoc must mention:
