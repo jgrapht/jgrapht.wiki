@@ -9,7 +9,7 @@ In order to write a new class or package, follow these steps:
 `  * (C) Copyright <current year>-<current year>, by <your name> and Contributors.`<br>
 Here's an example:<br>
 ` * (C) Copyright 2017-2017, by Barak Naveh and Contributors.`<br>
-It is very important that you strictly adhere to this format. Copyright headers are updated by automated scripts. Deviation from the default format interferes with the automated update process.
+It is very important that you strictly adhere to this format. Copyright headers are updated by automated scripts; deviation from the default format interferes with the automated update process.
   2. Implement your classes. Have a look at the structure and style of existing classes with similar functionality. Do **not** modify HISTORY.md or CONTRIBUTORS.md yourself; we do that for you. This prevents a lot of merge conflicts.
   3. Every new class you write needs to be accompanied by [[tests|Contributor-Guidelines#unit-tests]]
   4. Write proper [[documentation|How-to-write-documentation]].
