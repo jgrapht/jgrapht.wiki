@@ -22,6 +22,20 @@ Math is included in javadoc in the same was as you would write math in latex doc
 
 For more details on math functionality in latex, see [Latex math](https://en.wikibooks.org/wiki/LaTeX/Mathematics) and [Latex advanced math](https://en.wikibooks.org/wiki/LaTeX/Advanced_Mathematics).
 
+Here is a complete example:
+```
+/**
+ * Compute the <a href="http://mathworld.wolfram.com/GraphEccentricity.html">eccentricity</a> of
+ * each vertex in the graph. The eccentricity of a vertex $u$ is defined as $\max_{v}d(u,v)$,
+ * where $d(u,v)$ is the shortest path between vertices $u$ and $v$. If the graph is
+ * disconnected, the eccentricity of each vertex is {@link Double#POSITIVE_INFINITY}. The
+ * runtime complexity of this method is $O(n^2+L)$, where $L$ is the runtime complexity of the
+ * shortest path algorithm provided during construction of this class.
+ *
+ * @return a map containing the eccentricity of each vertex.
+ */
+```
+
 Notes:
 
 - if you get an error `--allow-script-in-comments` while trying to build Javadoc, upgrade your JDK to Java 8 u121 or later.
