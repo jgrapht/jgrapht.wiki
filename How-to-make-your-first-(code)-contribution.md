@@ -5,13 +5,13 @@ Contributions to JGraphT can be made in many forms: through code, by answering q
 
 ### a. Writing a new class or package.
 In order to write a new class or package, follow these steps:
-  1. Each new class you add needs a copyright header. This header can be found in any of the existing classes. Simply copy and paste the header. The only modifications you are allowed to make to the header are the year, and your name on the first line. The first line of the header should read:<br> 
+  1. Each new class you add needs a copyright header. This header can be found in any of the existing classes. Simply _copy and paste_ the header. The _only_ modifications you are allowed to make to the header are the year, and your name on the first line. The first line of the header should read:<br> 
 `  * (C) Copyright <current year>-<current year>, by <your name> and Contributors.`<br>
 Here's an example:<br>
 ` * (C) Copyright 2017-2017, by Barak Naveh and Contributors.`<br>
 It is very important that you strictly stick to this format. Copyright headers are updated by automated scripts. Deviation from the default format interferes with the automated update process.
   2. Implement your classes. Have a look at the structure and style of existing classes with similar functionality. Do **not** modify HISTORY.md or CONTRIBUTORS.md yourself; we do that for you. This prevents a lot of merge conflicts.
-  3. Every new class you write needs to be accompanied by a Tests ADD LINK TO TEST DESCR.
+  3. Every new class you write needs to be accompanied by [[tests|Contributor-Guidelines#unit-tests]]
   4. Write proper [[documentation|How-to-write-documentation]].
   5. OPTIONAL: Whenever you implement a new algorithm, make sure to place it in the right package. Moreover, your algorithm should implement the correct interface from `org.jgrapht.alg.interfaces`. If no suitable package exists, create a new one, and add a new `package-info.java` file containing the package description. If applicable, consider adding a new interface to `org.jgrapht.alg.interfaces`.
 
