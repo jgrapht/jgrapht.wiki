@@ -1,13 +1,13 @@
 Documentation and inline comments are obligatory. To make documentation as consistent as possible among all classes, make sure to follow these guidelines.
 
 ## Javadoc
-All classes and methods should be properly documented. The javadoc at the beginning of a class should specifically mention:
+All classes and methods should be properly documented. The javadoc at the beginning of a class should specifically state:
 
 - First line is a short summary of the class, e.g. "Floyd-Warshall all-pairs shortest path algorithm".
 - Next lines/paragraphs define the concept, e.g. "A shortest-path in a graph is ..."
 - Next lines/paragraphs describe the class, e.g. a description of what the algorithm does.
 
-In case the class implements an algorithm, the Javadoc must mention:
+In case the class implements an algorithm, the Javadoc must state:
 - the [runtime complexity](https://en.wikipedia.org/wiki/Time_complexity) of the algorithm.
 - the source (academic paper/book) which first described the algorithm.
 - the books/papers/websites you used to create this specific implementation.
