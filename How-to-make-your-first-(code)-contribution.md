@@ -26,7 +26,7 @@ Whenever you are making modifications to existing code, e.g. fixing a bug, or ad
 
 ### Finishing your contribution
 1. [Add, commit and push](https://help.github.com/articles/adding-a-file-to-a-repository-using-the-command-line/) your changes to your repository.
-2. Verify whether your code passes all our tests, and meets our [[style|Contributor-Guidelines#style]] and [[code conventions|Contributor-Guidelines#code-conventions]]. To do this, run:
+2. Verify whether your code passes all our tests, and meets our [[style|Contributor-Guidelines#style]] and [[coding conventions|Contributor-Guidelines#coding-conventions]]. To do this, run:
    ```
    mvn test
    mvn checkstyle:check -P checkstyle
