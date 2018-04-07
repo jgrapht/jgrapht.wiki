@@ -15,6 +15,7 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
 * [[How to setup your development environment for JGraphT|How-to-setup-your-development-environment-for-JGraphT]]
 * [[How to make your first (code) contribution|How-to-make-your-first-(code)-contribution]]
   * [[Contributor Guidelines|Contributor-Guidelines]]
+  * [[Coding and Style Conventions|Coding-and-Style-Conventions]]
   * [[How to write documentation|How-to-write-documentation]]
   * [[Deprecation Policy|Deprecation-Policy]]
 * [[Open tasks, projects and collaboration ideas|Open-tasks,-projects-and--collaboration-ideas]]
