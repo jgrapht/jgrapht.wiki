@@ -40,9 +40,9 @@ Another Partial Example:
 It is important that you document long sequences of code and private functions. This enables other developers to understand your implementation, to extend your code with additional functionality, or to simply find and fix bugs.
 
 ## Math in Javadoc ##
-Math (functions/equations/...) can be incorporated in jgrapht's javadoc using latex. Mathjax is used to automatically render the equations. 
+Math (functions/equations/...) are incorporated in jgrapht's javadoc using latex. Mathjax is used to automatically render the equations. 
 
-Math is included in javadoc in the same was as you would write math in latex documents. To write inline math, wrap equations in `$` signs. E.g. this `$4+3$` is an inline equation. To write larger blocks of math, wrap the equations in brackets: `\[ 4+3 \]`.
+Math is included in javadoc in the same ways as you would write math in latex documents. To write inline math, wrap equations in `$` signs. E.g. this `$4+3$` is an inline equation. To write larger blocks of math, wrap the equations in brackets: `\[ 4+3 \]`.
 
 For more details on math functionality in latex, see [Latex math](https://en.wikibooks.org/wiki/LaTeX/Mathematics) and [Latex advanced math](https://en.wikibooks.org/wiki/LaTeX/Advanced_Mathematics).
 
