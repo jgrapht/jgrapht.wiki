@@ -13,3 +13,9 @@ Please use JUnit 4 annotations for all test cases (we've removed all references 
 
 ## Javadoc and comments ##
 All classes and methods should be properly documented. See [["How to write documentation"|How-to-write-documentation]] for details.
+
+## Coding and Style Conventions ##
+All classes must follow our standardized [[Coding and Style Conventions|Coding-and-Style-Conventions]]
+
+## Deprecation policy ##
+JGraphT maintains a one-version-backwards compatibility. For details, see our [[Deprecation Policy|Deprecation-policy]]
