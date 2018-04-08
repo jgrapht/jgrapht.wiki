@@ -9,7 +9,7 @@ The build is set up to turn on all lint warnings for most packages; for legacy c
 All code submitted needs to be accompanied by working JUnit tests which cover its functionality. The naming scheme for test classes is: `<ClassName>Test`. For instance, the `HierholzerEulerianCycle` class has a corresponding test class `HierholzerEulerianCycleTest`. Test classes also need a copyright header.
 Tests should not require any network resources; if you've already gotten everything working with full network connectivity, you should then be able to unplug your network cable, walk into a Faraday cage on Mars, type `mvn test`, and see BUILD SUCCESS at the end.
 
-Please use JUnit 4 annotations for all test cases (we've removed all references to the old JUnit 3 TestCase inheritance).
+Please use JUnit 4 annotations for all test cases (we've removed all references to the old JUnit 3 TestCase inheritance). Also, whenever applicable, use [assertions](https://docs.oracle.com/javase/8/docs/technotes/guides/language/assert.html) in your code.
 
 ## Javadoc and comments ##
 All classes and methods should be properly documented. See [["How to write documentation"|How-to-write-documentation]] for details.
