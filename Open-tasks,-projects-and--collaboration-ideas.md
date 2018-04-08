@@ -84,6 +84,9 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
    - Implement minimum triangulation (http://www.ii.uib.no/~pinar/MCS-M.pdf). Use MCS and LexBFS for that.
    - Add a `StrongChordalityInspector` (and `GraphTests.isStronglyChordal` method). See https://en.wikipedia.org/wiki/Strongly_chordal_graph
 
+### Cliques
+Implement exact and heuristic methods to find the largest clique in a graph. A starting point would be [cliquer](https://users.aalto.fi/~pat/cliquer.html) and the well-known paper A fast algorithm for the maximum clique problem by Patrick Östergård. The new algorithms should be implemented in the `org.jgrapht.alg.clique` package and implement a new clique interface. This [PR](https://github.com/jgrapht/jgrapht/pull/249/files) could give some inspiration.
+
 ### graph connectivity
    - add method `GraphTests.isKConnected` to check whether a graph is k-connected
    - add algorithms to find the edge-connectivity and vertex connectivity of a graph. A good starting point is the paper "Computing Vertex Connectivity: New Bounds from Old Techniques" by Henzinger, Rao, Gabow, 2000
