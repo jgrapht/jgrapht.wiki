@@ -1,1 +1,0 @@
-If you are using JGraphT in the context of your studies and/or your thesis you can cite [JGraphT](http://www.jgrapht.org/) as reference.
