@@ -11,6 +11,7 @@ In case the class implements an algorithm, the Javadoc must state:
 - the [runtime complexity](https://en.wikipedia.org/wiki/Time_complexity) of the algorithm.
 - the source (academic paper/book) which first described the algorithm.
 - the books/papers/websites you used to create this specific implementation.
+- identify books/papers/websites which describe approaches to improve the current implementation (E.g. "Future optimizations/extensions of this class could include...") or "A faster method can be found in ..."
 
 Here is a complete example:
 ```
