@@ -11,7 +11,7 @@ public class LabeledEdges {
     private static final String enemy = "enemy";
 
     public static void main(String[] args) {
-        DirectedMultigraph<String, RelationshipEdge> graph =
+        Graph<String, RelationshipEdge> graph =
             new DirectedMultigraph<String, RelationshipEdge>(
                     new ClassBasedEdgeFactory<String, RelationshipEdge>(RelationshipEdge.class));
 
