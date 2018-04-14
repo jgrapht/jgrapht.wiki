@@ -25,7 +25,7 @@ Contributed by Rob Janes:
 	    */
 	   public static void test(boolean createCycles) {
 	      CycleDetector<String, DefaultEdge> cycleDetector;
-	      DefaultDirectedGraph<String, DefaultEdge> g;
+	      Graph<String, DefaultEdge> g;
 
 	      g = new DefaultDirectedGraph<String, DefaultEdge>(
 	         DefaultEdge.class);
