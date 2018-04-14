@@ -110,3 +110,6 @@ Several graph tests are still missing, including, but not limited to:
    - `GraphTests.isLineGraph` (see line graph topic above)
    - `GraphTests.isBergeGraph` See http://mathworld.wolfram.com/BergeGraph.html. Clarify the difference between `GraphTests.isWeaklyChordal` and `GraphTests.isBerge`. For the implementation, see the paper Recognizing Berge Graphs" (2003) by Chudnovsky, Cornuejols, Liu, Seymour and Vuskovic and the abandoned [PR #193](https://github.com/jgrapht/jgrapht/pull/193)
    - `GraphTests.isChordlessGraph`see http://mathworld.wolfram.com/ChordlessGraph.html. Related to this are algorithms which detect chordless cycles in the graph.
+
+### Vertex Cover
+   - Refactor `org.jgrapht.alg.VertexCoverTest`. Structure should be similar to `MaximumFlowAlgorithmTest` with an `abstract VertexCoverAlgorithm<V> createSolver()` method.
