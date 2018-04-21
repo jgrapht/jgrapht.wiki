@@ -7,7 +7,7 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
 * How are you using JGraphT? Tell the world at [[ProjectsUsingJGraphT]].
 * **Important**: Correct use of [[EqualsAndHashCode]] for vertex/edge objects
 * The philosophy behind the structure of JGraphT: [[Class Collaboration|Class-Collaboration-Patterns]]
-* [[RelatedProjects]]
+* [[Projects using JGraphT]|[RelatedProjects]]
 * [[How to cite JGraphT|How-to-cite-JGraphT]]
 
 #  Developer Pages 
