@@ -9,6 +9,7 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
 * The philosophy behind the structure of JGraphT: [[Class Collaboration|Class-Collaboration-Patterns]]
 * [[Other graph libraries and related projects|RelatedProjects]]
 * [[How to cite JGraphT|How-to-cite-JGraphT]]
+* [[Getting Support |Getting-Support]]
 
 #  Developer Pages 
 
