@@ -2,7 +2,7 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
 
 #  User Pages 
 
-* [[How to sue JGraphT in your projects|How-to-use-JGraphT-in-your-projects]]
+* [[How to use JGraphT in your projects|How-to-use-JGraphT-in-your-projects]]
 * Sample code: [[DependencyDemo]], [[HelloWorld]], [[DirectedGraphDemo]], [[LabeledEdges]]
 * [Adapter Support for Graph Visualization using JGraph](http://jgrapht.org/visualizations.html)
 * How are you using JGraphT? Tell the world at [[ProjectsUsingJGraphT]].
