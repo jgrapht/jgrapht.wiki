@@ -1,4 +1,4 @@
-<!--work in progress by vivek talreja-->
+### work in progress by vivek talreja ###
 
 This tutorial explains How to use JGraphT in your projects such that you can create graphs based on: Strings, URLs, XML documents, etc. You can even create graphs of graphs! First, follow the General Instructions. Then follow the guidelines for the IDE of your choice.
 
