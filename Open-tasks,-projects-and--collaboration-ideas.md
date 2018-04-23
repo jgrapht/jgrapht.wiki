@@ -11,10 +11,14 @@ some other area and submit a pull-request.
 
 ## Documentation
    - Under 'User pages' write a page on how to use jgrapht is a new project. This includes some text on how to import the library into a new project through maven, or using the jar files. We should distinguish different IDEs (eclipse, intellij and netbeans)
-   - Update the demo code under 'User pages'. The current code is outdated as it refers to older interfaces that no longer exist. Moreover, a reference should be made to the test classes as they contain a lot of valuable examples. It would be infeasible to include and maintain an exhaustive set of demo pages.
-   - The developer guidelines (https://github.com/jgrapht/jgrapht/wiki/Contributor-Guidelines)  should be restructured. This currently is one very long page and the order of topics is not particularly intuitive. Having some quick links at the top would help too.
+   - Add structure to the pages under 'User Pages'. Currently it's a mess: an enumeration of unrelated topics. Feel free to introduce subcategories if that makes things better.
+   - https://github.com/jgrapht/jgrapht/wiki/How-to-setup-your-development-environment-for-JGraphT, refers to older versions of the software (check and update to latest IDEs).
+   - Update the demo code under 'User pages':
+      - add a reference the test classes; they contain a lot of valuable examples.
+      - Introduce some tutorial/documentation structure. Perhaps something like: https://graph-tool.skewed.de/static/doc/index.html.
+      - It would be interesting to look for a possibility to inline code snippets. See this [project](See this project for details: https://github.com/BurdetteLamar/markdown_helper ) (note: first investigate how doable this is, or whether there are other alternative approaches). By inlining code from our repository, we don't have to manually update our Demo section. For inlining, check whether there is an easy way to do this.
+      - Revise the demos. Make some clearly structured demos. Add demos on "Basic Graph Operations on Undirected Graphs", "Basic Graph Operations on Directed Graphs", "Importing a Graph from an External Format"
    - Include some new wiki pages on git commands which are useful for contributors. See e.g. https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request
-   - ensure that all javadoc pages have proper math formatting (see for details: https://github.com/jgrapht/jgrapht/wiki/Contributor-Guidelines)
 
 ## Importers/Exporters
 
