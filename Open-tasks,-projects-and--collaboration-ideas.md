@@ -36,8 +36,9 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 ### XGMML
    - Add support for [XGMML](http://wiki.cytoscape.org/XGMML)
 
-### Named graphs
-   - Add named graphs. The result should be: `Graph<V,E> graph=NamedGraphs.PetersenGraph();` An overview of many named graphs can be found here: [sage](http://doc.sagemath.org/html/en/reference/graphs/sage/graphs/graph_generators.html#sage.graphs.graph_generators.GraphGenerators.ButterflyGraph). Note that the sage implementation is open source, so we may be able to reuse their named graph definitions. More named graphs: http://mathworld.wolfram.com/TuttePolynomial.html
+### Named graphs and Generators
+   - Add named graphs. The result should be: `Graph<V,E> graph=NamedGraphs.PetersenGraph();` An overview of many named graphs can be found [here](http://doc.sagemath.org/html/en/reference/graphs/sage/graphs/graph_generators.html#sage.graphs.graph_generators.GraphGenerators.ButterflyGraph). Note that the sage implementation is open source, so we may be able to reuse their named graph definitions. More named graphs: http://mathworld.wolfram.com/TuttePolynomial.html
+   - We are still missing a lot of [generators](https://networkx.github.io/documentation/latest/reference/generators.html)
 
 ## Adapters
 
