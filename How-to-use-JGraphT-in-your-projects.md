@@ -25,7 +25,7 @@ Follow the instructions for your specific IDE:
 Initialize Eclipse IDE, (optional not mandatory) use the [latest](http://www.eclipse.org/downloads/) version of Eclipse IDE for Java EE Developers version Neon or Oxygen either.
 
 1. Open up the WorkSpace of your Project, else create new WorkSpace.
-2. Make sure you have [Maven plugin](https://github.com/Vivek1012/jgrapht/wiki/Maven-Plugin-Installation-Guid) installed in your Eclipse IDE.
+2. Make sure you have [Maven plugin](https://github.com/jgrapht/jgrapht/wiki/Maven-Plugin-Installation-Guide) installed in your Eclipse IDE.
 3. Create new Project.
    * Go to **File** -> **New** -> **Maven Project**
    * Use default WorkSpace location or browse for other WorkSpace, Click **Next**
