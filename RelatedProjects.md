@@ -8,9 +8,13 @@ Here are some links to other pages and projects devoted to graph-theory-related 
 - [networkX](https://networkx.github.io/) Supports Python
 - [Sage](http://www.sagemath.org) Python
 - [Graph-Tool](https://graph-tool.skewed.de/) Python
+- [LEDA](http://www.algorithmic-solutions.com/leda/index.htm)  C/C++
+- [Apache commons graph](http://commons.apache.org/sandbox/commons-graph/) Java
+
 
 Here are some links to other pages and projects devoted to graph visualization:
 
 - [yFiles](http://www.yworks.com/en/products_yfiles_about.htm)
 - [JGraph](http://www.jgraph.com/)
 - [Gephi](https://gephi.org)
+- [Big Faceless Graph Library](http://bfo.com/products/graph/)
