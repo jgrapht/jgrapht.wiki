@@ -21,10 +21,10 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
   * [[How to write documentation|How-to-write-documentation]]
   * [[Deprecation Policy|Deprecation-Policy]]
 * [[Open tasks, projects and collaboration ideas|Open-tasks,-projects-and--collaboration-ideas]]
-* [[Google Summer of Code 2018 - Project Ideas|Google-Summer-Of-Code-2018]]
 
 # Historical Pages
 
+* [[Google Summer of Code 2018 - Project Ideas|Google-Summer-Of-Code-2018]]
 * [[JGraphT Needs You|AdoptAHighway]]
 * [[Relicensing]]
 * [[MigrationTo0.7]]
