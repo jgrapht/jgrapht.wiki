@@ -1,6 +1,6 @@
 JGraphT maintains a one-version-backwards compatibility. This means that from one version to the next, method signatures or return types cannot be modified, and classes/methods cannot be deleted. Instead, the method/class should become deprecated.
 To deprecate a class/method:
-1. At a `@Deprecated` tag
+1. Add a `@Deprecated` tag
 2. In the enclosed javadoc, add a deprecation tag explaining why the method/class got deprecated, e.g. `@deprecated Moved class to new package org.jgrapht.connectivity`
 
 Here's a complete example. Imagine that we want to change the return type of an existing method `Map<V,Integer> getColoring()` to some new type `Coloring`, but we want to retain the name of the original method.  We can do that in two release cycles:
