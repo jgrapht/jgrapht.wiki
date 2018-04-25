@@ -53,6 +53,8 @@ Now you can import any JGraphT library in your source Project simply using (impo
 
 
 ## Developing using IntelliJ IDEA ##
+These instructions assume that you are starting a new Java project, or you have an existing java project. Notice that JGraphT requires Java 8.
+
 ### Importing JGraphT through Maven (preferred)
 The general instructions to import a library through maven in IntelliJ can be found [here](https://www.jetbrains.com/help/idea/library.html)
 1. In IntelliJ IDEA, libraries can be defined in the **Project Structure** dialog. **Go to File | Project Structure**, or press **Ctrl+Shift+Alt+S**
