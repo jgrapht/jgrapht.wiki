@@ -1,6 +1,7 @@
 Here are some links to other pages and projects devoted to graph-theory-related stuff:
 
 - [challenge9](http://www.dis.uniroma1.it/%7Echallenge9)
+- [Guava com.google.common.graph](https://github.com/google/guava/wiki/GraphsExplained)
 - [JUNG](http://jung.sourceforge.net/)
 - [Graphviz](http://www.graphviz.org/)
 - [Boost Graph Library](http://www.boost.org/libs/graph/)
