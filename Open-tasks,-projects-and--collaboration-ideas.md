@@ -53,7 +53,7 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 ### Shortest paths (org.jgrapht.alg.shortestpath)
    - Implement Bidirectional A* 
    - Add Eppstein's k-shortest paths algorithm
-   - Add shortest path hierarchies
+   - Add shortest path contraction hierarchies and implement large scale routing algorithms
 
 ### Matchings (org.jgrapht.alg.matching)
   - Maximum Cardinality Matching in general graphs: Replace `EdmondsBlossomShrinking.java` which runs in O(N^4) by Micali and Vazirani's algorithm which runs in O(sqrt(N)*M). The algorithm can be found here:  Micali, Silvio; Vazirani, Vijay (1980). An O(V1/2E) algorithm for finding maximum matching in general graphs. 21st Annual Symposium on Foundations of Computer Science,. IEEE Computer Society Press, New York. pp. 17–27.
