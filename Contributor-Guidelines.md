@@ -11,6 +11,10 @@ Tests should not require any network resources; if you've already gotten everyth
 
 Please use JUnit 4 annotations for all test cases (we've removed all references to the old JUnit 3 TestCase inheritance). Also, whenever applicable, use [assertions](https://docs.oracle.com/javase/8/docs/technotes/guides/language/assert.html) in your code.
 
+## Slow Running Tests ##
+Some tests in the library require a considerable amount of time since they are verifying algorithmic correctness
+over a large number of graph instances. Such tests are separated from the rest using annotations such as `@Category(SlowTests.class)` and are not executed by default when issuing `mvn test`. These slow tests are only executed during the `integration-test` phase of the Maven lifecycle. Thus, you can execute the full test suite including these slow tests by issuing `mvn verify`. Make sure that you do that before submitting a pull-request.
+
 ## Javadoc and comments ##
 All classes and methods should be properly documented. See [["How to write documentation"|How-to-write-documentation]] for details.
 
