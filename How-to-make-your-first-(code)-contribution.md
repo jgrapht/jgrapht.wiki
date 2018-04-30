@@ -30,7 +30,7 @@ Whenever you are making modifications to existing code, e.g. fixing a bug, or ad
 2. Verify whether your code passes all our tests, and meets our [[style|Contributor-Guidelines#style]] and [[coding conventions|Contributor-Guidelines#coding-conventions]]. To do this, run:
    ```
    mvn clean
-   mvn test
+   mvn verify
    mvn checkstyle:check -P checkstyle
    mvn javadoc:aggregate
    ```
