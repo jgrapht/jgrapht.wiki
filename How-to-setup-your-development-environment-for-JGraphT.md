@@ -31,7 +31,7 @@ You can use the following common examples to run tests from the command line:
 * `mvn -Dtest=CycleDetectorTest test`:  run all tests in the named class
 * `mvn -Dtest=CycleDetectorTest#testDirectedWithCycle test`:  run the single test method specified in the named class
 
-There are [additional variations](http://maven.apache.org/surefire/maven-surefire-plugin/examples/single-test.html) as well.  Due to the way the surefire plugin works when multiple projects are present, if you run with the -Dtest option from the top level, mvn will report a BUILD FAILURE regardless of the test results.  To avoid this, run from the relevant subdirectory such as `jgrapht-core` instead.
+There are [additional variations](http://maven.apache.org/surefire/maven-surefire-plugin/examples/single-test.html) as well.  Due to the way the surefire plugin works when multiple projects are present, if you run with the -Dtest option from the top level, mvn will report a BUILD FAILURE regardless of the test results.  To avoid this, (a) run from the relevant subdirectory such as `jgrapht-core` or (b) use the `-DfailIfNoTests=false` flag.
 
 ---
 
