@@ -20,6 +20,17 @@ This tutorial explains how to setup your development environment such that you c
 * [Netbeans](#developing-using-netbeans)
 
 ---
+
+### Running Tests
+
+You can use the following variations to run tests from the command line:
+
+* `mvn test`:  all fast-running unit tests
+* `mvn verify`:  all unit and integration tests
+* `mvn -Dtest=PerformanceTestSuite test`:  run all performance tests
+* `mvn -Dtest=CycleDetectorTest test`:  run all tests in the named class
+* `mvn -Dtest=CycleDetectorTest#testDirectedWithCycle test`:  run the single test method specified in the named class
+
 ---
 
 ### Developing using Eclipse ###
