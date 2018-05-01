@@ -39,6 +39,8 @@ For the Java Code Style project settings, be sure to apply our project-specific 
 
 If you use a different IDE, please use equivalent settings.
 
+When you use the **Run As/JUnit Test** menu option, by default Eclipse will run all tests.  This includes performance tests and long-running integration tests, which usually you don't want during development.  Instead, you can either run tests individually, or you can run the predefined suite of all fast-running tests.  To do this, under the **jgrapht-core** project, browse to **src/test/java** and then expand the **org.jgrapht** package.  Right-click **FastTestSuite.java** and then execute the **Run As/JUnit Test** menu option to run the suite.  There are also suites defined for performance tests and integration tests.
+
 ### Developing using IntelliJ IDEA ###
 
 These instructions are based on the 2016.3 version of IntelliJ IDEA.
