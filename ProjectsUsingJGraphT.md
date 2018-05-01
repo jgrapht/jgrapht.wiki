@@ -1,9 +1,7 @@
 Here are some projects which use JGraphT (add yours here):
 
-- Aaron Harnly at Columbia University is using JGraphT for [role prediction based on analysis of email content and communication topology](http://harnly.net/research.html).
 - The [Volta project](http://volta.sourceforge.net/) uses JGraphT for modeling control flow graphs in Java.
 - [http://mapmyindia.com](http://mapmyindia.com)
-- [TextRank](http://www.paperoftheweek.com/2007/02/03/addendum-to-textrank/)
 - [Ontology example](http://sujitpal.blogspot.com/2008/05/modeling-ontology-in-memory-with.html)
 - [GrALoG - a tool to edit/visualize mathematical structures and algorithms running on them](http://gralog.sourceforge.net/)
 - [Cascading](http://www.cascading.org/)
@@ -11,3 +9,8 @@ Here are some projects which use JGraphT (add yours here):
 - [http://www.graphclasses.org](http://www.graphclasses.org) - The Information System on Graph Classes and their Inclusions (ISGCI) uses JGraphT to record the relations between graph classes.
 - [REWOO Scope](http://www.rewoo.de) We use JGraphT as an important part of our enterprise content management system REWOO Scope, to model dependencies created by an excel-like formula language.
 - [XML Boiler](https://github.com/vporton/xml-boiler) Automatic conversion of XML documents and its parts based on RDF data for XML namespaces
+
+Historical:
+
+
+- Aaron Harnly at Columbia University used JGraphT for role prediction based on analysis of email content and communication topology
