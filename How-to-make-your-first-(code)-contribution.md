@@ -12,7 +12,7 @@ Here's an example:<br>
 ` * (C) Copyright 2017-2017, by Barak Naveh and Contributors.`<br>
 It is very important that you strictly adhere to this format. Copyright headers are updated by automated scripts; deviation from the default format interferes with the automated update process.
   2. Implement your classes. Have a look at the structure and style of existing classes with similar functionality. Do **not** modify HISTORY.md or CONTRIBUTORS.md yourself; we do that for you. This prevents a lot of merge conflicts.
-  3. Every new class you write needs to be accompanied by [[tests|Contributor-Guidelines#unit-tests]]
+  3. Every new class you write needs to be accompanied by [[tests|How-to-write-unit-tests]]
   4. Write proper [[documentation|How-to-write-documentation]].
   5. OPTIONAL: Whenever you implement a new algorithm, make sure to place it in the right package. Moreover, your algorithm should implement the correct interface from `org.jgrapht.alg.interfaces`. If no suitable package exists, create a new one, and add a new `package-info.java` file containing the package description. If applicable, consider adding a new interface to `org.jgrapht.alg.interfaces`.
 
