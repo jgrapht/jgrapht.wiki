@@ -18,21 +18,6 @@ This tutorial explains how to setup your development environment such that you c
 * [Eclipse](#developing-using-eclipse)
 * [Intellij IDEA](#developing-using-intellij-idea)
 * [Netbeans](#developing-using-netbeans)
-
----
-
-### Running Tests
-
-You can use the following common examples to run tests from the command line:
-
-* `mvn test`:  all fast-running unit tests
-* `mvn verify`:  all unit and integration tests
-* `mvn -Dtest=PerformanceTestSuite test`:  run all performance tests
-* `mvn -Dtest=CycleDetectorTest test`:  run all tests in the named class
-* `mvn -Dtest=CycleDetectorTest#testDirectedWithCycle test`:  run the single test method specified in the named class
-
-There are [additional variations](http://maven.apache.org/surefire/maven-surefire-plugin/examples/single-test.html) as well.  Due to the way the surefire plugin works when multiple projects are present, if you run with the -Dtest option from the top level, mvn will report a BUILD FAILURE regardless of the test results.  To avoid this, (a) run from the relevant subdirectory such as `jgrapht-core` or (b) use the `-DfailIfNoTests=false` flag.
-
 ---
 
 ### Developing using Eclipse ###
