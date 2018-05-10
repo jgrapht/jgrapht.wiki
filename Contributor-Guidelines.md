@@ -5,7 +5,7 @@ The command "mvn install" must run through with no errors and no warnings. We do
 The build is set up to turn on all lint warnings for most packages; for legacy code such as some of the experimental classes and the JGraph adapter, the build is set up to disable warnings from javac. Likewise, this code has explicit `@SuppressWarnings` annotations to disable the warnings per-method in IDE's. If you are using Eclipse, verify that your changes do not cause any unsupressed warnings for a full build. New code really shouldn't be adding any new warnings unless you are working on an existing class which was already failing lint, so try not to add any new SuppressWarnings annotations.
 
 ## Unit Tests ##
-All code submitted needs to be accompanied by working JUnit tests. See [["How to write unit tests"|How-to-write-unit-tests]] for details.
+All code submitted needs to be accompanied by working JUnit tests. See [["Unit testing"|Unit-testing]] for details.
 
 
 ## Javadoc and comments ##
