@@ -81,34 +81,27 @@ Initialize Netbeans IDE, (optional not mandatory) use the [latest](https://netbe
 
 ### Importing JGraphT through Maven (preferred)
 
-1. Open up the Netbeans IDE for your Project.
-Choose File > New Project (Ctrl-Shift-N) to open the New Project wizard.
-Select NetBeans Application from the Maven category:
-
-2. Make sure you have Maven plugin installed in your Netbeans IDE, if not you could download from [here] (https://platform.netbeans.org/tutorials/nbm-maven-quickstart.html).
-3. Create new Project.
+1. Make sure you have Maven plugin installed in your Netbeans IDE, if not you could download from [here](https://platform.netbeans.org/tutorials/nbm-maven-quickstart.html).
+2. Create new Project.
    * Go to **File** -> **New Project (Ctrl-Shift-N)**
    * Select **Java Application** from the **Maven** category -> Click **Next**
    * Type 'Any Name' for the Project Name and set the Project Location to an appropriate folder on your system.
-   * keep the default values of the Maven settings, such as the group ID, Version, Package as it is.
+   * keep the default values of the Maven settings, such as the group ID, Version, Package.
    * click **Finish**
 4. To add JGraphT libraries to your project you could follow either of this two steps,
-a. Add external dependencies
-   * Expand your project in Projects tab, right click on **Dependencies** -> click **Add Dependency...**
-   * search for JGraphT in Query field -> Select **org.jgrapht : jgrapht-core**.
-   * Under this select **1.1.1-SNAPSHOT[jar] -local**
 
-Right Click on **Project** -> Click **Build Path** -> Select **Configure Build Path.**..
-5. Under **Libraries** Tab -> Click on **Add External JARs...**
-6. Browse to the Unziped "jgrapht-X.X.0/lib".
-7. Select the JARs you want to add to your project. Click **Apply and Close**
-   - Under **Referenced Libraries** folder, you can see all the JAR files are imported.
-8. Add Dependency in **POM.xml**
+   **a. Add external dependencies**
+      * Expand your project in Projects tab, right click on **Dependencies** -> click **Add Dependency...**
+      * search for JGraphT in **Query** field -> Select **org.jgrapht : jgrapht-core**.
+      * Under this select **1.1.1-SNAPSHOT[jar] -local**
+      * Click **Add**
 
+     b. Add dependency in **POM.xml**
 ```
-  <groupId>org.jgrapht</groupId>
-  <artifactId>jgrapht-core</artifactId>
-  <version>1.1.0</version>
+   <groupId>org.jgrapht</groupId>
+   <artifactId>jgrapht-core</artifactId>
+   <version>1.1.0</version>
 ```
+Under **Dependencies** folder, you can see all the JAR files are imported.
 
 Now you can import any JGraphT library in your source Project simply using (import import org.jgraph.class_Name.*;) statements.
