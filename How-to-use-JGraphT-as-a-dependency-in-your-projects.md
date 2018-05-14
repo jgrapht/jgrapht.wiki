@@ -27,20 +27,23 @@ These instructions are for [Eclipse IDE](http://www.eclipse.org/downloads/) vers
 5. In the window that appears, right-click on **Global Repositories** and select **Go Into**
 6. Right-click on "**central** (http://repo.maven.apache.org/maven2)" and select "**Rebuild Index**"
    * In eclipse, this step will take a long time to complete (Consider using Intellij IDE instead...)
-7. Create a new Maven Project.
+7. Create a new Maven Project (skip this step if you already have an existing project).
    * Go to **File** -> **New** -> **Other** -> **Maven Project**
    * Use default Workspace location or select an alternative Workspace, Click **Next**
    * Select **maven-archetype-quickstart**, Click **Next**
    * Enter **Group Id** : --Any Name--
    * Enter **Artifact Id** : --Any Name--
    * Click **Finish**
+
+**Note**: For the next steps to work, your project must be an Eclipse Maven project! If you created a new `Maven Project`, you are in good shape. If you opened up an existing project, or created a new `Java Project`, you must convert your project to a `Maven Project`. To do this, right-click on you project -> **Configure** -> **Convert to Maven Project** -> follow the dialogue menus.
+
 8. Right-click your project -> **Maven** -> **add Dependency**. Fill in the desired information under groupID, artifactID, version. At the very least, you want `jgrapht-core`:
-```
-  <groupId>org.jgrapht</groupId>
-  <artifactId>jgrapht-core</artifactId>
-  <version>x.y.z</version>
-```
-where x.y.z is the desired version. Alternatively, you can use the search menu to search for available `jgrapht` components. Notice that snapshot versions of JGraphT do not show up in this menu! If you want to use a snapshot version, you need to type the groupId, ArtifactId and version information manually. For more information, refer to the [readme](https://github.com/jgrapht/jgrapht#using-via-maven)
+   ```
+     <groupId>org.jgrapht</groupId>
+     <artifactId>jgrapht-core</artifactId>
+     <version>x.y.z</version>
+   ```
+   where x.y.z is the desired version. Alternatively, you can use the search menu to search for available `jgrapht` components. Notice that snapshot versions of JGraphT do not show up in this menu! If you want to use a snapshot version, you need to type the groupId, ArtifactId and version information manually. For more information, refer to the [readme](https://github.com/jgrapht/jgrapht#using-via-maven)
 
 ### Importing JGraphT as a Jar. 
 In general it is preferable to download JGraphT through Maven, since this approach will automatically download and manage the necessary dependencies for you.
@@ -108,10 +111,10 @@ Under **Dependencies** folder, you can see all the JAR files are imported.
 
 ### Importing JGraphT as a Jar. 
 1. [Download](https://sourceforge.net/projects/jgrapht/) the desired version of JGraphT, and unpack to the desired location, for instance `<project_folder>/lib/jgrapht-X.Y.Z` where `X.Y.Z` is the JGraphT version number you downloaded.
-2. Create new Project (skip this if you already have an existing project.
+2. Create new Project (skip this if you already have an existing project).
    * Go to **File** -> **New Project (Ctrl-Shift-N)**
    * Select **Java Application** from the **Java** category -> Click **Next**
    * Provide a Project Name and set the Project Location to an appropriate folder on your system.
    * click **Finish**
-3. In the project pane, right click **Libraries**-> **add JAR/Folder**. Browse to the Unzipped "jgrapht-X.Y.Z/lib" folder and select the JARs you want to add to your project. Add the very least, you want to select jgrapht-core. Click **OK**.
+3. In the project pane, right click **Libraries**-> **add JAR/Folder**. Browse to the Unzipped "jgrapht-X.Y.Z/lib" folder and select the JARs you want to add to your project. At the very least, you want to select jgrapht-core. Click **OK**.
 4. _OPTIONAL_: add documentation and sources. In the project pane, select the drop-down button next to **Libraries**. Right-click the JGraphT dependency-> **edit**. Click the **browse** button next to javadoc, and select the javadoc folder from the unzipped "jgrapht-X.Y.Z" archive. Similarly, click the **browse** button next to sources and select the source folder from the unzipped "jgrapht-X.Y.Z" archive. Click **OK**.
