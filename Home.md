@@ -7,7 +7,7 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
    * [[How are you using JGraphT|Projects-Using-JGraphT]]? Tell the world!
    * [[Getting Support |Getting-Support]]
 
-* Sample code: [[DependencyDemo]], [[HelloWorld]], [[DirectedGraphDemo]], [[LabeledEdges]]
+* [[Running JGraphT demo classes|Running-JGraphT-demos]
 * [Adapter Support for Graph Visualization using JGraph](http://jgrapht.org/visualizations.html)
 
 * **Important**: Correct use of [[EqualsAndHashCode]] for vertex/edge objects
