@@ -6,8 +6,6 @@ To use JGraphT, starting with version 1.0.0, JDK 1.8 is required at a minimum (e
 
 To **use** JGraphT as a dependency in your project, follow the instructions for your specific IDE below:
 * [Eclipse](#developing-using-eclipse)
-* [Intellij IDEA](#developing-using-intellij-idea)
-* [Netbeans](#developing-using-netbeans)
 
 Remember to [[cite|How-to-cite-JGraphT]] JGraphT in your book, paper, website, technical report if your work relies on JGraphT. This helps us track how JGraphT is used, and acknowledges the work that many JGraphT developers have put into the project.
 
