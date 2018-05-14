@@ -87,7 +87,7 @@ These instructions are for [Netbeans Java SE version 8.2](https://netbeans.org/d
 
 ### Importing JGraphT through Maven (preferred)
 
-1. Create new Maven Project (skip this step if you already have a Maven project).
+1. Create a new Maven Project (skip this step if you already have a Maven project).
    * Go to **File** -> **New Project (Ctrl-Shift-N)**
    * Select **Java Application** from the **Maven** category -> Click **Next**
    * Provide a Project Name and set the Project Location to an appropriate folder on your system.
