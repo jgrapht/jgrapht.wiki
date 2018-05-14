@@ -6,27 +6,20 @@ This tutorial explains How to use JGraphT in your projects such that you can cre
 
 ## General Instructions ##
 
-To use JGraphT in your projects there are two downloads, with the desired version of JGraphT:
+To use JGraphT, starting with version 1.0.0, JDK 1.8 is required at a minimum (earlier versions with less functionality can be used on older JDK's/JRE's). JavaDoc files of the latest release are available [online](http://www.jgrapht.org/javadoc). Version specific javadoc can be downloaded for offline usage from our [downloads](https://sourceforge.net/projects/jgrapht/files/JGraphT/) page.
 
-* Windows-based systems - [jgrapht-1.1.0.zip](http://prdownloads.sourceforge.net/jgrapht/jgrapht-1.1.0.zip?download)
-* Linux/Unix-based systems - [jgrapht-1.1.0.tar.gz](http://prdownloads.sourceforge.net/jgrapht/jgrapht-1.1.0.tar.gz?download)
-
-Unpack the package to the desired location, for instance `<project_folder>/lib/jgrapht-X.Y.Z` where `X.Y.Z` is the JGraphT version number you downloaded. The downloads contain identical Java source code and a README.md file to help you to get started. Starting with version 1.0.0, JDK 1.8 is required at a minimum (earlier versions with less functionality can be used on older JDK's/JRE's).
-
-The JavaDoc files are available online. They are also included in the downloads so you can view them locally.
-
-Follow the instructions for your specific IDE:
+To **use** JGraphT as a dependency in your project, follow the instructions for your specific IDE below:
 * [Eclipse](#developing-using-eclipse)
 * [Intellij IDEA](#developing-using-intellij-idea)
 * [Netbeans](#developing-using-netbeans)
-
 ---
 
 ## Developing using Eclipse ##
 
-Initialize Eclipse IDE, (optional not mandatory) use the [latest](http://www.eclipse.org/downloads/) version of Eclipse IDE for Java EE Developers version Neon or Oxygen either.
+These instructions are for [Eclipse IDE](http://www.eclipse.org/downloads/) versions Neon, Oxygen or later.
 
-1. Open up the WorkSpace of your Project, else create new WorkSpace.
+### Importing JGraphT through Maven (preferred)
+1. Open up the Workspace of your Project, else create new Workspace.
 2. Make sure you have [Maven plugin](https://github.com/jgrapht/jgrapht/wiki/Maven-Plugin-Installation-Guide) installed in your Eclipse IDE.
 3. Create new Project.
    * Go to **File** -> **New** -> **Maven Project**
@@ -35,12 +28,15 @@ Initialize Eclipse IDE, (optional not mandatory) use the [latest](http://www.ecl
    * Enter **Group Id** : --Any Name--
    * Enter **Artifact Id** : --Any Name--
    * Click **Finish**
-4. Right Click on **Project** -> Click **Build Path** -> Select **Configure Build Path.**..
-5. Under **Libraries** Tab -> Click on **Add External JARs...**
-6. Browse to the Unziped "jgrapht-X.X.0/lib".
-7. Select the JARs you want to add to your project. Click **Apply and Close**
+
+### Importing JGraphT as a Jar. 
+1. Open up the WorkSpace of your Project, else create new WorkSpace.
+2. Right Click on **Project** -> Click **Build Path** -> Select **Configure Build Path.**..
+3. Under **Libraries** Tab -> Click on **Add External JARs...**
+4. Browse to the Unziped "jgrapht-X.X.0/lib".
+5. Select the JARs you want to add to your project. Click **Apply and Close**
    - Under **Referenced Libraries** folder, you can see all the JAR files are imported.
-8. Add Dependency in **POM.xml**
+6. Add Dependency in **POM.xml**
 
 ```
   <groupId>org.jgrapht</groupId>
