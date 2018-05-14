@@ -38,45 +38,45 @@ If you want more control over the demo's, e.g. you want to play around and make 
 These instructions are for [Eclipse IDE](http://www.eclipse.org/downloads/) versions Neon, Oxygen or later.
 
 ### Importing JGraphT through Maven (preferred)
-1. On the top menu bar, open **Window** -> **Show View** -> **Other**
-2. In the Show View window, open **Maven** -> **Maven Repositories**
-![](https://i.stack.imgur.com/9CMXO.png)
-3. In the window that appears, right-click on **Global Repositories** and select **Go Into**
-4. Right-click on "**central** (http://repo.maven.apache.org/maven2)" and select "**Rebuild Index**"
-* In eclipse, this step will take a long time to complete (Consider using Intellij IDE instead...)
+
 5. Once indexing is complete, Right-click on the project -> **Maven** -> **Add Dependency** and start typing the name of the project you want to import (such as "hibernate").
 
 The search results will auto-fill in the "Search Results" box below.
 
 1. Open up the Workspace of your Project, else create new Workspace.
 2. Make sure you have [Maven plugin](https://github.com/jgrapht/jgrapht/wiki/Maven-Plugin-Installation-Guide) installed in your Eclipse IDE.
-3. Create a new Project.
+3. On the top menu bar, open **Window** -> **Show View** -> **Other**
+4. In the Show View window, open **Maven** -> **Maven Repositories**
+![](https://i.stack.imgur.com/9CMXO.png)
+5. In the window that appears, right-click on **Global Repositories** and select **Go Into**
+6. Right-click on "**central** (http://repo.maven.apache.org/maven2)" and select "**Rebuild Index**"
+* In eclipse, this step will take a long time to complete (Consider using Intellij IDE instead...)
+7. Create a new Project.
    * Go to **File** -> **New** -> **Other** -> **Maven Project**
    * Use default Workspace location or select an alternative Workspace, Click **Next**
    * Select **maven-archetype-quickstart**, Click **Next**
    * Enter **Group Id** : --Any Name--
    * Enter **Artifact Id** : --Any Name--
    * Click **Finish**
-
-### Importing JGraphT as a Jar. 
-In general it is preferable to download JGraphT through Maven, since this approach will automatically download and manage the necessary dependencies for you.
-1. [Download](https://sourceforge.net/projects/jgrapht/) the desired version of JGraphT, and unpack to the desired location, for instance `<project_folder>/lib/jgrapht-X.Y.Z` where `X.Y.Z` is the JGraphT version number you downloaded.
-
-1. Open up the WorkSpace of your Project, else create new WorkSpace.
-2. Right Click on **Project** -> Click **Build Path** -> Select **Configure Build Path.**..
-3. Under **Libraries** Tab -> Click on **Add External JARs...**
-4. Browse to the Unziped "jgrapht-X.X.0/lib".
-5. Select the JARs you want to add to your project. Click **Apply and Close**
-   - Under **Referenced Libraries** folder, you can see all the JAR files are imported.
-6. Add Dependency in **POM.xml**
-
+8. Right-click your project -> **Maven** -> **add Dependency**. Fill in the desired information under groupID, artifactID, version. At the very least, you want `jgrapht-core`:
 ```
   <groupId>org.jgrapht</groupId>
   <artifactId>jgrapht-core</artifactId>
-  <version>1.1.0</version>
+  <version>x.y.z</version>
 ```
+where x.y.z is the desired version. Alternatively, you can use the search menu to search for available `jgrapht` components. Notice that snapshot versions of JGraphT do now show up in this menu! For more information, refer to the [readme](https://github.com/jgrapht/jgrapht#using-via-maven)
 
-Now you can import any JGraphT library in your source Project simply using (import import org.jgraph.class_Name.*;) statements.
+### Importing JGraphT as a Jar. 
+In general it is preferable to download JGraphT through Maven, since this approach will automatically download and manage the necessary dependencies for you.
+1. [Download](https://sourceforge.net/projects/jgrapht/) the desired version of JGraphT, and unpack to the desired location, for instance `<workspace>/<project_folder>/lib/jgrapht-X.Y.Z` where `X.Y.Z` is the JGraphT version number you downloaded.
+2. Open up the Workspace of your Project, else create new Workspace.
+3. Right Click on **Project** -> Click **Build Path** -> Select **Configure Build Path.**..
+4. Under **Libraries** Tab -> Click on **Add External JARs...**
+5. Browse to the Unzipped "jgrapht-X.Y.Z/lib".
+6. Select the JARs you want to add to your project. 
+7. _OPTIONAL_: add documentation and sources. Select the drop-down button of any of the dependencies you added. In the **Project Structure Screen**, select the jgrapht package you added. Select **javadoc** -> **edit** -> **javadoc URL** -> **browse** -> select the javadoc folder from the unzipped "jgrapht-X.Y.Z" archive. Similarly, to add the source files, select **source attachment** -> **edit** -> **external location** -> **external folder** -> select the source folder from the unzipped "jgrapht-X.Y.Z" archive.
+8. Click **Apply and Close**
+   - Under **Referenced Libraries** folder, you can see all the JAR files are imported.
 
 
 ## Developing using IntelliJ IDEA ##
