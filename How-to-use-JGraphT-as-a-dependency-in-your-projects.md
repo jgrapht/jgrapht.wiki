@@ -58,7 +58,7 @@ These instructions are for [Eclipse IDE](http://www.eclipse.org/downloads/) vers
   <artifactId>jgrapht-core</artifactId>
   <version>x.y.z</version>
 ```
-where x.y.z is the desired version. Alternatively, you can use the search menu to search for available `jgrapht` components. Notice that snapshot versions of JGraphT do now show up in this menu! For more information, refer to the [readme](https://github.com/jgrapht/jgrapht#using-via-maven)
+where x.y.z is the desired version. Alternatively, you can use the search menu to search for available `jgrapht` components. Notice that snapshot versions of JGraphT do not show up in this menu! If you want to use a snapshot version, you need to type the groupId, ArtifactId and version information manually. For more information, refer to the [readme](https://github.com/jgrapht/jgrapht#using-via-maven)
 
 ### Importing JGraphT as a Jar. 
 In general it is preferable to download JGraphT through Maven, since this approach will automatically download and manage the necessary dependencies for you.
