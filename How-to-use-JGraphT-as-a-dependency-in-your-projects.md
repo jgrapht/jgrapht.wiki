@@ -44,7 +44,7 @@ These instructions are for [Eclipse IDE](http://www.eclipse.org/downloads/) vers
 ![](https://i.stack.imgur.com/9CMXO.png)
 5. In the window that appears, right-click on **Global Repositories** and select **Go Into**
 6. Right-click on "**central** (http://repo.maven.apache.org/maven2)" and select "**Rebuild Index**"
-* In eclipse, this step will take a long time to complete (Consider using Intellij IDE instead...)
+   * In eclipse, this step will take a long time to complete (Consider using Intellij IDE instead...)
 7. Create a new Maven Project.
    * Go to **File** -> **New** -> **Other** -> **Maven Project**
    * Use default Workspace location or select an alternative Workspace, Click **Next**
