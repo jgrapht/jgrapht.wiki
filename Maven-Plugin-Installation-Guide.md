@@ -3,6 +3,7 @@ Maven Eclipse plugin installation step by step:
 * Click **Help** -> **Install New Software**, mimic the settings in the picture below, select next and follow the remaining instructions on the screen 
 ![](http://www.eclipse.org/m2e/assets/img/m2e-sdk-install.png)
 * Select I accept the terms of the license agreement -> **Finish**
+
 For more details, refer to the [m2e documentation](http://www.eclipse.org/m2e/documentation/m2e-extension-development.html)
 
 An alternative way to install Maven plug-in for Eclipse:
