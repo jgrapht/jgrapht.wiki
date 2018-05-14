@@ -80,7 +80,7 @@ In general it is preferable to download JGraphT through Maven, since this approa
 
 ## Developing using Netbeans ##
 
-Initialize Netbeans IDE, (optional not mandatory) use the [latest](https://netbeans.org/downloads/) version of Netbeans for Java EE Developers version 7.2 or above. These instructions assume that you are starting a new Java project, or you have an existing java project. Notice that JGraphT requires Java 8.
+These instructions are for [Netbeans Java SE version 8.2](https://netbeans.org/downloads/) or above.
 
 ### Importing JGraphT through Maven (preferred)
 
