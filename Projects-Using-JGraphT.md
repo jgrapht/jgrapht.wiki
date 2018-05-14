@@ -9,6 +9,7 @@ Here are some projects which use JGraphT (add yours here):
 - [http://www.graphclasses.org](http://www.graphclasses.org) - The Information System on Graph Classes and their Inclusions (ISGCI) uses JGraphT to record the relations between graph classes.
 - [REWOO Scope](http://www.rewoo.de) We use JGraphT as an important part of our enterprise content management system REWOO Scope, to model dependencies created by an excel-like formula language.
 - [XML Boiler](https://github.com/vporton/xml-boiler) Automatic conversion of XML documents and its parts based on RDF data for XML namespaces
+- [GAMA](http://gama-platform.org) AMA is a modeling and simulation development environment for building spatially explicit agent-based simulations.
 
 Historical:
 
