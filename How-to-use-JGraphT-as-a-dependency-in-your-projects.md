@@ -6,12 +6,27 @@ This tutorial explains How to use JGraphT in your projects such that you can cre
 
 ## General Instructions ##
 
-To use JGraphT, starting with version 1.0.0, JDK 1.8 is required at a minimum (earlier versions with less functionality can be used on older JDK's/JRE's). JavaDoc files of the latest release are available [online](http://www.jgrapht.org/javadoc). Version specific javadoc can be downloaded for offline usage from our [downloads](https://sourceforge.net/projects/jgrapht/files/JGraphT/) page.
+To use JGraphT, starting with version 1.0.0, JDK 1.8 is required at a minimum (earlier versions with less functionality can be used on older JDK's/JRE's). JavaDoc files of the latest release are available [online](http://www.jgrapht.org/javadoc). Version specific javadoc can be downloaded for offline usage from our [downloads](https://sourceforge.net/projects/jgrapht/files/JGraphT/) page. A [readme](https://github.com/jgrapht/jgrapht/blob/master/README.md) containing basic information to get you started, is bundled with each release.
 
 To **use** JGraphT as a dependency in your project, follow the instructions for your specific IDE below:
 * [Eclipse](#developing-using-eclipse)
 * [Intellij IDEA](#developing-using-intellij-idea)
 * [Netbeans](#developing-using-netbeans)
+
+Remember to [[cite|How-to-cite-JGraphT]] JGraphT in your book, paper, website, technical report if your work relies on JGraphT. This helps us track how JGraphT is used, and acknowledges the work that many JGraphT developers have put into the project.
+
+## Running JGraphT demos ##
+JGraphT has a demo package `org.jgrapht.demo` which includes small demo applications. These classes provide a good starting point to learn how to work with JGraphT. Moreover, all classes come with corresponding test classes. These test classes provide a valuable source of usage examples (see the [source code](https://github.com/jgrapht/jgrapht/releases) of your desired JGraphT release).
+
+To run the graph visualization demo from the downloaded release, try executing this command in the lib directory:
+```
+java -jar jgrapht-demo-x.y.z.jar
+```
+To run a different demo class, use:
+```
+java -cp jgrapht-demo-1.1.0.jar org.jgrapht.demo.<DemoName>
+java -cp jgrapht-demo-1.1.0.jar org.jgrapht.demo.CompleteGraphDemo
+```
 ---
 
 ## Developing using Eclipse ##
@@ -21,9 +36,9 @@ These instructions are for [Eclipse IDE](http://www.eclipse.org/downloads/) vers
 ### Importing JGraphT through Maven (preferred)
 1. Open up the Workspace of your Project, else create new Workspace.
 2. Make sure you have [Maven plugin](https://github.com/jgrapht/jgrapht/wiki/Maven-Plugin-Installation-Guide) installed in your Eclipse IDE.
-3. Create new Project.
+3. Create a new Project.
    * Go to **File** -> **New** -> **Maven Project**
-   * Use default WorkSpace location or browse for other WorkSpace, Click **Next**
+   * Use default Workspace location or select an alternative Workspace, Click **Next**
    * Select **maven-archetype-quickstart**, Click **Next**
    * Enter **Group Id** : --Any Name--
    * Enter **Artifact Id** : --Any Name--
@@ -51,7 +66,7 @@ Now you can import any JGraphT library in your source Project simply using (impo
 These instructions assume that you are starting a new Java project, or you have an existing java project. Notice that JGraphT requires Java 8.
 
 ### Importing JGraphT through Maven (preferred)
-The general instructions to import a library through maven in IntelliJ can be found [here](https://www.jetbrains.com/help/idea/library.html)
+The general instructions to import a library through maven in IntelliJ can be found [here](https://www.jetbrains.com/help/idea/library.html). Additional information about the availability of JGraphT through maven can be found [here](https://github.com/jgrapht/jgrapht/blob/master/README.md#using-via-maven).
 1. In IntelliJ IDEA, libraries can be defined in the **Project Structure** dialog. **Go to File | Project Structure**, or press **Ctrl+Shift+Alt+S**
 2. To define a project library, select **Libraries** under the Project Settings section.
 3. Click the **green +** sign, and select **From Maven**.
