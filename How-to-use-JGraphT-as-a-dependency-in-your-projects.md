@@ -39,10 +39,6 @@ These instructions are for [Eclipse IDE](http://www.eclipse.org/downloads/) vers
 
 ### Importing JGraphT through Maven (preferred)
 
-5. Once indexing is complete, Right-click on the project -> **Maven** -> **Add Dependency** and start typing the name of the project you want to import (such as "hibernate").
-
-The search results will auto-fill in the "Search Results" box below.
-
 1. Open up the Workspace of your Project, else create new Workspace.
 2. Make sure you have [Maven plugin](https://github.com/jgrapht/jgrapht/wiki/Maven-Plugin-Installation-Guide) installed in your Eclipse IDE.
 3. On the top menu bar, open **Window** -> **Show View** -> **Other**
@@ -51,7 +47,7 @@ The search results will auto-fill in the "Search Results" box below.
 5. In the window that appears, right-click on **Global Repositories** and select **Go Into**
 6. Right-click on "**central** (http://repo.maven.apache.org/maven2)" and select "**Rebuild Index**"
 * In eclipse, this step will take a long time to complete (Consider using Intellij IDE instead...)
-7. Create a new Project.
+7. Create a new Maven Project.
    * Go to **File** -> **New** -> **Other** -> **Maven Project**
    * Use default Workspace location or select an alternative Workspace, Click **Next**
    * Select **maven-archetype-quickstart**, Click **Next**
