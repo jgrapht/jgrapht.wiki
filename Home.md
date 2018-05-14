@@ -4,7 +4,7 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
 
 * [[How to use JGraphT in your projects|How-to-use-JGraphT-as-a-dependency-in-your-projects]]
    * [[How to cite JGraphT|How-to-cite-JGraphT]]
-   * How are you using JGraphT? [[Tell|Projects-Using-JGraphT]] the world!
+   * [[How are you using JGraphT|Projects-Using-JGraphT]]? Tell the world!
    * [[Getting Support |Getting-Support]]
 
 * Sample code: [[DependencyDemo]], [[HelloWorld]], [[DirectedGraphDemo]], [[LabeledEdges]]
