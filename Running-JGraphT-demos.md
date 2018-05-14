@@ -16,3 +16,7 @@ If you want more control over the demo's, e.g. you want to play around and make 
 * [[Netbeans|How-to-setup-your-development-environment-for-JGraphT#developing-using-netbeans]]
 
 Currently, the following demos are available:
+* [[HelloWorld]]
+* [[DependencyDemo]]
+* [[DirectedGraphDemo]]
+* [[LabeledEdges]]
