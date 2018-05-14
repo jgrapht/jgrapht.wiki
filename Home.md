@@ -12,7 +12,7 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
    * **Important**: Correct implementation of [[Equals and HashCode|EqualsAndHashCode]] for vertex/edge objects
    * [Visualization using JGraph](http://jgrapht.org/visualizations.html)
    * The philosophy behind the structure of JGraphT: [[Class Collaboration|Class-Collaboration-Patterns]]
-* [[Other graph libraries and related projects|RelatedProjects]]
+* [[Other graph libraries and related projects|Related-Projects]]
 
 
 
