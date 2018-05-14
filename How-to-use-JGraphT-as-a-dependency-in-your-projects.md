@@ -95,7 +95,7 @@ These instructions are for [Netbeans Java SE version 8.2](https://netbeans.org/d
    * click **Finish**
 For the next step to work, your project must be a `Maven Project`. This won't work for a `Java Application` selected from the `Java Category`!
 2. Expand your project in the Projects pane, right click on **Dependencies** -> click **Add Dependency...**
-3. search for JGraphT in **Query** field and select the desired dependency, e.g. org.jgrapht : jgrapht-core      * Under this select **1.1.1-SNAPSHOT[jar] -local**. Alternatively, manually enter the groupID, artifactID, version of the desired dependency in the corresponding fields. Click **Add**. Under **Dependencies**, you can see the imported dependencies. For more information, refer to the [readme](https://github.com/jgrapht/jgrapht#using-via-maven)
+3. search for JGraphT in **Query** field and select the desired dependency, e.g. `1.1.0 [jar] - central` from `org.jgrapht:jgrapht-core`. Alternatively, manually enter the groupID, artifactID, version of the desired dependency in the corresponding fields. Click **Add**. Under **Dependencies**, you can see the imported dependencies. For more information, refer to the [readme](https://github.com/jgrapht/jgrapht#using-via-maven)
 
 ### Importing JGraphT as a Jar. 
 1. [Download](https://sourceforge.net/projects/jgrapht/) the desired version of JGraphT, and unpack to the desired location, for instance `<project_folder>/lib/jgrapht-X.Y.Z` where `X.Y.Z` is the JGraphT version number you downloaded.
