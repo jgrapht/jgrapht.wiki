@@ -114,5 +114,6 @@ Initialize Netbeans IDE, (optional not mandatory) use the [latest](https://netbe
    <version>1.1.0</version>
 ```
 Under **Dependencies** folder, you can see all the JAR files are imported.
+### Importing JGraphT as a Jar. 
 
 Now you can import any JGraphT library in your source Project simply using (import import org.jgraph.class_Name.*;) statements.
