@@ -25,6 +25,7 @@ java -jar jgrapht-demo-x.y.z.jar
 To run a different demo class, use:
 ```
 java -cp jgrapht-demo-1.1.0.jar org.jgrapht.demo.<DemoName>
+For instance:
 java -cp jgrapht-demo-1.1.0.jar org.jgrapht.demo.CompleteGraphDemo
 ```
 ---
