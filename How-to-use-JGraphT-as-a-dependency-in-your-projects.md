@@ -30,10 +30,7 @@ These instructions are for [Eclipse IDE](http://www.eclipse.org/downloads/) vers
 7. Create a new Maven Project (skip this step if you already have an existing project).
    * Go to **File** -> **New** -> **Other** -> **Maven Project**
    * Use default Workspace location or select an alternative Workspace, Click **Next**
-   * Select **maven-archetype-quickstart**, Click **Next**
-   * Enter **Group Id** : --Any Name--
-   * Enter **Artifact Id** : --Any Name--
-   * Click **Finish**
+   * Select **maven-archetype-quickstart**, Click **Next** and enter the desired groupID, artifactID, and Click **Finish**
 
 **Note**: For the next steps to work, your project must be an Eclipse Maven project! If you created a new `Maven Project`, you are in good shape. If you opened up an existing project, or created a new `Java Project`, you must convert your project to a `Maven Project`. To do this, right-click on you project -> **Configure** -> **Convert to Maven Project** -> follow the dialogue menus.
 
