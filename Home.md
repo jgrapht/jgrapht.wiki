@@ -4,7 +4,8 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
 
 * [[How to use JGraphT in your projects|How-to-use-JGraphT-as-a-dependency-in-your-projects]]
    * [[How to cite JGraphT|How-to-cite-JGraphT]]
-   * How are you using JGraphT? [[Tell|ProjectsUsingJGraphT]] the world!
+   * How are you using JGraphT? [[Tell|Projects-Using-JGraphT]] the world!
+   * [[Getting Support |Getting-Support]]
 
 * Sample code: [[DependencyDemo]], [[HelloWorld]], [[DirectedGraphDemo]], [[LabeledEdges]]
 * [Adapter Support for Graph Visualization using JGraph](http://jgrapht.org/visualizations.html)
@@ -13,7 +14,7 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
 * The philosophy behind the structure of JGraphT: [[Class Collaboration|Class-Collaboration-Patterns]]
 * [[Other graph libraries and related projects|RelatedProjects]]
 
-* [[Getting Support |Getting-Support]]
+
 
 #  Developer Pages 
 
