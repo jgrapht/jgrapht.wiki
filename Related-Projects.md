@@ -1,3 +1,4 @@
+TODO: this page needs to be re-ordered/re-structured.
 Here are some links to other pages and projects devoted to graph-theory-related stuff:
 
 - [challenge9](http://www.dis.uniroma1.it/%7Echallenge9)
@@ -19,3 +20,5 @@ Here are some links to other pages and projects devoted to graph visualization:
 - [JGraph](http://www.jgraph.com/)
 - [Gephi](https://gephi.org)
 - [Big Faceless Graph Library](http://bfo.com/products/graph/)
+
+More information can be found [here](https://wiki.sagemath.org/graph_survey)
