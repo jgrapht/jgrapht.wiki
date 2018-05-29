@@ -6,15 +6,12 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
    * [[How to cite JGraphT|How-to-cite-JGraphT]]
    * [[How are you using JGraphT|Projects-Using-JGraphT]]? Tell the world!
    * [[Getting Support |Getting-Support]]
-
 * [[Running JGraphT demo classes|Running-JGraphT-demos]]
 * JGraphT code FAQ and issues
    * **Important**: Correct implementation of [[Equals and HashCode|EqualsAndHashCode]] for vertex/edge objects
    * [Visualization using JGraph](http://jgrapht.org/visualizations.html)
    * The philosophy behind the structure of JGraphT: [[Class Collaboration|Class-Collaboration-Patterns]]
 * [[Other graph libraries and related projects|Related-Projects]]
-
-
 
 #  Developer Pages 
 
