@@ -24,6 +24,10 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
   * [[Deprecation Policy|Deprecation-Policy]]
 * [[Open tasks, projects and collaboration ideas|Open-tasks,-projects-and--collaboration-ideas]]
 
+# Infrastructure Pages
+
+* [[Website Deployment]]
+
 # Historical Pages
 
 * [[Google Summer of Code 2018 - Project Ideas|Google-Summer-Of-Code-2018]]
