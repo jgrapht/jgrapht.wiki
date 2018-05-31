@@ -34,6 +34,6 @@ Expanded markdown get written into the guide directory, making it easier to cros
 
 During deployment, we also publish a number of javadoc directories:
 
-* [https://fruitbat.jgrapht.org/javadoc/](javadoc):  latest release Javadoc
-* [https://fruitbat.jgrapht.org/javadoc-SNAPSHOT](javadoc-SNAPSHOT) latest Javadoc for master branch corresponding to SNAPSHOT build
-* [https://fruitbat.jgrapht.org/javadoc-1.0.0](javadoc-x.y.z):  one for each version starting from 1.0.0
+* [javadoc](https://fruitbat.jgrapht.org/javadoc):  latest release Javadoc
+* [javadoc-SNAPSHOT](https://fruitbat.jgrapht.org/javadoc-SNAPSHOT) latest Javadoc for master branch corresponding to SNAPSHOT build
+* [javadoc-x.y.z](https://fruitbat.jgrapht.org/javadoc-1.0.0):  one for each version starting from 1.0.0
