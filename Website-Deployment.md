@@ -2,7 +2,7 @@ This page documents how the [JGraphT website](http://www.jgrapht.org) gets deplo
 
 ## Old Way
 
-Currently, we serve the website via Github Pages from the https://github.com/jgrapht/jgrapht.github.com repository.  No markdown is used, and only Javadoc for the latest release is published.
+Currently, we serve the website via Github Pages from the https://github.com/jgrapht/jgrapht.github.com repository.  No markdown is used, and only Javadoc for the latest release is published.  No HTTPS support is enabled.
 
 ## New Way
 
@@ -28,7 +28,9 @@ We use [Travis CI Deployment](https://docs.travis-ci.com/user/deployment/pages) 
 
 During deployment, we expand the Markdown files in the guide-templates directory using [hercule](https://github.com/jamesramsay/hercule) for transclusion.  As an example, [this source template](https://github.com/jgrapht/jgrapht/blob/gh-pages/guide-templates/LabeledEdges.md) gets expanded to [this final markdown](https://fruitbat.jgrapht.org/guide/EX-LabeledEdges).  The example code gets extracted from the [latest Java source code](https://github.com/jgrapht/jgrapht/blob/master/jgrapht-demo/src/main/java/org/jgrapht/demo/LabeledEdges.java)
 
-Expanded markdown get written into the guide directory, making it easier to cross-link between generated and non-generated markdown.
+Expanded markdown get written into the guide directory, making it easier to cross-link between generated and [non-generated markdown](https://fruitbat.jgrapht.org/guide/UserGuide).
+
+When editing example Java code, be careful not to disturb the comments used for controlling extraction.  And read the referencing templates to make sure that your changes will not lead to inconsistencies with the surrounding text.
 
 ### Javadoc
 
@@ -41,3 +43,39 @@ During deployment, we also publish a number of javadoc directories:
 The released Javadoc is obtained from the [jgrapht-javadoc repository](https://github.com/jgrapht/jgrapht-javadoc).  When we make a release, we check in two copies of the javadoc for the new version:  once in a new javadoc-x.y.z directory, and once overwriting the existing javadoc directory.  Then we force a build on the master repository to republish the website.
 
 The SNAPSHOT javadoc is built automatically as part of each deployment.
+
+### HTTPS
+
+HTTPS is enabled for the new site.  Old HTTP links will automatically redirect to the corresponding HTTPS link.
+
+### Local Testing
+
+When editing the website, you can test your changes via local deployment as follows.
+
+Prerequisites:
+
+* ruby
+* nodejs
+
+Install utilities:
+
+    gem install bundler
+    npm install -g hercule
+
+Build JGraphT including SNAPSHOT Javadoc:
+
+    mvn clean install
+
+Expand markdown and javadoc:
+
+    export TRAVIS_BUILD_DIR=/path/to/your/clone/of/jgrapht
+    cd ${TRAVIS_BUILD_DIR}
+    etc/expandMarkdown.sh
+    etc/downloadJavadoc.sh
+    mv target/site/apidocs docs/javadoc-SNAPSHOT
+
+Run:
+    cd ${TRAVIS_BUILD_DIR}/docs
+    bundle exec jekyll serve
+
+Now you can browse your locally published site at http://localhost:4000
