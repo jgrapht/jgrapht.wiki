@@ -15,12 +15,25 @@ The sources for the website are checked into the main JGraphT repository under t
 These include:
 
 * Gemfile for Jekyll Github Pages setup
-* HTML/CSS/images for main page (needs to be revamped and converted to Markdown)
+* HTML/CSS/images for main page (needs to be revamped and converted to markdown)
 * mathjax configuration Javascript (support for math formulas in Javadoc)
-* guide:  Markdown for user guide
+* guide:  markdown for user guide
 * guide-templates:  template Markdown for user guide, with links to code examples
 
-** Website Target
+### Website Target
 
 We use [Travis CI Deployment](https://docs.travis-ci.com/user/deployment/pages) support to update the website automatically after every successful commit on the master branch.  The deployment target is the [gh-pages branch](https://github.com/jgrapht/jgrapht/tree/gh-pages), from which the site is served via Jekyll.
 
+### Markdown Expansion
+
+During deployment, we expand the Markdown files in the guide-templates directory using [hercule](https://github.com/jamesramsay/hercule) for transclusion.  As an example, [this source template](https://github.com/jgrapht/jgrapht/blob/gh-pages/guide-templates/LabeledEdges.md) gets expanded to [this final markdown](https://fruitbat.jgrapht.org/guide/EX-LabeledEdges).
+
+Expanded markdown get written into the guide directory, making it easier to cross-link between generated and non-generated markdown.
+
+### Javadoc
+
+During deployment, we also publish a number of javadoc directories:
+
+* [https://fruitbat.jgrapht.org/javadoc/](javadoc):  latest release Javadoc
+* [https://fruitbat.jgrapht.org/javadoc-SNAPSHOT](javadoc-SNAPSHOT) latest Javadoc for master branch corresponding to SNAPSHOT build
+* [https://fruitbat.jgrapht.org/javadoc-1.0.0](javadoc-x.y.z):  one for each version starting from 1.0.0
