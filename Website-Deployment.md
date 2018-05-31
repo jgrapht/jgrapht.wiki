@@ -75,6 +75,7 @@ Expand markdown and javadoc:
     mv target/site/apidocs docs/javadoc-SNAPSHOT
 
 Run:
+
     cd ${TRAVIS_BUILD_DIR}/docs
     bundle exec jekyll serve
 
