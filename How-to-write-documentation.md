@@ -67,3 +67,7 @@ Notes:
 - When building javadoc, it may happen that you get the error: `not valid html`. This happens for instance when you try to compile the following (valid) javadoc:
 `/** My javadoc \[\begin{align} 4+5 & 6+7 \end{align}\] */`
 Although correct, the javadoc parser doesn't recognize the math block. In this case, the error is thrown because of the `&` sign. Replacing `&` by the html encoding `&amp;` solves the issue.
+
+## Example code
+
+Besides code/Javadoc comments, example code and tutorials can also be very helpful to users.  [[Learn more about how to contribute those.|How-to-add-example-code]]
