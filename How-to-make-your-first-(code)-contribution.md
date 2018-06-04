@@ -23,6 +23,7 @@ Whenever you are making modifications to existing code, e.g. fixing a bug, or ad
   2. In case you added new functionality, write proper [[documentation|How-to-write-documentation]] and corresponding unit [[tests|Unit-testing]].
   3. Run the existing unit tests to ensure that you didn't break anything.
   4. In case you made considerable modifications to a file (not just a typo), consider adding yourself to the `@author` list. Do **not** modify the Copyright header by adding your name to it! You are covered by the "and Contributors" clause in the copyright header.
+  5. If your change required edits in any example code, please make sure that [[the corresponding tutorial pages remain consistent|How-to-add-example-code]].
   
 
 ### Finishing your contribution
