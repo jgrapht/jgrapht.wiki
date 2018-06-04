@@ -20,6 +20,7 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
   * [[Contributor Guidelines|Contributor-Guidelines]]
   * [[Coding and Style Conventions|Coding-and-Style-Conventions]]
   * [[How to write documentation|How-to-write-documentation]]
+  * [[How to add example code|How-to-add-example-code]]
   * [[Unit testing|Unit-testing]]
   * [[Deprecation Policy|Deprecation-Policy]]
 * [[Open tasks, projects and collaboration ideas|Open-tasks,-projects-and--collaboration-ideas]]
