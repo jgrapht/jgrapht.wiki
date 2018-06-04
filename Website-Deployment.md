@@ -30,7 +30,7 @@ During deployment, we expand the Markdown files in the guide-templates directory
 
 Expanded markdown get written into the guide directory, making it easier to cross-link between generated and [non-generated markdown](https://fruitbat.jgrapht.org/guide/UserGuide).
 
-When editing example Java code, be careful not to disturb the comments used for controlling extraction.  And read the referencing templates to make sure that your changes will not lead to inconsistencies with the surrounding text.
+When editing example Java code, be careful not to disturb the [[comments used for controlling extraction|How-to-add-example-code]].  And read the referencing templates to make sure that your changes will not lead to inconsistencies with the surrounding text.
 
 ### Javadoc
 
