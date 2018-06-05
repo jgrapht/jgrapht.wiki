@@ -38,7 +38,7 @@ The SNAPSHOT javadoc is built automatically as part of each deployment.
 
 ### HTTPS
 
-HTTPS is enabled for the new site.  Old HTTP links will automatically redirect to the corresponding HTTPS link.
+HTTPS is enabled for the entire site.  Old HTTP links will automatically redirect to the corresponding HTTPS link.
 
 ### Local Testing
 
