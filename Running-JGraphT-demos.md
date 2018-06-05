@@ -19,4 +19,4 @@ Currently, the following demos are available (note, this overview is not complet
 * [[HelloWorld]]
 * [[DependencyDemo]]
 * [[DirectedGraphDemo]]
-* [[LabeledEdges]]
+* [LabeledEdges](https://jgrapht.org/guide/EX-LabeledEdges)
