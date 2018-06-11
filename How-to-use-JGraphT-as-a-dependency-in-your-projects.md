@@ -1,4 +1,4 @@
-These instructions explain How to use JGraphT as a dependency in your projects. If you are interested in contributing to JGraphT refer to the [[contributor guidelines|How-to-setup-your-development-environment-for-JGraphT]] instead.
+These instructions explain how to use JGraphT as a dependency in your projects. If you are interested in contributing to JGraphT refer to the [[contributor guidelines|How-to-setup-your-development-environment-for-JGraphT]] instead.
 
 ## General Instructions ##
 
