@@ -12,6 +12,7 @@ Here are some links to other pages and projects devoted to graph-theory-related 
 - [Graph-Tool](https://graph-tool.skewed.de/) Python
 - [LEDA](http://www.algorithmic-solutions.com/leda/index.htm)  C/C++
 - [Apache commons graph](http://commons.apache.org/sandbox/commons-graph/) Java
+- [Lemon](http://lemon.cs.elte.hu/trac/lemon) C/C++
 
 
 Here are some links to other pages and projects devoted to graph visualization:
