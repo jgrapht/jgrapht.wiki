@@ -15,7 +15,7 @@ Here are some points to think through and summarize when making your proposal:
 
 If you don't have answers to all of these questions, that's OK...you can raise them in the github issue and we'll try to answer them there.  This is much more efficient than submitting a big pile of code first and then having us suggest drastic changes.
 
-## Preparing a Contribution
+## Prepare a Contribution
 
 Once you've gotten the green light on the github issue, you can start getting your code in shape for submitting a pull request.  [We have a separate page with details on how to go about that.](https://github.com/jgrapht/jgrapht/wiki/How-to-make-your-first-%28code%29-contribution)
 
