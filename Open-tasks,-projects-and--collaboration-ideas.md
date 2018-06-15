@@ -10,13 +10,11 @@ some other area and submit a pull-request.
    - Write demo to execute shortest paths using A* and the ALT heuristic
 
 ## Documentation
-   - Under 'User pages' write a page on how to use jgrapht is a new project. This includes some text on how to import the library into a new project through maven, or using the jar files. We should distinguish different IDEs (eclipse, intellij and netbeans)
    - Add structure to the pages under 'User Pages'. Currently it's a mess: an enumeration of unrelated topics. Feel free to introduce subcategories if that makes things better.
    - https://github.com/jgrapht/jgrapht/wiki/How-to-setup-your-development-environment-for-JGraphT, refers to older versions of the software (check and update to latest IDEs).
    - Update the demo code under 'User pages':
       - add a reference the test classes; they contain a lot of valuable examples.
       - Introduce some tutorial/documentation structure. Perhaps something like: https://graph-tool.skewed.de/static/doc/index.html.
-      - It would be interesting to look for a possibility to inline code snippets. See this [project](See this project for details: https://github.com/BurdetteLamar/markdown_helper ) (note: first investigate how doable this is, or whether there are other alternative approaches). By inlining code from our repository, we don't have to manually update our Demo section. For inlining, check whether there is an easy way to do this.
       - Revise the demos. Make some clearly structured demos. Add demos on "Basic Graph Operations on Undirected Graphs", "Basic Graph Operations on Directed Graphs", "Importing a Graph from an External Format"
    - Include some new wiki pages on git commands which are useful for contributors. See e.g. https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request
 
@@ -59,6 +57,7 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
   - Maximum Cardinality Matching in general graphs: Replace `EdmondsBlossomShrinking.java` which runs in O(N^4) by Micali and Vazirani's algorithm which runs in O(sqrt(N)*M). The algorithm can be found here:  Micali, Silvio; Vazirani, Vijay (1980). An O(V1/2E) algorithm for finding maximum matching in general graphs. 21st Annual Symposium on Foundations of Computer Science,. IEEE Computer Society Press, New York. pp. 17–27.
   - Algorithm for Maximum Weighted matchings in general weighted graphs
   - Algorithm for Max (or min) Weighted perfect matching in general weighted graphs. The current state-of-the-art algorithm can be found here: Kolmogorov, V. Blossom V: a new implementation of a minimum cost perfect matching algorithm. Math. Prog. Comp. (2009) 1: 43. doi:10.1007/s12532-009-0002-8
+       - (Note that Timofey Chudakov is already working on this for GSoC 2018)
 
   - The c++ graph library Lemon includes [implementations](http://lemon.cs.elte.hu/pub/doc/latest-svn/a00852.html) of several of these algorithms. It would be good to do a performance comparison.
 
@@ -67,11 +66,11 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
      and change the 4 algorithms to follow the interface.
 
 ### Colorings (org.jgrapht.experimental.alg.color)
-   - Revise, refactor, and test Brown backtracking algorithm. Move stable version out of the experimental package.
    - Consider implementing the improved backtracking algorithm by Brélaz. See the following [document](https://www.google.gr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=7&ved=0ahUKEwiF9J2HndDRAhWsNpoKHeedBRMQFggtMAY&url=https%3A%2F%2Fwww.mathematik.tu-clausthal.de%2Ffileadmin%2FAG-GraphentheorieKombinatorik%2Fpapers%2Fgca.ps&usg=AFQjCNFJjiuv1ZZsMo3V-ptpaJ_WtOtbyA&bvm=bv.144224172,d.bGs&cad=rja) for algorithmic details.
    - Implement [edge coloring](https://en.wikipedia.org/wiki/Edge_coloring) algorithms.
 
 ### Least Common Ancestors
+   - (Note that Alexandru Văleanu is already working on this for GSoC 2018)
    - Add proper interface, unify the different implementations and cleanup code.
    - Move to org.jgrapht.alg.lca package
 
