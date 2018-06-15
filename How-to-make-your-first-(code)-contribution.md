@@ -1,7 +1,7 @@
 Contributions to JGraphT can be made in many forms: through code, by answering questions on the mailing list, by updating our website, or simply by fixing javadoc typos. Any form of contribution is welcome! This guide is intended as a roadmap to a successful code contribution.
 
 1. [[Setup your development environment|How-to-setup-your-development-environment-for-JGraphT]]
-2. Before you start implementing, we recommend to post your idea on the mailing list, or github issue page. Sometimes, functionality already exists, is already being implemented by someone else, or is simply not a good fit for jgrapht. For ideas on what to implement, see the [["Open tasks, projects and collaboration ideas" page|Open-tasks,-projects-and--collaboration-ideas]] (we try to keep this page up-to-date, but it is better to check whether some task has already been performed). Notice that algorithmic implementations must be based on academic publications (books, papers, phd dissertations).
+2. Before you start implementing, [[please discuss your idea with us first|Become-a-Contributor]]. Sometimes, functionality already exists, is already being implemented by someone else, or is simply not a good fit for jgrapht. For ideas on what to implement, see the [["Open tasks, projects and collaboration ideas" page|Open-tasks,-projects-and--collaboration-ideas]] (we try to keep this page up-to-date, but it is better to check whether some task has already been performed). Notice that algorithmic implementations must be based on academic publications (books, papers, phd dissertations).
 3. Take note of the [[contributor guidelines|Contributor-Guidelines]]
 
 ### a. Writing a new class or package.
