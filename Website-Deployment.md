@@ -72,3 +72,9 @@ Run:
     bundle exec jekyll serve
 
 Now you can browse your locally published site at http://localhost:4000
+
+Note that if you have added or edited example code as part of your changes, your edits will not show up, since the example code is read from the master branch of the `jgrapht/jgrapht` github repository by default.  (For new example code files, this will cause an error from `expandMarkdown.sh` due to the file not being found.)  To address this, pass a parameter to `expandMarkdown.sh` like this:
+
+    etc/expandMarkdown.sh your-github-user-id/jgrapht/your-branch-name
+
+This assumes you have already pushed your changes to your-branch-name up to github.
