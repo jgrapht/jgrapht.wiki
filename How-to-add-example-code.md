@@ -39,6 +39,7 @@ When the markdown template is expanded by [hercule](https://github.com/jamesrams
 The code extraction is performed by a reverse proxy (code.jgrapht.org) which filters raw source file content from github.  It uses these rules:
 
 * The URL `code.jgrapht.org/raw/master/xyz` is routed via `github.com/jgrapht/jgrapht/raw/master/xyz` (non-raw requests are not currently supported)
+* The URL `code.jgrapht.org/raw/user/user-id/repo/branch/xyz` is routed via `github.com/user-id/repo/raw/branch/xyz` (to allow for testing while pull requests are under development)
 * Files with an extension other than `.java` are returned directly without any filtering 
 * For a .java file, if the referring URL lacks an example query, the entire source file is returned, but with all directive comments stripped
 * If the the URL contains an `?example=` query, but there is no corresponding begin directive in the source file, an empty file is returned
