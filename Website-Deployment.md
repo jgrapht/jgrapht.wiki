@@ -77,4 +77,4 @@ Note that if you have added or edited example code as part of your changes, your
 
     etc/expandMarkdown.sh your-github-user-id/jgrapht/your-branch-name
 
-This assumes you have already pushed your changes to your-branch-name up to github.
+This assumes you have already pushed your changes to `your-branch-name` up to github.
