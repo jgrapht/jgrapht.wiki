@@ -8,6 +8,7 @@ To **use** JGraphT as a dependency in your project, follow the instructions for 
 * [Intellij IDEA](#developing-using-intellij-idea)
 * [Netbeans](#developing-using-netbeans)
 * [Eclipse](#developing-using-eclipse)
+* [Command Line](#command-line)
 
 Remember to [[cite|How-to-cite-JGraphT]] JGraphT in your book, paper, website, technical report if your work relies on JGraphT. This helps us track how JGraphT is used, and acknowledges the work that many JGraphT developers have put into the project.
 
@@ -109,3 +110,18 @@ For the next step to work, your project must be a `Maven Project`. This won't wo
    * click **Finish**
 3. In the project pane, expand your project, right click **Libraries**-> **add JAR/Folder**. Browse to the Unzipped "jgrapht-X.Y.Z/lib" folder and select the JARs you want to add to your project. At the very least, you want to select `jgrapht-core`. Click **OK**.
 4. _OPTIONAL_: add documentation and sources. In the project pane, select the drop-down button next to **Libraries**. Right-click the JGraphT dependency-> **edit**. Click the **browse** button next to javadoc, and select the javadoc folder from the unzipped "jgrapht-X.Y.Z" archive. Similarly, click the **browse** button next to sources and select the source folder from the unzipped "jgrapht-X.Y.Z" archive. Click **OK**.
+
+## Command Line ##
+
+If you prefer to work from the command line you can use Maven directly to create a new project. 
+
+1. Issue the following command
+
+```
+mvn archetype:generate -DarchetypeGroupId=org.jgrapht.archetypes -DarchetypeArtifactId=maven-archetype-jgrapht -DarchetypeVersion=1.2.0
+```
+2. Fill in the necessary details about your project.
+
+3. Start coding!
+
+
