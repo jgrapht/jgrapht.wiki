@@ -18,14 +18,25 @@ your Eclipse installation has Maven support. This is the default if you download
 
    [[images/Fill-Archetype-URL-and-name.png|"Archetype Catalog URL"]]
 
-4. Create a new Maven project. Go to `File -> New -> Maven Project` then press `Next` and fill out the filter 
-textfield using `org.jgrapht`.
+4. Create a new Maven project. Go to `File -> New -> Maven Project`
+
+   [[images/New-maven-project.png|New Maven Project]]
+
+   and press `Next`.
+
+5. Fill out the filter textfield using `org.jgrapht`.
 
    [[images/Select-archetype.png|Select Archetype]]
 
    Select the `maven-archetype-jgrapht` and click `Next`.
 
-5. Your new project should be ready.
+6. Fill in your project details
+
+   [[images/SetProjectDetails.png|Fill details]]
+
+   and press `Finish`.
+
+7. Your new project should be ready.
    
    [[images/ReadyProject.png|Project]]
 
