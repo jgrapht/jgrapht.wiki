@@ -47,6 +47,7 @@ When editing the website, you can test your changes via local deployment as foll
 
 Prerequisites:
 
+* sed
 * ruby
 * nodejs
 
