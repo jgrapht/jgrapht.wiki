@@ -20,7 +20,7 @@ These instructions are for [Eclipse IDE](http://www.eclipse.org/downloads/) vers
 
 ### Use our Maven archetype (preferred)
 
-Use the JGraphT Maven archetype by following our [[tutorial|New-project-using-Eclipse]]. Make sure that you have 
+Use the JGraphT Maven archetype by following our [[tutorial|New-project-using-Eclipse-And-Maven-Archetypes]]. Make sure that you have 
 [Maven plugin](https://github.com/jgrapht/jgrapht/wiki/Maven-Plugin-Installation-Guide) installed in your Eclipse IDE. The simplest 
 way to ensure that is to download the JEE version of Eclipse.
 
