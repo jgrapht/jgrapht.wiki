@@ -24,7 +24,7 @@ your Eclipse installation has Maven support. This is the default if you download
 
    and press `Next`.
 
-5. Fill out the filter textfield using `org.jgrapht`.
+5. Fill in the filter textfield using `org.jgrapht`.
 
    [[images/Select-archetype.png|Select Archetype]]
 
