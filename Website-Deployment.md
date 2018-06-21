@@ -6,11 +6,11 @@ The sources for the website are checked into the main JGraphT repository under t
 
 These include:
 
-* Gemfile for Jekyll Github Pages setup
+* `Gemfile` for Jekyll Github Pages setup
 * HTML/CSS/images for main page (needs to be revamped and converted to markdown)
 * mathjax configuration Javascript (support for math formulas in Javadoc)
-* guide:  markdown for user guide
-* guide-templates:  template Markdown for user guide, with links to code examples
+* `guide`:  static resources for user guide
+* `guide-templates`:  template Markdown for user guide, with links to code examples
 
 ### Website Target
 
@@ -18,9 +18,10 @@ We use [Travis CI Deployment](https://docs.travis-ci.com/user/deployment/pages) 
 
 ### Markdown Expansion
 
-During deployment, we expand the Markdown files in the guide-templates directory using [hercule](https://github.com/jamesramsay/hercule) for transclusion.  As an example, [this source template](https://github.com/jgrapht/jgrapht/blob/gh-pages/guide-templates/LabeledEdges.md) gets expanded to [this final markdown](https://jgrapht.org/guide/EX-LabeledEdges).  The example code gets extracted from the [latest Java source code](https://github.com/jgrapht/jgrapht/blob/master/jgrapht-demo/src/main/java/org/jgrapht/demo/LabeledEdges.java)
+During deployment, we expand the Markdown files in the `guide-templates` directory using [hercule](https://github.com/jamesramsay/hercule) for transclusion.  As an example, [this source template](https://github.com/jgrapht/jgrapht/blob/gh-pages/guide-templates/LabeledEdges.md) gets expanded to [this final markdown](https://jgrapht.org/guide/LabeledEdges).  The example code gets extracted from the [latest Java source code](https://github.com/jgrapht/jgrapht/blob/master/jgrapht-demo/src/main/java/org/jgrapht/demo/LabeledEdges.java)
 
-Expanded markdown get written into the guide directory, making it easier to cross-link between generated and [non-generated markdown](https://jgrapht.org/guide/UserGuide).
+Expanded markdown get written into the `guide` directory.  We don't add any markdown source files directly under the `guide` directory; only static resources (e.g. images).  Instead, all markdown files are added under `guide-templates`.
+making it easier to cross-link between generated and [non-generated markdown](https://jgrapht.org/guide/UserGuide).
 
 When editing example Java code, be careful not to disturb the [[comments used for controlling extraction|How-to-add-example-code]].  And read the referencing templates to make sure that your changes will not lead to inconsistencies with the surrounding text.
 
