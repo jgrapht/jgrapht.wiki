@@ -41,8 +41,7 @@ This also includes future commits. Contributions will only be accepted with the 
 
 ## Contribution History
 
-Contributions to JGraphT were historically LGPL-only, with no Copyright License Assignment (CLA) required from contributors.  As such, relicensing required seeking the consent of all contributors (or possibly removing contributions for which such consent has been withheld).  We made a best effort to contact all past contributors and request their consent.  JGraphT has a long history (going back ten years to 2003), including many small contributions from one-time contributors.  If we didn't hear back from someone within a few months, we assumed *Qui tacet consentiret*.  Until copyright expiration, this may leave a very small amount of unavoidable legal risk for those who choose to rely on the EPL licensing option.  There is no risk for those who continue to use JGraphT under the LGPL option.
-
+Contributions to JGraphT were historically LGPL-only, with no Copyright License Assignment (CLA) required from contributors.  As such, relicensing required seeking the consent of all contributors (or possibly removing contributions for which such consent has been withheld).  We made a best effort to contact all past contributors and request their consent.  JGraphT has a long history (going back ten years to 2003), including many small contributions from one-time contributors.  If we didn't hear back from someone within a few months, we assumed *Qui tacet consentiret*.
 ## Discussion
 
 This proposal was [discussed on the mailing list](http://sourceforge.net/mailarchive/message.php?msg_id=30893675).
@@ -57,3 +56,5 @@ This proposal was [discussed on the mailing list](http://sourceforge.net/mailarc
 * Pending answers: 5
 
 Given that we were able to get consent from all but a very small number of contributors, we decided to proceed with the dual licensing and completed that for the 0.9.0 release.
+
+UPDATE June 20, 2018:  All code from the 5 contributors whom we were unable to contact has been removed from the master branch, so the next release (after 1.2.0) will consist entirely of code for which dual licensing was approved by all contributors.
