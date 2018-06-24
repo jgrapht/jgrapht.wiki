@@ -48,6 +48,8 @@ This proposal was [discussed on the mailing list](http://sourceforge.net/mailarc
 
 ## Final Status
 
+### 2013
+
 * Total unique contributors: 58
 * Current email contact data missing: 5
 
@@ -57,4 +59,15 @@ This proposal was [discussed on the mailing list](http://sourceforge.net/mailarc
 
 Given that we were able to get consent from all but a very small number of contributors, we decided to proceed with the dual licensing and completed that for the 0.9.0 release.
 
+### 2018
+
 UPDATE June 20, 2018:  All code from the 5 contributors whom we were unable to contact has been removed from the master branch, so the next release (after 1.2.0) will consist entirely of code for which dual licensing was approved by all contributors.
+
+We also could contact one more contributor, so 
+
+* Total unique contributors: 58
+* Current email contact data missing: 4
+
+* Acceptances received: 54
+* Rejections received: 0
+* Pending answers: 4
