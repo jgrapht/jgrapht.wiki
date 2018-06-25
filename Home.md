@@ -6,7 +6,7 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
    * [[How to cite JGraphT|How-to-cite-JGraphT]]
    * [[How are you using JGraphT|Projects-Using-JGraphT]]? Tell the world!
    * [[Getting Support |Getting-Support]]
-* [JGraphT User Overview](http://jgrapht.org/guide/UserOverview)
+* [JGraphT Overview for Application Developers](http://jgrapht.org/guide/UserOverview)
 * [[Running JGraphT demo classes|Running-JGraphT-demos]]
 * JGraphT code FAQ and issues
    * **Important**: Correct implementation of [[Equals and HashCode|EqualsAndHashCode]] for vertex/edge objects
