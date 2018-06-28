@@ -63,11 +63,11 @@ Given that we were able to get consent from all but a very small number of contr
 
 UPDATE June 20, 2018:  All code from the 5 contributors whom we were unable to contact has been removed from the master branch, so the next release (after 1.2.0) will consist entirely of code for which dual licensing was approved by all contributors.
 
-We also could contact one more contributor, so 
+Additionally, we also could contact two more contributors, so 
 
 * Total unique contributors: 58
-* Current email contact data missing: 4
+* Current email contact data missing: 3
 
-* Acceptances received: 54
+* Acceptances received: 55
 * Rejections received: 0
-* Pending answers: 4
+* Pending answers: 3
