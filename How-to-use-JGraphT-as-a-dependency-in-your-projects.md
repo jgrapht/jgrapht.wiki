@@ -83,7 +83,7 @@ In general it is preferable to download JGraphT through Maven, since this approa
 4. Click the **green +** sign, and select **Java**. Browse to the location where you unpacked jgrapht, and select the desired package inside the lib folder, e.g. `<project_folder>/lib/jgrapht-X.Y.Z/lib/jgrapht-core-X.Y.Z.jar`. Next, click **ok** twice. 
 5. _OPTIONAL_: add documentation. In the **Project Structure Screen**, select the jgrapht package you added, and click the **green +** on the right most panel. Select the `javadoc` folder inside the extracted JGraphT folder and click **ok**.
 6. Back in the **Project Structure** screen, click **apply**, and **ok**. You can now use JGraphT in your code. In the Project overview, you can see JGraphT under **External Libraries**.
-7. _OPTIONAL_: repeat steps 1-4 to import additional JGraphT modules, e.g. `org.jgrapht:jgrapht-io:X.Y.Z`. Notice that some jar files have an 'uber' prefix; these jars contain precompiled dependencies. Use an 'uber' jar if you do not want to download/manage any dependencies yourself.
+7. _OPTIONAL_: repeat steps 1-4 to import additional JGraphT modules, e.g. `org.jgrapht:jgrapht-io:X.Y.Z`.  Starting with releases after 1.2.0, there is also a 'jgrapht-bundle' jar which rolls together all of the JGraphT libraries together with their dependencies.  (Earlier releases provided 'uber' jars for the same purpose.) Use the bundle jar if you want the convenience of having to download/manage dependencies yourself.  However, note that the bundle jar is large and may contain much more than you need.
 
 ## Developing using Netbeans ##
 
