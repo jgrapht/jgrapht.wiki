@@ -105,6 +105,10 @@ Add algorithms to compute a number of well-known [graph polynomials](https://en.
    - Rank Polynomial: http://mathworld.wolfram.com/RankPolynomial.html
    - Reliability Polynomial: http://mathworld.wolfram.com/ReliabilityPolynomial.html
 
+### Measures
+   - Implement an algorithm to compute the [bandwidth](https://en.wikipedia.org/wiki/Graph_bandwidth) of a graph. Add a static method to `GraphMeasurer`.
+   - Implement an algorithm to compute the [pathwidth](https://en.wikipedia.org/wiki/Pathwidth) of a graph. Add a static method to `GraphMeasurer`. This also requires to implement a path decomposition (add implementation to decomposition package).
+
 ### Graph Tests
 Several graph tests are still missing, including, but not limited to:
    - `GraphTests.isPerfect`, `GraphTests.isWeaklyPerfect`, `GraphTests.isStronglyPerfect`. See http://mathworld.wolfram.com/PerfectGraph.html 
