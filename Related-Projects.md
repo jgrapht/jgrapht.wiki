@@ -13,6 +13,7 @@ Here are some links to other pages and projects devoted to graph-theory-related 
 - [LEDA](http://www.algorithmic-solutions.com/leda/index.htm)  C/C++
 - [Apache commons graph](http://commons.apache.org/sandbox/commons-graph/) Java
 - [Lemon](http://lemon.cs.elte.hu/trac/lemon) C/C++
+- [GraphStream](http://graphstream-project.org/) Java library for the modeling and analysis of dynamic graphs.
 
 
 Here are some links to other pages and projects devoted to graph visualization:
