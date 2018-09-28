@@ -56,7 +56,7 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 ### Matchings (org.jgrapht.alg.matching)
   - Maximum Cardinality Matching in general graphs: Replace `EdmondsBlossomShrinking.java` which runs in O(N^4) by Micali and Vazirani's algorithm which runs in O(sqrt(N)*M). The algorithm can be found here:  Micali, Silvio; Vazirani, Vijay (1980). An O(V1/2E) algorithm for finding maximum matching in general graphs. 21st Annual Symposium on Foundations of Computer Science,. IEEE Computer Society Press, New York. pp. 17–27.
   - Algorithm for Maximum Weighted matchings in general weighted graphs
-  - Algorithm for Max (or min) Weighted perfect matching in general weighted graphs. The current state-of-the-art algorithm can be found here: Kolmogorov, V. Blossom V: a new implementation of a minimum cost perfect matching algorithm. Math. Prog. Comp. (2009) 1: 43. doi:10.1007/s12532-009-0002-8
+  - Algorithm for Max Weighted perfect matching in general weighted graphs. The current state-of-the-art algorithm can be found here: Kolmogorov, V. Blossom V: a new implementation of a minimum cost perfect matching algorithm. Math. Prog. Comp. (2009) 1: 43. doi:10.1007/s12532-009-0002-8
        - (Note that Timofey Chudakov is already working on this for GSoC 2018)
 
   - The c++ graph library Lemon includes [implementations](http://lemon.cs.elte.hu/pub/doc/latest-svn/a00852.html) of several of these algorithms. It would be good to do a performance comparison.
@@ -68,11 +68,6 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 ### Colorings (org.jgrapht.experimental.alg.color)
    - Consider implementing the improved backtracking algorithm by Brélaz. See the following [document](https://www.google.gr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=7&ved=0ahUKEwiF9J2HndDRAhWsNpoKHeedBRMQFggtMAY&url=https%3A%2F%2Fwww.mathematik.tu-clausthal.de%2Ffileadmin%2FAG-GraphentheorieKombinatorik%2Fpapers%2Fgca.ps&usg=AFQjCNFJjiuv1ZZsMo3V-ptpaJ_WtOtbyA&bvm=bv.144224172,d.bGs&cad=rja) for algorithmic details.
    - Implement [edge coloring](https://en.wikipedia.org/wiki/Edge_coloring) algorithms.
-
-### Least Common Ancestors
-   - (Note that Alexandru Văleanu is already working on this for GSoC 2018)
-   - Add proper interface, unify the different implementations and cleanup code.
-   - Move to org.jgrapht.alg.lca package
 
 ### Planarity
    - add an algorithm which tests for planarity of a graph. If the graph is planar, then provide a graph embedding. This algorithm may also provide a method to check whether the graph contains for instance a Kuratowski subgraph (not containing such a subgraph is a necessary condition for planarity)
@@ -90,7 +85,7 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 ### Cliques
 Implement exact and heuristic methods to find the largest clique in a graph. A starting point would be [cliquer](https://users.aalto.fi/~pat/cliquer.html) and the well-known paper A fast algorithm for the maximum clique problem by Patrick Östergård. The new algorithms should be implemented in the `org.jgrapht.alg.clique` package and implement a new clique interface. This [PR](https://github.com/jgrapht/jgrapht/pull/249/files) could give some inspiration.
 
-### graph connectivity
+### Graph connectivity
    - add method `GraphTests.isKConnected` to check whether a graph is k-connected
    - add algorithms to find the edge-connectivity and vertex connectivity of a graph. A good starting point is the paper "Computing Vertex Connectivity: New Bounds from Old Techniques" by Henzinger, Rao, Gabow, 2000
 
@@ -108,6 +103,9 @@ Add algorithms to compute a number of well-known [graph polynomials](https://en.
 ### Measures
    - Implement an algorithm to compute the [bandwidth](https://en.wikipedia.org/wiki/Graph_bandwidth) of a graph. Add a static method to `GraphMeasurer`.
    - Implement an algorithm to compute the [pathwidth](https://en.wikipedia.org/wiki/Pathwidth) of a graph. Add a static method to `GraphMeasurer`. This also requires to implement a path decomposition (add implementation to decomposition package).
+
+### Decompositions
+   - Implement [Modular Decomposition](https://en.wikipedia.org/wiki/Modular_decomposition)
 
 ### Graph Tests
 Several graph tests are still missing, including, but not limited to:
