@@ -58,7 +58,7 @@ Install utilities:
 
 Build JGraphT including SNAPSHOT Javadoc:
 
-    mvn clean install
+    mvn clean install javadoc:aggregate
 
 Expand markdown and javadoc:
 
