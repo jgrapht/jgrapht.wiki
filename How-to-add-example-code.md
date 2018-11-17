@@ -19,9 +19,9 @@ Note that when developing example code which accompanies new functional code, it
 
 To delimit portions of example code to be referenced by your tutorial pages, use the convention
 
-    //@example:section-name:begin
+    // @example:section-name:begin
     ...Java code to be extracted...
-    //@example:section-name:end
+    // @example:section-name:end
 
 Here `section-name` is a string you choose to refer to this section of code.  A single source file may contain multiple sections, and they can even be nested or overlapping.
 
