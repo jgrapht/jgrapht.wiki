@@ -11,7 +11,8 @@ Here are some projects which use JGraphT (add yours here):
 - [XML Boiler](https://github.com/vporton/xml-boiler) Automatic conversion of XML documents and its parts based on RDF data for XML namespaces
 - [GAMA](http://gama-platform.org) is a modeling and simulation development environment for building spatially explicit agent-based simulations.
 
-Historical:
+Maven Central allows you to [explore downstream projects](https://mvnrepository.com/artifact/org.jgrapht/jgrapht-core/usages).
 
+Historical:
 
 - Aaron Harnly at Columbia University used JGraphT for role prediction based on analysis of email content and communication topology
