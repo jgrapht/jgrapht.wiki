@@ -15,8 +15,4 @@ If you want more control over the demos, e.g. you want to play around and make m
 * [[Eclipse|How-to-setup-your-development-environment-for-JGraphT#developing-using-eclipse]]
 * [[Netbeans|How-to-setup-your-development-environment-for-JGraphT#developing-using-netbeans]]
 
-Currently, the following demos are available (note, this overview is not complete! [[we are revamping the way we publish example code|How-to-add-example-code]]):
-* [Hello World](https://jgrapht.org/guide/HelloJGraphT)
-* [[DependencyDemo]]
-* [[DirectedGraphDemo]]
-* [LabeledEdges](https://jgrapht.org/guide/EX-LabeledEdges)
+For the full list of demos available, see [the demo package](https://github.com/jgrapht/jgrapht/tree/master/jgrapht-demo/src/main/java/org/jgrapht/demo).
