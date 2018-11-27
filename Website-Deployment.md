@@ -6,8 +6,8 @@ The sources for the website are checked into the main JGraphT repository under t
 
 These include:
 
-* `Gemfile` for Jekyll Github Pages setup
-* HTML/CSS/images for main page (needs to be revamped and converted to markdown)
+* `Gemfile` and `_config.yml` for Jekyll Github Pages setup
+* Markdown/HTML/CSS/JS/images for main page
 * mathjax configuration Javascript (support for math formulas in Javadoc)
 * `guide`:  static resources for user guide
 * `guide-templates`:  template Markdown for user guide, with links to code examples
