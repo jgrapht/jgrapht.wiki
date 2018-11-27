@@ -10,13 +10,13 @@ java -cp jgrapht-demo-x.y.z.jar org.jgrapht.demo.<DemoName>
 For instance:
 java -cp jgrapht-demo-1.1.0.jar org.jgrapht.demo.CompleteGraphDemo
 ```
-If you want more control over the demo's, e.g. you want to play around and make modifications, it is recommended that you first [download](https://github.com/jgrapht/jgrapht/releases) the source code of your desired version, or, alternatively, [download](https://github.com/jgrapht/jgrapht/archive/master.zip) the master branch. Next, follow the instructions for your specific IDE (skip the instructions pertaining the Java formatting rules and imports styles):
+If you want more control over the demos, e.g. you want to play around and make modifications, it is recommended that you first [download](https://github.com/jgrapht/jgrapht/releases) the source code of your desired version, or, alternatively, [download](https://github.com/jgrapht/jgrapht/archive/master.zip) the master branch. Next, follow the instructions for your specific IDE (skip the instructions pertaining the Java formatting rules and imports styles):
 * [[Intellij IDEA|How-to-setup-your-development-environment-for-JGraphT#developing-using-intellij-idea]]
 * [[Eclipse|How-to-setup-your-development-environment-for-JGraphT#developing-using-eclipse]]
 * [[Netbeans|How-to-setup-your-development-environment-for-JGraphT#developing-using-netbeans]]
 
 Currently, the following demos are available (note, this overview is not complete! [[we are revamping the way we publish example code|How-to-add-example-code]]):
-* [[HelloWorld]]
+* [Hello World](https://jgrapht.org/guide/HelloJGraphT)
 * [[DependencyDemo]]
 * [[DirectedGraphDemo]]
 * [LabeledEdges](https://jgrapht.org/guide/EX-LabeledEdges)
