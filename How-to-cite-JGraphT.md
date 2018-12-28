@@ -11,7 +11,7 @@ The bibtex entry for this is (don't forget to load the hyperref or url package i
 @misc{jgrapht,
     Key          = {JGraph{T}},
     author       = {Sichi, John and Kinable, Joris and Michail, Dimitrios, and Naveh, Barak, and Contributors},
-    title        = {{J}GraphT - {Graph {A}lgorithms and {D}ata {S}tructures in Java ({V}ersion x.y.z)},
+    title        = {{J}GraphT - Graph {A}lgorithms and {D}ata {S}tructures in Java ({V}ersion x.y.z)},
     year         = {YYYY},
     howpublished = "\url{http://www.jgrapht.org}",
   }
