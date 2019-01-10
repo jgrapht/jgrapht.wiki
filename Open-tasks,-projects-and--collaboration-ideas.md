@@ -9,15 +9,6 @@ some other area and submit a pull-request.
    - Write demo which transforms from DOT into GraphML
    - Write demo to execute shortest paths using A* and the ALT heuristic
 
-## Documentation
-   - Add structure to the pages under 'User Pages'. Currently it's a mess: an enumeration of unrelated topics. Feel free to introduce subcategories if that makes things better.
-   - https://github.com/jgrapht/jgrapht/wiki/How-to-setup-your-development-environment-for-JGraphT, refers to older versions of the software (check and update to latest IDEs).
-   - Update the demo code under 'User pages':
-      - add a reference the test classes; they contain a lot of valuable examples.
-      - Introduce some tutorial/documentation structure. Perhaps something like: https://graph-tool.skewed.de/static/doc/index.html.
-      - Revise the demos. Make some clearly structured demos. Add demos on "Basic Graph Operations on Undirected Graphs", "Basic Graph Operations on Directed Graphs", "Importing a Graph from an External Format"
-   - Include some new wiki pages on git commands which are useful for contributors. See e.g. https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request
-
 ## Importers/Exporters
 
 ### GraphML
@@ -35,7 +26,6 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
    - Add support for [XGMML](http://wiki.cytoscape.org/XGMML)
 
 ### Named graphs and Generators
-   - Add named graphs. The result should be: `Graph<V,E> graph=NamedGraphs.PetersenGraph();` An overview of many named graphs can be found [here](http://doc.sagemath.org/html/en/reference/graphs/sage/graphs/graph_generators.html#sage.graphs.graph_generators.GraphGenerators.ButterflyGraph). Note that the sage implementation is open source, so we may be able to reuse their named graph definitions. More named graphs: http://mathworld.wolfram.com/TuttePolynomial.html
    - We are still missing a lot of [generators](https://networkx.github.io/documentation/latest/reference/generators.html)
 
 ## Adapters
@@ -49,17 +39,10 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 ## Algorithms
 
 ### Shortest paths (org.jgrapht.alg.shortestpath)
-   - Implement Bidirectional A* 
+   - Implement Bidirectional A* (PR has been submitted)
    - Add Eppstein's k-shortest paths algorithm
+   - Add Yen's shortest path algorithm
    - Add shortest path contraction hierarchies and implement large scale routing algorithms
-
-### Matchings (org.jgrapht.alg.matching)
-  - Maximum Cardinality Matching in general graphs: Replace `EdmondsBlossomShrinking.java` which runs in O(N^4) by Micali and Vazirani's algorithm which runs in O(sqrt(N)*M). The algorithm can be found here:  Micali, Silvio; Vazirani, Vijay (1980). An O(V1/2E) algorithm for finding maximum matching in general graphs. 21st Annual Symposium on Foundations of Computer Science,. IEEE Computer Society Press, New York. pp. 17–27.
-  - Algorithm for Maximum Weighted matchings in general weighted graphs
-  - Algorithm for Max Weighted perfect matching in general weighted graphs. The current state-of-the-art algorithm can be found here: Kolmogorov, V. Blossom V: a new implementation of a minimum cost perfect matching algorithm. Math. Prog. Comp. (2009) 1: 43. doi:10.1007/s12532-009-0002-8
-       - (Note that Timofey Chudakov is already working on this for GSoC 2018)
-
-  - The c++ graph library Lemon includes [implementations](http://lemon.cs.elte.hu/pub/doc/latest-svn/a00852.html) of several of these algorithms. It would be good to do a performance comparison.
 
 ### Simple cycles (org.jgrapht.alg.cycle)
    - Add interface which returns cycles as list of edges or a GraphPath
@@ -104,6 +87,11 @@ Add algorithms to compute a number of well-known [graph polynomials](https://en.
    - Implement an algorithm to compute the [bandwidth](https://en.wikipedia.org/wiki/Graph_bandwidth) of a graph. Add a static method to `GraphMeasurer`.
    - Implement an algorithm to compute the [pathwidth](https://en.wikipedia.org/wiki/Pathwidth) of a graph. Add a static method to `GraphMeasurer`. This also requires to implement a path decomposition (add implementation to decomposition package).
 
+### Community detection
+   - Implement [Louvain Modularity](https://en.wikipedia.org/wiki/Louvain_Modularity)
+   - Implement the [Girvan–Newman algorithm](https://en.wikipedia.org/wiki/Girvan%E2%80%93Newman_algorithm)
+   - Consider adding alternative community detection algorithms: https://en.wikipedia.org/wiki/Community_structure
+
 ### Decompositions
    - Implement [Modular Decomposition](https://en.wikipedia.org/wiki/Modular_decomposition)
 
@@ -116,5 +104,4 @@ Several graph tests are still missing, including, but not limited to:
    - `GraphTests.isMaximalPlanar` See https://en.wikipedia.org/wiki/Planar_graph#Maximal_planar_graphs. A maximal planar graph is sometimes also called a Triangulated Graph (http://mathworld.wolfram.com/TriangulatedGraph.html), so perhaps a isTriangulated method would make sense. Notice that the term 'triangulated' also occurs in the context of chords. It needs to be verified (and clarified) what the relation is, to avoid any sort of confusion (see note number 2 in this wiki article https://en.wikipedia.org/wiki/Chordal_graph). 
    - `GraphTests.isKConnected` (see connectivity topic above)
    - `GraphTests.isLineGraph` (see line graph topic above)
-   - `GraphTests.isBergeGraph` See http://mathworld.wolfram.com/BergeGraph.html. Clarify the difference between `GraphTests.isWeaklyChordal` and `GraphTests.isBerge`. For the implementation, see the paper Recognizing Berge Graphs" (2003) by Chudnovsky, Cornuejols, Liu, Seymour and Vuskovic and the abandoned [PR #193](https://github.com/jgrapht/jgrapht/pull/193)
    - `GraphTests.isChordlessGraph`see http://mathworld.wolfram.com/ChordlessGraph.html. Related to this are algorithms which detect chordless cycles in the graph.
