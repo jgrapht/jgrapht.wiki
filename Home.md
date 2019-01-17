@@ -26,6 +26,7 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
   * [[Unit testing|Unit-testing]]
   * [[Deprecation Policy|Deprecation-Policy]]
 * [[Open tasks, projects and collaboration ideas|Open-tasks,-projects-and--collaboration-ideas]]
+* [[Google Summer of Code 2019 | Google-Summer-of-Code-2019]]
 
 # Infrastructure Pages
 
