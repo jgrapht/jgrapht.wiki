@@ -1,6 +1,6 @@
 This page contains various project ideas related to the JGraphT library regarding the [2019 Google Summer of Code](https://developers.google.com/open-source/gsoc). 
 
-#### Why Choose JGraphT?
+## Why Choose JGraphT?
 
 JGraphT is a [popular](http://mvnrepository.com/artifact/org.jgrapht/jgrapht-core/usages) open-source Java library that provides mathematical graph-theory objects and algorithms. Here's what students can expect from collaborating with us:
 
@@ -10,7 +10,7 @@ JGraphT is a [popular](http://mvnrepository.com/artifact/org.jgrapht/jgrapht-cor
  - do all your work on Github with review and support from a community of experts in the field
  - graphs are fun!
 
-#### GSoC 2018
+## GSoC 2018
 JGraphT was accepted as a mentoring organization [for GSoC 2018](https://summerofcode.withgoogle.com/archive/2018/organizations/5956298361274368/). GSoC 2018 was highly successful for JGraphT: we had a 100% pass rate of our students. Below are their project descriptions, as well as their project proposals we accepted during the student selection phase. These proposals may serve as an example to write your own proposal.
 
    - [Kolmogorov's Blossom V algorithm for solving minimum weight perfect matching problem in general graphs](https://medium.com/@timofey.chudakov/gsoc-2018-minimum-weight-perfect-matching-jgrapht-669ae59a1e) by [Timofey Chudakov](https://github.com/Toptachamann)
@@ -21,10 +21,10 @@ https://drive.google.com/open?id=10_p8ljeg_hk_WLf3cXOSoa30tErY-clF)
 https://drive.google.com/open?id=1QczVRmA9SCEA8F7Hjc5dwrBk-xfv6m5j)
 
 
-#### Project ideas
+## Project ideas
 
 ___
-## Improvements of I/O package
+### Improvements of I/O package
 
 The input/output package needs the addition of a few more importers/exporters.
 
@@ -50,7 +50,7 @@ Java, ANTLR
 Medium
 
 ___
-## Shortest Path Algorithms
+### Shortest Path Algorithms
 
 Improve the extensive support for shortest paths that JGraphT provides by implementing a few more specialized algorithms.
 
@@ -73,7 +73,7 @@ Java and the ability to read and understand research papers
 Hard
 
 ___
-## Graph Generators & Named Graphs
+### Graph Generators & Named Graphs
 
 Add some additional graph generators which are commonly used in the graph world. 
 
@@ -93,7 +93,7 @@ Java
 Medium
 
 ___
-## Coloring Algorithms
+### Coloring Algorithms
 
 JGraphT contains a largely untested and experimental implementation of the backtracking algorithm of Brown. The project is to revise, refactor, and test the current Brown backtracking algorithm, then finally move the stable version out of the experimental package. 
 Even better would be to implement the improved backtracking algorithm by Brélaz. See the following [document](https://www.google.gr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=7&ved=0ahUKEwiF9J2HndDRAhWsNpoKHeedBRMQFggtMAY&url=https%3A%2F%2Fwww.mathematik.tu-clausthal.de%2Ffileadmin%2FAG-GraphentheorieKombinatorik%2Fpapers%2Fgca.ps&usg=AFQjCNFJjiuv1ZZsMo3V-ptpaJ_WtOtbyA&bvm=bv.144224172,d.bGs&cad=rja) for algorithmic details.
@@ -111,7 +111,7 @@ Java
 Medium-Hard
 
 ___
-## Improve the cycles support of JGraphT
+### Improve the cycles support of JGraphT
 
 The JGraphT library has a cycles package with basic algorithmic support. Two main tasks are involved:
 
@@ -131,7 +131,7 @@ Java & Ability to read and understand graph algorithms from research papers
 Medium-Hard
 
 ___
-## Test graph invariants such as planarity, k-connected, etc.
+### Test graph invariants such as planarity, k-connected, etc.
 
 JGraphT is currently missing code to test for various standard types of graphs such as planar, line, chordal, k-connected graphs.
 
@@ -156,7 +156,7 @@ Java & Ability to read and understand graph algorithms from research papers
 Medium-Hard
 
 ___
-## Parallel Data Structures
+### Parallel Data Structures
 Develop a thread-safe graph implementation, which implements the `Graph` interface. Read/write operations should be performed as efficient as possible.
 
 #### Expected results
@@ -171,7 +171,7 @@ Java, with a strong emphasis on parallelism.
 Medium
 
 ___
-## Parallel graph algorithms
+### Parallel graph algorithms
 Implementation of various classical, parallel algorithms for graphs. The goal of this project is to harness the power of multi-threaded CPUs. Examples of such algorithms are:
   - Meyer's and Sander's delta-stepping (https://www.cs.utexas.edu/~pingali/CS395T/2012sp/papers/delta-stepping.pdf)
   - M. Luby, A Simple Parallel Algorithm for the Maximal Independent Set Problem
@@ -191,7 +191,7 @@ Java & Ability to read and understand graph algorithms from research papers.
 Medium-Hard
 
 ___
-## Graph Drawing Algorithms
+### Graph Drawing Algorithms
 
 As graph visualization is becoming more and more important, we would like to include some basic support for
 [Graph drawing](https://en.wikipedia.org/wiki/Graph_drawing) in the library. The goal of this project is to
@@ -209,7 +209,7 @@ Java & Ability to read and understand graph algorithms from research papers.
 
 Medium
 ___
-## Graph Edit Distance
+### Graph Edit Distance
 
 The Graph Edit Distance (GED) between two graphs G and G' is defined as the minimum number of elementary operations (vertex and edge insertion/deletion/substitution) required to transform graph G into G'. Computing the GED is known to be NP-hard for most graph types. Nevertheless, there exist a number of exact algorithms, as well as several efficient approximation methods. A good starting point is the wiki page https://en.wikipedia.org/wiki/Graph_edit_distance, and in particular the references at the bottom. Also the book Structural Pattern Recognition with Graph Edit Distance (https://link.springer.com/book/10.1007%2F978-3-319-27252-8)
 
@@ -225,7 +225,7 @@ Java & Ability to read and understand graph algorithms from research papers.
 
 Hard
 ___
-## Very Large Graph Algorithms
+### Very Large Graph Algorithms
 Many conventional algorithms are simply too expensive to run on very large graphs (VLGs).  VLGs are frequently encountered in the context of social networks, communication networks, or computational biology. To resolve this, very fast heuristics, or approximation methods are needed. Some approximation algorithms rely on sampling small chunks of the graph (say k vertices at a time) and utilize statistical properties of the sampled areas. Deciding whether a large graph is 7-colorable, computing a vertex cover, or deciding whether a graph is planar are all very hard to accomplish. Some decision problems on large graphs can be expressed with an adjustable confidence interval, e.g. "with 99.95% certainty, this graph is bipartite". The level of confidence required directly affects the computational effort involved.
 A good starting point is this easy-to-read presentation: -
  - http://www.cs.huji.ac.il/~nati/PAPERS/reading_big_graphs.pdf
@@ -247,6 +247,6 @@ Java & Ability to read and understand graph algorithms from research papers.
 #### Skill Level
 Medium/hard
 ___
-## Project `Open`
-Aside from the previously stated projects, we are open to additional graph-theoretical projects. Open projects will be evaluated based on their relevance, scope, applicability and user interest. Note that new (algorithmic) projects must be based on well-established algorithms, or accepted papers in respected academic journals. 
+### Project `Open`
+Aside from the previously stated projects, we welcoming additional graph-theoretical projects. Open projects will be evaluated based on their relevance, scope, applicability and user interest. Note that new (algorithmic) projects must be based on well-established algorithms, or accepted papers in respected academic journals. 
 
