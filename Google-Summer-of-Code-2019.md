@@ -21,7 +21,7 @@ https://drive.google.com/open?id=10_p8ljeg_hk_WLf3cXOSoa30tErY-clF)
 https://drive.google.com/open?id=1QczVRmA9SCEA8F7Hjc5dwrBk-xfv6m5j)
 
 
-## Project ideas
+## Project ideas (WORK IN PROGRESS)
 
 ___
 ### Improvements of I/O package
