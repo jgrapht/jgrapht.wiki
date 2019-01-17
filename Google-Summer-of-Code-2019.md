@@ -1,6 +1,4 @@
-This page contains various project ideas related to the JGraphT library regarding the [2018 Google Summer of Code](https://developers.google.com/open-source/gsoc).  JGraphT was accepted as a mentoring organization as described on [our GSoC org page](https://summerofcode.withgoogle.com/organizations/6239180250677248/).
-
-Note that the student application and selection period is already over, so this page remains here for historical purposes only.
+This page contains various project ideas related to the JGraphT library regarding the [2019 Google Summer of Code](https://developers.google.com/open-source/gsoc). 
 
 #### Why Choose JGraphT?
 
@@ -12,28 +10,18 @@ JGraphT is a [popular](http://mvnrepository.com/artifact/org.jgrapht/jgrapht-cor
  - do all your work on Github with review and support from a community of experts in the field
  - graphs are fun!
 
-___ 
-## Website Redesign & Improvements
+#### GSoC 2018
+JGraphT was accepted as a mentoring organization [for GSoC 2018](https://summerofcode.withgoogle.com/archive/2018/organizations/5956298361274368/). GSoC 2018 was highly successful for JGraphT: we had a 100% pass rate of our students. Below are their project descriptions, as well as their project proposals we accepted during the student selection phase. These proposals may serve as an example to write your own proposal.
 
-While the JGraphT project has been vibrant during the last decade, the website has started showing its age. Addressing this issue involves the redesign and development of a new website.
+- [Kolmogorov's Blossom V algorithm for solving minimum weight perfect matching problem in general graphs](https://medium.com/@timofey.chudakov/gsoc-2018-minimum-weight-perfect-matching-jgrapht-669ae59a1e) by [Timofey Chudakov](https://github.com/Toptachamann)
+* [Accepted project proposal](
+https://drive.google.com/open?id=10_p8ljeg_hk_WLf3cXOSoa30tErY-clF)
+- [Enhanced support for trees](https://medium.com/@valexandru2011/gsoc-2018-enhanced-support-for-trees-jgrapht-cfb3c257038) by [Alexandru Văleanu](https://github.com/AlexandruValeanu)
+* [Accepted project proposal](
+https://drive.google.com/open?id=1QczVRmA9SCEA8F7Hjc5dwrBk-xfv6m5j)
 
-(Please note that this project is not sufficient on its own; it should be combined with a relevant Java coding project such as graph visualization improvements.)
 
-#### Expected results
-
-A nice looking website using modern web design.  The site should quickly give visitors a good understanding of 
- - the purpose of the library
- - how to get started with using it and contributing to it
- - what it contains
- - what it doesn't
-
-#### Knowledge prerequisite
-
-HTML5, CSS, Javascript, Jekyll + designer skills.
-
-#### Skill Level
-
-Easy-Medium
+#### Project ideas
 
 ___
 ## Improvements of I/O package
@@ -121,28 +109,6 @@ Java
 #### Skill Level
 
 Medium-Hard
-
-___
-## Min-Weight Perfect Matching
-
-An important algorithm that is missing from JGraphT is to compute a minimum weight perfect matching in a general weighted graph.
-The current state-of-the-art algorithm can be found here: Kolmogorov, V. Blossom V: a new implementation of a minimum cost perfect matching algorithm. Math. Prog. Comp. (2009) 1: 43. doi:10.1007/s12532-009-0002-8
-
-As these algorithms are rather difficult to implement, even 
-the previous state-of-the-art algorithm Blossom IV (http://www.math.uwaterloo.ca/~bico/blossom4/) would be a great
-addition to the library.
-
-#### Expected results
-
-A fast algorithm for the computation of a minimum weight perfect matching.
-
-#### Knowledge prerequisite
-
-Java, Linear Programming & Duality
-
-#### Skill Level
-
-Hard
 
 ___
 ## Improve the cycles support of JGraphT
