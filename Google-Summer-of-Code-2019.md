@@ -13,10 +13,10 @@ JGraphT is a [popular](http://mvnrepository.com/artifact/org.jgrapht/jgrapht-cor
 #### GSoC 2018
 JGraphT was accepted as a mentoring organization [for GSoC 2018](https://summerofcode.withgoogle.com/archive/2018/organizations/5956298361274368/). GSoC 2018 was highly successful for JGraphT: we had a 100% pass rate of our students. Below are their project descriptions, as well as their project proposals we accepted during the student selection phase. These proposals may serve as an example to write your own proposal.
 
-- [Kolmogorov's Blossom V algorithm for solving minimum weight perfect matching problem in general graphs](https://medium.com/@timofey.chudakov/gsoc-2018-minimum-weight-perfect-matching-jgrapht-669ae59a1e) by [Timofey Chudakov](https://github.com/Toptachamann)
+   - [Kolmogorov's Blossom V algorithm for solving minimum weight perfect matching problem in general graphs](https://medium.com/@timofey.chudakov/gsoc-2018-minimum-weight-perfect-matching-jgrapht-669ae59a1e) by [Timofey Chudakov](https://github.com/Toptachamann)
       * [Accepted project proposal](
 https://drive.google.com/open?id=10_p8ljeg_hk_WLf3cXOSoa30tErY-clF)
-- [Enhanced support for trees](https://medium.com/@valexandru2011/gsoc-2018-enhanced-support-for-trees-jgrapht-cfb3c257038) by [Alexandru Văleanu](https://github.com/AlexandruValeanu)
+   - [Enhanced support for trees](https://medium.com/@valexandru2011/gsoc-2018-enhanced-support-for-trees-jgrapht-cfb3c257038) by [Alexandru Văleanu](https://github.com/AlexandruValeanu)
       * [Accepted project proposal](
 https://drive.google.com/open?id=1QczVRmA9SCEA8F7Hjc5dwrBk-xfv6m5j)
 
