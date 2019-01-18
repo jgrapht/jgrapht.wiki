@@ -2,7 +2,7 @@
 
 JGraphT is a [popular](http://mvnrepository.com/artifact/org.jgrapht/jgrapht-core/usages) open-source Java library that provides mathematical graph-theory objects and algorithms. Here's what students can expect from collaborating with us:
 
- - [write code for a mature and stable project](https://www.openhub.net/p/jgrapht), used by numerous organizations worldwide in their production systems
+ - [write code for a mature and stable project](https://www.openhub.net/p/jgrapht), used by numerous organizations worldwide in their production systems and in academic research projects
  - write highly efficient code using Java 8 features
  - implement highly efficient data structures and algorithms
  - do all your work on Github with review and support from a community of experts in the field
