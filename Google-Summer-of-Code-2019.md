@@ -208,6 +208,27 @@ Java & Ability to read and understand graph algorithms from research papers.
 #### Skill Level
 
 Medium
+
+___
+### Enhance support for network flows
+
+* Implement the network simplex algorithm for minimum cost flow
+* Implement the cost scaling algorithm for minimum cost flow
+* Improve the existing capacity scaling successive shortest path algorithm (see Ravindra K. Ahuja, Thomas L. Magnantl. James B. Orlin. Network Flows. Chapter 10: repeated capacity scaling algorithm and enhanced capacity scaling algorithm)
+* Check the performance improvement
+
+### Expected results
+
+Faster algorithms for minimum cost flow problem
+
+### Knowledge prerequisite
+
+Linear programming and duality theory
+
+### Skill level 
+
+Hard
+
 ___
 ### Graph Edit Distance
 
