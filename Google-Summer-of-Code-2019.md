@@ -20,6 +20,12 @@ https://drive.google.com/open?id=10_p8ljeg_hk_WLf3cXOSoa30tErY-clF)
       * [Accepted project proposal](
 https://drive.google.com/open?id=1QczVRmA9SCEA8F7Hjc5dwrBk-xfv6m5j)
 
+## Prerequisites
+Candidates are expected to have the follow prerequisite knowledge and skills:
+* Java 8 programming
+* Background in data structures, and algorithmic implementations
+* Background in math, and in particular graph theory
+
 ## GSoC 2019 Application Process
 0. Sign up for our GSOC mailing list: https://groups.google.com/forum/#!forum/jgrapht-gsoc
 1. Read the [wiki](https://github.com/jgrapht/jgrapht/wiki) and get familiar with our [codebase](https://github.com/jgrapht/jgrapht)
