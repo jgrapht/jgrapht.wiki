@@ -196,6 +196,8 @@ ___
 As graph visualization is becoming more and more important, we would like to include some basic support for
 [Graph drawing](https://en.wikipedia.org/wiki/Graph_drawing) in the library. The goal of this project is to
 correctly model basic problems like 2d and 3d embeddings, book embeddings, etc. 
+This project may include implementing a straight line planar graph embedding algorithm. The Schnyder's algorithm is one of these. Usually, planar graph embeddings are stored in specific data structures to enable users query them efficiently, iterate over the planar faces. Designing these data structures may also be involved in the project.
+
 
 #### Expected results
 
