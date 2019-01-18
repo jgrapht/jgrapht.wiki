@@ -6,7 +6,7 @@ Want to become a contributor to JGraphT?  You've come to the right place.  But b
 
 Here are some points to think through and summarize when making your proposal:
 
-* **What academic/research publications is your work based on?**  Besides helping us understand the relevance of your contribution, it will also help us in checking its correctness.
+* **What academic/research publications is your work based on?**  Besides helping us understand the relevance of your contribution, it will also help us in checking its correctness. Algorithmic contributions which are not based on scientific literature are often rejected.
 * **Have you familiarized yourself with the JGraphT codebase?**  If your suggestion overlaps with existing functionality, or issues that have already been raised, you should be aware of that and explain how you're addressing the overlap.  Are you comfortable following the existing patterns and conventions set by the library?  You might want to warm up with a small bugfix or enhancement first before starting on a large contribution.
 * **What approach are you taking to the problem, and how will you guarantee an efficient solution?**  What existing data structures or utilities can you reuse, and which new ones will you need to implement yourself?
 * **Where will your code live?**  Is it a data structure, algorithm, view, utility, demo, generator, importer/export, none of the above, all of the above, what?  If it's an algorithm, does it belong in one of the existing alg subpackages, or is it a new area?  Moving code around during code review makes the process take much longer, so it's much more efficient to figure out the answers to these questions ahead of time.
