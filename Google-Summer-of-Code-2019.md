@@ -30,5 +30,12 @@ https://drive.google.com/open?id=1QczVRmA9SCEA8F7Hjc5dwrBk-xfv6m5j)
 
 
 ## GSoC proposal writing
-Writing a good proposal is a time-consuming and challenging process. This subsection provides some guidelines to help you structure this process.
-* Scope: clearly define the scope and boundaries of your project. What is/isn't included in your project.
+Writing a good proposal is a time-consuming and challenging process. This subsection provides some guidelines to help you to structure your proposal.
+* Scope: clearly define the scope and boundaries of your project. What is/isn't included in your project?
+* What are the deliverables of your project?
+* It is better to have 1 large, coherent project, than a collection of small topics. GSoC enables you to dedicate several months to a project. This means that we really want to use this time to tackle some of the larger or more complex problems.
+* Structure your project. Identify a sequence of tasks and steps that have to be taken in order to complete your project. It is important that by the end of GSoC, there is a complete result. We want to avoid situations where we end up with a lot of unfinished code. It is OK to identify potential extensions of your project in case there is time left.
+* Planning: your proposal must include a project planning. Specify for each of the subcomponents in your project how much time it will take to complete, and when you intent to finish each component. Is your time planning realistic, i.e. can you complete everything in time? Is your project ambitious enough?
+* In case you want to make an algorithmic contribution, it is important that you specify (and read!) the necessary academic literature. Which sources will you use to implement your algorithm? Are there already existing implementations of this particular algorithm which you can use for inspiration?
+* Most important, you need to convey that you have a clear understanding of your project, what it entails, what you have to do to complete it. Just referencing some papers and related literature is not enough. Based on your proposal we need to be confident that you have the knowledge, background and sufficient understanding of the topic to be successful.
+* If you propose your own project, remember to add a section describing why this is a good addition for JGraphT. During GSoC, we can only accept a small number of students. Big impact projects are therefore preferred.
