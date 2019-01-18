@@ -1,3 +1,5 @@
+This page contains various project ideas related to the JGraphT library regarding the [2019 Google Summer of Code](https://developers.google.com/open-source/gsoc). 
+
 ## Project ideas (WORK IN PROGRESS)
 
 ___
