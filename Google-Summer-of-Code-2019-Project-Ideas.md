@@ -29,15 +29,12 @@ Java, ANTLR
 Medium
 
 ___
-### Shortest Path Algorithms
+### Route Planning in Transportation Networks
 
 Improve the extensive support for shortest paths that JGraphT provides by implementing a few more specialized algorithms.
-
-   - Implement Bidirectional A*. We already have a bidirectional Dijkstra implementation. Some additional care is needed to implement properly the termination criteria in the case of A*.
-   - Implement shortest path algorithms for large scale (transportation) networks.
-      * Comparison of algorithms can be found in the paper [Route Planning in Transportation Networks](https://arxiv.org/pdf/1504.05140.pdf)
-      * transit node routing (Bast et al), [contraction hierarchies](https://en.wikipedia.org/wiki/Contraction_hierarchies), A-star in combination with arc flags and landmarks (Goldberg et al, see: [[1]](http://www.fabianfuchs.com/fabianfuchs_ALT.pdf), [[2]](https://ad-wiki.informatik.uni-freiburg.de/teaching/EfficientRoutePlanningSS2012)), etc
-
+Implement shortest path algorithms for large scale (transportation) networks.
+   * Comparison of algorithms can be found in the paper [Route Planning in Transportation Networks](https://arxiv.org/pdf/1504.05140.pdf)
+   * transit node routing (Bast et al), [contraction hierarchies](https://en.wikipedia.org/wiki/Contraction_hierarchies), A-star in combination with arc flags and landmarks (Goldberg et al, see: [[1]](http://www.fabianfuchs.com/fabianfuchs_ALT.pdf), [[2]](https://ad-wiki.informatik.uni-freiburg.de/teaching/EfficientRoutePlanningSS2012)), etc
 
 #### Expected results
 
@@ -49,15 +46,14 @@ Java and the ability to read and understand research papers
 
 #### Skill Level
 
-Hard
+Medium-Hard
 
 ___
-### Graph Generators & Named Graphs
+### Large Graph Generators
 
 Add some additional graph generators which are commonly used in the graph world. 
 
-   - Add faster Gnp generator for sparse graphs (see Vladimir Batagelj and Ulrik Brandes, “Efficient generation of large random networks”, Phys. Rev. E, 71, 036113, 2005). The library already contains a basic Gnp generator, but this one is needed for very large graphs.
-   - Add named graphs. The result should be: `Graph<V,E> graph=NamedGraphs.PetersenGraph();` An overview of many named graphs can be found here: [sage](http://doc.sagemath.org/html/en/reference/graphs/sage/graphs/graph_generators.html#sage.graphs.graph_generators.GraphGenerators.ButterflyGraph). Note that the sage implementation is open source, so we might be able to reuse their named graph definitions.
+   - Add faster generators for sparse graphs (see Vladimir Batagelj and Ulrik Brandes, “Efficient generation of large random networks”, Phys. Rev. E, 71, 036113, 2005). The library already contains several generators, but these ones are needed for very large graphs.
 
 #### Expected results
 
@@ -69,7 +65,7 @@ Java
 
 #### Skill Level
 
-Medium
+Easy-Medium
 
 ___
 ### Coloring Algorithms
@@ -135,21 +131,6 @@ Java & Ability to read and understand graph algorithms from research papers
 Medium-Hard
 
 ___
-### Parallel Data Structures
-Develop a thread-safe graph implementation, which implements the `Graph` interface. Read/write operations should be performed as efficient as possible.
-
-#### Expected results
-Thread-safe graph implementation
-
-#### Knowledge prerequisite
-
-Java, with a strong emphasis on parallelism.
-
-#### Skill Level
-
-Medium
-
-___
 ### Parallel graph algorithms
 Implementation of various classical, parallel algorithms for graphs. The goal of this project is to harness the power of multi-threaded CPUs. Examples of such algorithms are:
   - Meyer's and Sander's delta-stepping (https://www.cs.utexas.edu/~pingali/CS395T/2012sp/papers/delta-stepping.pdf)
@@ -170,17 +151,19 @@ Java & Ability to read and understand graph algorithms from research papers.
 Medium-Hard
 
 ___
-### Graph Drawing Algorithms
+### Graph Drawing
 
-As graph visualization is becoming more and more important, we would like to include some basic support for
-[Graph drawing](https://en.wikipedia.org/wiki/Graph_drawing) in the library. The goal of this project is to
-correctly model basic problems like 2d and 3d embeddings, book embeddings, etc. 
-This project may include implementing a straight line planar graph embedding algorithm. The Schnyder's algorithm is one of these. Usually, planar graph embeddings are stored in specific data structures to enable users query them efficiently, iterate over the planar faces. Designing these data structures may also be involved in the project.
+As graph visualization is becoming more and more important, we would like to
+include some basic support for [Graph drawing](https://en.wikipedia.org/wiki/Graph_drawing) in the library.
+We have recently started working on basic graph drawing algorithms such as force directed graph drawing. 
 
+The goal of this project is to enhance the support for graph drawing in the library.
+A nice reference for graph drawing algorithms is the 
+[Handbook of Graph Drawing and Visualization](http://cs.brown.edu/people/rtamassi/gdhandbook/chapters/force-directed.pdf).
 
 #### Expected results
 
-Basic interfaces and classes for graph layouts and a few classic graph layout algorithms such as force-based layout, circular layout, etc. See also the Wolfram [introduction](http://reference.wolfram.com/language/tutorial/GraphDrawingIntroduction.html) on the subject.
+Addition of several graph drawing algorithms in the library.
 
 #### Knowledge prerequisite
 
@@ -248,6 +231,30 @@ Java & Ability to read and understand graph algorithms from research papers.
 
 #### Skill Level
 Medium/hard
+
+___
+### Transitive Reduction
+
+The library contains an implementation of transitive reduction which is quite old and needs to be refactored.
+
+What needs to be done:
+
+ * Remove the singleton pattern from the implementation. Follow the conventions used in more recent parts of the library, etc. and move the class to the connectivity package.
+ * Read Hsu paper and refactor/rewrite/change the implementation in order to support all three cases which are (a) acyclic digraphs, (b) strongly connected digraphs, and (c) digraphs.
+ * Enhance the library even further, by including algorithms for computing "minimum" reductions. Note that the algorithm by Hsu computes a "minimal" reduction. On the other hand, computing a "minimum" reduction is NP-Complete and therefore one has to read and implement some branch-and-bound algorithm and/or some approximation algorithm.
+
+### Expected results
+
+Refactored and enhanced support for transitive reduction.
+
+### Knowledge prerequisite
+
+Java & Ability to read and understand graph algorithms from research papers.
+
+### Skill level 
+
+Medium
+
 ___
 ### Project `Open`
 Aside from the previously stated projects, we welcoming additional graph-theoretical projects. Open projects will be evaluated based on their relevance, scope, applicability and user interest. Note that new (algorithmic) projects must be based on well-established algorithms, or accepted papers in respected academic journals. 
