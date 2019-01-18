@@ -9,7 +9,7 @@ JGraphT is a [popular](http://mvnrepository.com/artifact/org.jgrapht/jgrapht-cor
  - graphs are fun!
 
 ## GSoC 2018
-JGraphT was accepted as a mentoring organization [for GSoC 2018](https://summerofcode.withgoogle.com/archive/2018/organizations/5956298361274368/). GSoC 2018 was highly successful for JGraphT: we had a 100% pass rate of our students. Below are their project descriptions, as well as their project proposals we accepted during the student selection phase. These proposals may serve as an example to write your own proposal.
+JGraphT was accepted as a mentoring organization [for GSoC 2018](https://summerofcode.withgoogle.com/archive/2018/organizations/5956298361274368/). GSoC 2018 was highly successful for JGraphT: we had a 100% pass rate of our students. Below are their project descriptions, as well as the project proposals we accepted during the student selection phase. These proposals may serve as an example to write your own proposal.
 
    - [Kolmogorov's Blossom V algorithm for solving minimum weight perfect matching problem in general graphs](https://medium.com/@timofey.chudakov/gsoc-2018-minimum-weight-perfect-matching-jgrapht-669ae59a1e) by [Timofey Chudakov](https://github.com/Toptachamann)
       * [Accepted project proposal](
