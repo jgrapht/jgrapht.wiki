@@ -25,7 +25,7 @@ Candidates are expected to have the follow prerequisite knowledge and skills:
 * Background in math, and in particular graph theory
 
 ## GSoC 2019 Application Process
-0. Sign up for our [GSOC mailing list](https://groups.google.com/forum/#!forum/jgrapht-gsoc)
+0. Sign up for our [GSoC mailing list](https://groups.google.com/forum/#!forum/jgrapht-gsoc)
 1. Read the [wiki](https://github.com/jgrapht/jgrapht/wiki) and get familiar with our [codebase](https://github.com/jgrapht/jgrapht)
 2. Complete the warmup assignment. This simple exercise increases your familiarity with our project, and ensures that your development environments are setup correctly. Notice that completing this exercise is not a speed contest!
 3. Fill out the [google form](https://goo.gl/forms/sz6zWxe0VPboTPVy2). This form collects a limited amount of information including (1) your name, (2) your e-mail address and (3) a link to the solution of your warmup assignment. This information is treated confidentially, and will be deleted after the GSoC application phase has ended.
