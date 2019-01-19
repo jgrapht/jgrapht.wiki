@@ -174,6 +174,26 @@ Java & Ability to read and understand graph algorithms from research papers.
 Medium
 
 ___
+### Local search algorithms
+
+The goal of this project is to implement effient [local search](https://en.wikipedia.org/wiki/Local_search_%28optimization%29) algorithms for hard combinatorial optimization problems. Some of these algorithms are:
+
+* Effient approximate local search algorithm for the maximum cut problem in general graphs (weighted and unweighted)
+* The iterated local search algorithm of Grosso, Locatelli, and Pullan for the maximum clique problem
+
+#### Expected results
+
+Fast and efficient heuristics for hard combinatorial optimization problems
+
+#### Knowledge prerequisite
+
+General background in combinatorial optimization, ability to read and understand graph algorithms from research papers.
+
+#### Skill level
+
+Medium
+
+___
 ### Enhance support for network flows
 
 * Implement the network simplex algorithm for minimum cost flow
@@ -187,7 +207,7 @@ Faster algorithms for the minimum cost flow problem
 
 #### Knowledge prerequisite
 
-Linear programming and duality theory
+Linear programming and duality theory, ability to read and understand graph algorithms from research papers.
 
 #### Skill level 
 
