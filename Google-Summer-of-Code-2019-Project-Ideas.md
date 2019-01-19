@@ -181,15 +181,15 @@ ___
 * Improve the existing capacity scaling successive shortest path algorithm (see Ravindra K. Ahuja, Thomas L. Magnantl. James B. Orlin. Network Flows. Chapter 10: repeated capacity scaling algorithm and enhanced capacity scaling algorithm)
 * Check the performance improvement
 
-### Expected results
+#### Expected results
 
-Faster algorithms for minimum cost flow problem
+Faster algorithms for the minimum cost flow problem
 
-### Knowledge prerequisite
+#### Knowledge prerequisite
 
 Linear programming and duality theory
 
-### Skill level 
+#### Skill level 
 
 Hard
 
