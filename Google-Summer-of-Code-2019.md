@@ -34,7 +34,7 @@ Candidates are expected to have the follow prerequisite knowledge and skills:
 
 
 ## GSoC proposal writing
-Writing a good proposal is a time-consuming and challenging process. This subsection provides some guidelines to help you to structure your proposal.
+Writing a good proposal is a time-consuming and challenging process. This subsection provides some guidelines to help you structure your proposal.
 * Scope: clearly define the scope and boundaries of your project. What is/isn't included in your project?
 * What are the deliverables of your project?
 * It is better to have 1 large, coherent project, than a collection of small topics. GSoC enables you to dedicate several months to a project. This means that we really want to use this time to tackle some of the larger, more complex problems that are beyond the scope of regular community projects. A long list of small algorithmic contributions would not make a good proposal. We really are looking for the state-of-the-art!
