@@ -178,7 +178,7 @@ ___
 
 The goal of this project is to implement effient [local search](https://en.wikipedia.org/wiki/Local_search_%28optimization%29) algorithms for hard combinatorial optimization problems. Some of these algorithms are:
 
-* Effient approximate local search algorithm for the maximum cut problem in general graphs (weighted and unweighted)
+* Efficient approximate local search algorithm for the maximum cut problem in general graphs (weighted and unweighted)
 * The iterated local search algorithm of Grosso, Locatelli, and Pullan for the maximum clique problem
 
 #### Expected results
