@@ -50,7 +50,7 @@ Writing a good proposal is a time-consuming and challenging process. This subsec
 ## GSoC coding process
 The coding process is well described in the [GSoC student guide](https://google.github.io/gsocguides/student/). In summary you are expected to work full-time on your project during the GSoC coding period. To support you in this process, we team up every student with 2 mentors: a primary and a secondary mentor. This way, you will always have someone you can contact. Each student will have weekly or biweekly Skype meetings with their mentors. During those meetings, we typically discuss progress, technical, and if necessary, personal issues you may be facing. Our mentors are there to support you. But most importantly, you have to take ownership of your own project: ensure that everything is finished in time, and that you can be proud of the final result.
 
-All our code lives on Github. During the coding process, you will work on your own local copy (fork) of the repository. You will be asked to share a link to your local github repository with your mentors such that they can monitor your progress and help you out with technical issues or design choices. 
+All our code lives in a Github repository. During the coding process, you will work on your own local copy (fork) of the repository. You will be asked to share a link to your local github repository with your mentors such that they can monitor your progress and help you out with technical issues or design choices. 
 
 Finally, we like you to interact with our other GSoC students, to share experiences, and to help each other throughout this process. This is a fun and rewarding experience. 
 
