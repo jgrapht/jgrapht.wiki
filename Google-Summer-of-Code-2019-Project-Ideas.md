@@ -1,4 +1,5 @@
-This page contains various project ideas related to the JGraphT library regarding the [2019 Google Summer of Code](https://developers.google.com/open-source/gsoc). 
+This page contains various project ideas related to the JGraphT 
+library regarding the [2019 Google Summer of Code](https://developers.google.com/open-source/gsoc).
 
 ## Project ideas (WORK IN PROGRESS)
 
@@ -57,7 +58,7 @@ Add some additional graph generators which are commonly used in the graph world.
 
 #### Expected results
 
-Additional graph generators and static methods for the construction of special named graphs.
+Additional graph generators.
 
 #### Knowledge prerequisite
 
@@ -68,10 +69,12 @@ Java
 Easy-Medium
 
 ___
+
 ### Coloring Algorithms
 
-JGraphT contains a largely untested and experimental implementation of the backtracking algorithm of Brown. The project is to revise, refactor, and test the current Brown backtracking algorithm, then finally move the stable version out of the experimental package. 
-Even better would be to implement the improved backtracking algorithm by Brélaz. See the following [document](https://www.google.gr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=7&ved=0ahUKEwiF9J2HndDRAhWsNpoKHeedBRMQFggtMAY&url=https%3A%2F%2Fwww.mathematik.tu-clausthal.de%2Ffileadmin%2FAG-GraphentheorieKombinatorik%2Fpapers%2Fgca.ps&usg=AFQjCNFJjiuv1ZZsMo3V-ptpaJ_WtOtbyA&bvm=bv.144224172,d.bGs&cad=rja) for algorithmic details.
+JGraphT contains a simple implementation of the backtracking algorithm of Brown. The project is to implement
+improved exact coloring algorithms like the algorithm by Brélaz.
+See the following [document](https://www.google.gr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=7&ved=0ahUKEwiF9J2HndDRAhWsNpoKHeedBRMQFggtMAY&url=https%3A%2F%2Fwww.mathematik.tu-clausthal.de%2Ffileadmin%2FAG-GraphentheorieKombinatorik%2Fpapers%2Fgca.ps&usg=AFQjCNFJjiuv1ZZsMo3V-ptpaJ_WtOtbyA&bvm=bv.144224172,d.bGs&cad=rja) for algorithmic details.
 
 #### Expected results
 
@@ -108,12 +111,11 @@ Medium-Hard
 ___
 ### Test graph invariants such as planarity, k-connected, etc.
 
-JGraphT is currently missing code to test for various standard types of graphs such as planar, line, chordal, k-connected graphs.
+JGraphT is currently missing code to test for various standard types of graphs such as planar, line, k-connected graphs.
 
    - Add an algorithm which tests for planarity of a graph. If the graph is planar, then provide a graph embedding. This algorithm may also provide a method to check whether the graph contains for instance a Kuratowski subgraph (not containing such a subgraph is a necessary condition for planarity). Add to the class `GraphTests` a boolean method `isPlanar`.
    - Add method `isLineGraph` to `GraphTests` class
    - Add a method to compute a line graph from a given graph and vice versa
-   - Add to the class `GraphTests` a boolean method `isChordal`
    - Add method to `GraphTests` to check whether a graph is k-connected
    - Add algorithms to find the edge-connectivity and vertex connectivity of a graph. A good starting point is the paper "Computing Vertex Connectivity: New Bounds from Old Techniques" by Henzinger, Rao, Gabow, 2000
    - Add a method to test whether a graph is a median graph (https://en.wikipedia.org/wiki/Median_graph)
@@ -132,8 +134,8 @@ Medium-Hard
 
 ___
 ### Parallel graph algorithms
+
 Implementation of various classical, parallel algorithms for graphs. The goal of this project is to harness the power of multi-threaded CPUs. Examples of such algorithms are:
-  - Meyer's and Sander's delta-stepping (https://www.cs.utexas.edu/~pingali/CS395T/2012sp/papers/delta-stepping.pdf)
   - M. Luby, A Simple Parallel Algorithm for the Maximal Independent Set Problem
 
 Some material wrt parallel computing, algorithms, common synchronization techniques etc can be found here: http://www-users.cs.umn.edu/~karypis/parbook/
@@ -154,8 +156,8 @@ ___
 ### Graph Drawing
 
 As graph visualization is becoming more and more important, we would like to
-include some basic support for [Graph drawing](https://en.wikipedia.org/wiki/Graph_drawing) in the library.
-We have recently started working on basic graph drawing algorithms such as force directed graph drawing. 
+include some basic support for [graph drawing](https://en.wikipedia.org/wiki/Graph_drawing) in the library.
+We have recently started working on how to model the problem and adding basic graph drawing algorithms such as force directed graph drawing. 
 
 The goal of this project is to enhance the support for graph drawing in the library.
 A nice reference for graph drawing algorithms is the 
@@ -275,6 +277,26 @@ Java & Ability to read and understand graph algorithms from research papers.
 
 Medium
 
+___
+### GraphBLAS Bindings
+
+Recent research has identified the need for a set of common algebraic primitives on which graph algorithms can be recast in the language of sparse matrix linear algebra. The GraphBLAS API and its implementations tries to define such a set of primitives.
+
+The project would be to provide Java bindings for the GraphBLAS API. 
+
+See http://faculty.cse.tamu.edu/davis/GraphBLAS.html for GraphBLAS and https://github.com/bytedeco/javacpp-presets for examples of native libraries usage in the Java world.
+
+### Expected results
+
+Java bindings for the GraphBLAS API
+
+### Knowledge prerequisite
+
+Java, JNI and bindings generation.
+
+### Skill level 
+
+Medium
 ___
 ### Project `Open`
 Aside from the previously stated projects, we welcoming additional graph-theoretical projects. Open projects will be evaluated based on their relevance, scope, applicability and user interest. Note that new (algorithmic) projects must be based on well-established algorithms, or accepted papers in respected academic journals. 
