@@ -19,7 +19,7 @@ https://drive.google.com/open?id=10_p8ljeg_hk_WLf3cXOSoa30tErY-clF)
 https://drive.google.com/open?id=1QczVRmA9SCEA8F7Hjc5dwrBk-xfv6m5j)
 
 ## Prerequisites
-Candidates are expected to have the follow prerequisite knowledge and skills:
+Candidates are expected to have the following prerequisite knowledge and skills:
 * Java 8 programming
 * Background in data structures, and algorithmic implementations
 * Background in math, and in particular graph theory
