@@ -87,27 +87,6 @@ Java
 #### Skill Level
 
 Medium-Hard
-
-___
-### Improve the cycles support of JGraphT
-
-The JGraphT library has a cycles package with basic algorithmic support. Two main tasks are involved:
-
-   - Add interface which returns cycles as list of edges or a GraphPath and change the 4 algorithms to follow the interface.
-   - Add algorithm to compute the girth of a graph. In undirected graphs, the girth is the length of the shortest cycle or INF if the graph has no cycle. In digraphs, the girth is the length of the shortest directed cycle. For a O(nm) algorithm, see http://webcourse.cs.technion.ac.il/234247/Winter2003-2004/ho/WCFiles/Girth.pdf. For an algorithm with an average n^2 runtime complexity, see Itai, A. Rodeh, M. Finding a minimum circuit in a graph.
-
-#### Expected results
-
-Better support for finding cycles.
-
-#### Knowledge prerequisite
-
-Java & Ability to read and understand graph algorithms from research papers
-
-#### Skill Level
-
-Medium-Hard
-
 ___
 ### Test graph invariants such as planarity, k-connected, etc.
 
