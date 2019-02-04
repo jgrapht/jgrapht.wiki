@@ -55,7 +55,7 @@ ___
 Add some additional graph generators which are commonly used in the graph world. 
 
    - Add faster generators for sparse graphs (see Vladimir Batagelj and Ulrik Brandes, “Efficient generation of large random networks”, Phys. Rev. E, 71, 036113, 2005). The library already contains several generators, but these ones are needed for very large graphs.
-   - Implement the R-MAT generator for directed and undirected graphs (see Chakrabarti, Zhan and Faloutsos. "R-MAT: A Recursive Model for Graph Mining", Proceedings of the 2004 SIAM International Conference on Data Mining, 2004.
+   - Implement the R-MAT generator for directed and undirected graphs (see Chakrabarti, Zhan and Faloutsos. "R-MAT: A Recursive Model for Graph Mining", Proceedings of the 2004 SIAM International Conference on Data Mining, 2004).
 
 #### Expected results
 
