@@ -48,7 +48,7 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 ### Shortest paths (org.jgrapht.alg.shortestpath)
    - Implement Bidirectional A* (PR has been submitted)
    - Add Eppstein's k-shortest paths algorithm (PR has been submitted)
-   - Add Yen's shortest path algorithm
+   - Add Yen's shortest path algorithm (abandoned PR exists)
    - Add shortest path contraction hierarchies and implement large scale routing algorithms
 
 ### Simple cycles (org.jgrapht.alg.cycle)
@@ -65,7 +65,6 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 
 ### Line graphs
    - add method isLineGraph to GraphTests class
-   - add a method to compute a line graph from a given graph and vice versa
 
 ### Chordal graphs
    - Implement a method to compute a [minimal vertex separator](https://en.wikipedia.org/wiki/Chordal_graph#Minimal_separators) in a chordal graph. The paper Kumar, P. Madhavan, V. Minimal vertex separators of chordal graphs, 1998 could be a starting point.
