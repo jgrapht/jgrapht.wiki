@@ -47,7 +47,7 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 
 ### Shortest paths (org.jgrapht.alg.shortestpath)
    - Implement Bidirectional A* (PR has been submitted)
-   - Add Eppstein's k-shortest paths algorithm
+   - Add Eppstein's k-shortest paths algorithm (PR has been submitted)
    - Add Yen's shortest path algorithm
    - Add shortest path contraction hierarchies and implement large scale routing algorithms
 
