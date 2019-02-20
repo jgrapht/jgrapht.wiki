@@ -3,6 +3,31 @@ library regarding the [2019 Google Summer of Code](https://developers.google.com
 
 ## Project ideas (WORK IN PROGRESS)
 
+
+### Graph Polynomials
+
+Add algorithms to compute a number of well-known [graph polynomials](https://en.wikipedia.org/wiki/Graph_polynomial). For this we need a new data structure to store, represent and evaluate polynomials. A good starting point would be [Apache commons math](http://commons.apache.org/proper/commons-math/userguide/overview.html) and in particular the classes [PolynomialFunction](http://commons.apache.org/proper/commons-math/javadocs/api-3.6.1/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.html).
+
+   - Tutte Polynomial: https://en.wikipedia.org/wiki/Tutte_polynomial and Computing Tutte Polynomials. Gary Haggard, David J. Pearce and Gordon Royle. In ACM Transactions on Mathematical Software, Volume 37(3), article 24, 2010. Preprint: http://homepages.ecs.vuw.ac.nz/~djp/files/TOMS10.pdf
+   - Chromatic Polynomial: http://mathworld.wolfram.com/ChromaticPolynomial.html. Birkhoff and Lewis, Chromatic Polynomials, Trans. AMS, Vol. 60, p.355–451, 1946.
+   - Flow Polynomial: http://mathworld.wolfram.com/FlowPolynomial.html
+   - Rank Polynomial: http://mathworld.wolfram.com/RankPolynomial.html
+   - Reliability Polynomial: http://mathworld.wolfram.com/ReliabilityPolynomial.html
+
+#### Expected results
+
+Add implementation of data structure to represent graph polynomials
+
+Implement various algorithms which compute and return graph polynomials.
+
+#### Knowledge prerequisite
+
+Java and the ability to read and understand research papers
+
+#### Skill Level
+
+Medium/Hard
+
 ___
 ### Improvements of I/O package
 
