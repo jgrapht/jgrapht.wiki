@@ -21,6 +21,7 @@ Java and the ability to read and understand research papers
 
 Hard
 
+___
 ### Graph Polynomials
 
 Add algorithms to compute a number of well-known [graph polynomials](https://en.wikipedia.org/wiki/Graph_polynomial). For this we need a new data structure to store, represent and evaluate polynomials. A good starting point would be [Apache commons math](http://commons.apache.org/proper/commons-math/userguide/overview.html) and in particular the classes [PolynomialFunction](http://commons.apache.org/proper/commons-math/javadocs/api-3.6.1/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.html).
