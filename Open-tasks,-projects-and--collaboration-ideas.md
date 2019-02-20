@@ -78,6 +78,9 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 ### Cliques
 Implement exact and heuristic methods to find the largest clique in a graph. A starting point would be [cliquer](https://users.aalto.fi/~pat/cliquer.html) and the well-known paper A fast algorithm for the maximum clique problem by Patrick Östergård. The new algorithms should be implemented in the `org.jgrapht.alg.clique` package and implement a new clique interface. This [PR](https://github.com/jgrapht/jgrapht/pull/249/files) could give some inspiration.
 
+### Graph Isomorphism
+   - Add fast algorithms to test graph isomorphisms. Nauty, by Brendan D. McKay might be a good starting point. Old reference: [Efficient Algorithms for Graph Isomorphism Testing Jose Luis Lopez Presa PhD thesis (2009)](https://www.etsist.upm.es/uploaded/docs_personales/lopez_presa_jose_luis/tesis/thesis.pdf)
+
 ### Graph connectivity
    - add method `GraphTests.isKConnected` to check whether a graph is k-connected
    - add algorithms to find the edge-connectivity and vertex connectivity of a graph. A good starting point is the paper "Computing Vertex Connectivity: New Bounds from Old Techniques" by Henzinger, Rao, Gabow, 2000
