@@ -3,6 +3,23 @@ library regarding the [2019 Google Summer of Code](https://developers.google.com
 
 ## Project ideas
 
+### Graph Planarity
+
+Implement an algorithm which tests whether a graph is planar. If the graph is planar, then provide a graph embedding, else, return a Kuratowski subgraph as proof that a planar embedding does not exist.
+
+#### Expected results
+
+Data structure to represent graph embeddings
+
+Algorithm which produces a planar embedding of a graph if such an embedding exists.
+
+#### Knowledge prerequisite
+
+Java and the ability to read and understand research papers
+
+#### Skill Level
+
+Hard
 
 ### Graph Polynomials
 
