@@ -88,6 +88,12 @@ Implement exact and heuristic methods to find the largest clique in a graph. A s
    - add method `GraphTests.isKConnected` to check whether a graph is k-connected
    - add algorithms to find the edge-connectivity and vertex connectivity of a graph. A good starting point is the paper "Computing Vertex Connectivity: New Bounds from Old Techniques" by Henzinger, Rao, Gabow, 2000
 
+### Dynamic connectivity
+   - add support for [incremental connectivity](https://en.wikipedia.org/wiki/Dynamic_connectivity#Incremental_connectivity)
+   - add support for [decremental connectivity](https://en.wikipedia.org/wiki/Dynamic_connectivity#Decremental_connectivity) for acyclic and general graphs
+   - add support for fully [dymamic connectivity](https://en.wikipedia.org/wiki/Dynamic_connectivity#Fully_dynamic_connectivity) for acyclic and general graphs
+   - attempt to unify these algorithms with a common interface
+
 ### Max flow
    - Implement Boykov-Kolmogorov max flow algorithm. See Vladimir Kolmogorov, “Graph Based Algorithms for Scene Reconstruction from Two or More Views”, PhD thesis, Cornell University, September 2003.and Yuri Boykov and Vladimir Kolmogorov, “An Experimental Comparison of Min-Cut/Max-Flow Algorithms for Energy Minimization in Vision”, IEEE Transactions on Pattern Analysis and Machine Intelligence, vol. 26, no. 9, pp. 1124-1137, Sept. 2004. DOI: [10.1109/TPAMI.2004.60](https://dx.doi.org/10.1109/TPAMI.2004.60)
 
