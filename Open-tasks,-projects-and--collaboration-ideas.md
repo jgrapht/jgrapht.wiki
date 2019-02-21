@@ -55,6 +55,9 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
    - Add interface which returns cycles as list of edges or a GraphPath
      and change the 4 algorithms to follow the interface.
 
+### Minimum mean cycle
+   - Add an efficient algorithm for finding minimum mean cycle in the directed weighted graph. Consider implementing one of the following algorithms: Karp's original algorithm, Hartman-Orlin algorithm or Howard's algorithm for minimum mean cycle.
+
 ### Colorings (org.jgrapht.experimental.alg.color)
    - Consider implementing the improved backtracking algorithm by Brélaz. See the following [document](https://www.google.gr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=7&ved=0ahUKEwiF9J2HndDRAhWsNpoKHeedBRMQFggtMAY&url=https%3A%2F%2Fwww.mathematik.tu-clausthal.de%2Ffileadmin%2FAG-GraphentheorieKombinatorik%2Fpapers%2Fgca.ps&usg=AFQjCNFJjiuv1ZZsMo3V-ptpaJ_WtOtbyA&bvm=bv.144224172,d.bGs&cad=rja) for algorithmic details.
    - Implement [edge coloring](https://en.wikipedia.org/wiki/Edge_coloring) algorithms.
