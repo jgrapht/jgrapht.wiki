@@ -89,9 +89,9 @@ Implement exact and heuristic methods to find the largest clique in a graph. A s
    - add algorithms to find the edge-connectivity and vertex connectivity of a graph. A good starting point is the paper "Computing Vertex Connectivity: New Bounds from Old Techniques" by Henzinger, Rao, Gabow, 2000
 
 ### Dynamic connectivity
-   - add support for [incremental connectivity](https://en.wikipedia.org/wiki/Dynamic_connectivity#Incremental_connectivity)
-   - add support for [decremental connectivity](https://en.wikipedia.org/wiki/Dynamic_connectivity#Decremental_connectivity) for acyclic and general graphs
-   - add support for fully [dymamic connectivity](https://en.wikipedia.org/wiki/Dynamic_connectivity#Fully_dynamic_connectivity) for acyclic and general graphs
+   - add support for the [incremental connectivity](https://en.wikipedia.org/wiki/Dynamic_connectivity#Incremental_connectivity)
+   - add support for the [decremental connectivity](https://en.wikipedia.org/wiki/Dynamic_connectivity#Decremental_connectivity) for acyclic and general graphs
+   - add support for the [fully dymamic connectivity](https://en.wikipedia.org/wiki/Dynamic_connectivity#Fully_dynamic_connectivity) for acyclic and general graphs
    - attempt to unify these algorithms with a common interface
 
 ### Max flow
