@@ -1,3 +1,5 @@
+NOTE:  it turns out JGraphT is not participating in GSoC 2019, but if you're a student interested in contributing to the project anyway, this page will give you an idea of how we can work together.
+
 ## Why Choose JGraphT?
 
 JGraphT is a [popular](http://mvnrepository.com/artifact/org.jgrapht/jgrapht-core/usages) open-source Java library that provides mathematical graph-theory objects and algorithms. Here's what students can expect from collaborating with us:
