@@ -1,9 +1,5 @@
 This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) project. We encourage everyone in the JGraphT community to contribute to this wiki.
 
-#  Google Summer of Code 2019
-* [[Google Summer of Code 2019 | Google-Summer-of-Code-2019]]
-* [[Project Ideas|Google-Summer-of-Code-2019-Project-Ideas]]
-
 #  User Pages 
 
 * [[How to use JGraphT in your projects|How-to-use-JGraphT-as-a-dependency-in-your-projects]]
