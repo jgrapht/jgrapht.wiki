@@ -16,6 +16,8 @@ These include:
 
 We use [Travis CI Deployment](https://docs.travis-ci.com/user/deployment/pages) support to update the website automatically after every successful commit on the master branch.  The deployment target is the [gh-pages branch](https://github.com/jgrapht/jgrapht/tree/gh-pages), from which the site is served via Jekyll.
 
+Note that site/doc updates should never be made directly on the gh-pages branch, since such changes will be overwritten and lost during the next automatic deployment.
+
 ### Markdown Expansion
 
 During deployment, we expand the Markdown files in the `guide-templates` directory using [hercule](https://github.com/jamesramsay/hercule) for transclusion.  As an example, [this source template](https://github.com/jgrapht/jgrapht/blob/gh-pages/guide-templates/LabeledEdges.md) gets expanded to [this final markdown](https://jgrapht.org/guide/LabeledEdges).  The example code gets extracted from the [latest Java source code](https://github.com/jgrapht/jgrapht/blob/master/jgrapht-demo/src/main/java/org/jgrapht/demo/LabeledEdges.java)
