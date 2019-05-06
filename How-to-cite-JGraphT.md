@@ -2,18 +2,16 @@ If you use JGraphT in a book, paper, website, technical report, etc., please inc
 e-mail</a> us the details of the publication, e.g. where is it published (provide a link to your publication). 
 This information provides us valuable insights as to how JGraphT is used, in what context, and which features.
 
-To cite JGraphT, use the following reference:
+To cite JGraphT, use the following [reference](https://arxiv.org/abs/1904.08355):
 
-> J. Sichi, J. Kinable, D. Michail, B. Naveh, and Contributors, JgraphT - Graph Algorithms and Data Structures in Java (Version x.y.z), YYYY, http://www.jgrapht.org.
+> D Michail, J Kinable, B Naveh, and JV Sichi. JGraphT -- A Java library for graph data structures and algorithms. arXiv preprint arXiv:1904.08355, 2019 - arxiv.org
 
 The bibtex entry for this is (don't forget to load the hyperref or url package in your latex preamble):
 ```
-@misc{jgrapht,
-    Key          = {JGraph{T}},
-    author       = {Sichi, John and Kinable, Joris and Michail, Dimitrios, and Naveh, Barak, and Contributors},
-    title        = {{J}GraphT - Graph {A}lgorithms and {D}ata {S}tructures in Java ({V}ersion x.y.z)},
-    year         = {YYYY},
-    howpublished = "\url{http://www.jgrapht.org}",
-  }
+@article{jgrapht,
+  title={JGraphT--A Java library for graph data structures and algorithms},
+  author={Michail, Dimitrios and Kinable, Joris and Naveh, Barak and Sichi, John V},
+  journal={arXiv preprint arXiv:1904.08355},
+  year={2019}
+}
 ```
-Here x.y.z. is the JGraphT version you used, and YYYY is the year this particular version of JGraphT was released. An overview of recent JGraphT versions and release dates can be found [here](https://github.com/jgrapht/jgrapht/releases)
