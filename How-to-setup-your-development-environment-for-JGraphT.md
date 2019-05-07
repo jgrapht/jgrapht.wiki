@@ -58,7 +58,11 @@ These instructions are based on the 2016.3 version of IntelliJ IDEA.
 
 See also the [help page](https://www.jetbrains.com/help/idea/2016.3/importing-project-from-maven-model.html) from JetBrains website.
 
-Setup the Java formatting rules and imports style to be similar with the ones we are using in [Eclipse](#developing-using-eclipse).
+**Formatting Rules:** Setup the Java formatting rules and imports style to be similar with the ones we are using in [Eclipse](#developing-using-eclipse). Some points worth considering while importing eclipse formatting rules in IntelliJ:
+
+- For importing `etc/eclipse-formatter-settings.xml`, you need to go to `File -> settings -> Editor -> code style -> Java -> import scheme -> Eclipse XML profile`, and here select the `etc/eclipse-formatter-settings.xml` file.
+- While formatting the annotations you will hit [this bug](https://youtrack.jetbrains.com/issue/IDEA-121122) and so you should manually set the line wrapping settings for annotations.
+  - Go to `File -> settings -> Editor -> code style -> Java`, now go to the tab `Wrapping and Braces` and manually set `Class annotations` and `method annotations` to `Wrap always`. (click `Apply` and then `Ok`).
 
 ### Developing using Netbeans ###
 
