@@ -6,13 +6,13 @@ Here are some links to other pages and projects devoted to graph-theory-related 
 - [JUNG](http://jung.sourceforge.net/)
 - [Graphviz](http://www.graphviz.org/)
 - [Boost Graph Library](http://www.boost.org/libs/graph/)
-- [iGrapht](http://igraph.org) R, Python and C/C++
+- [igraph](http://igraph.org) written in C with support for R, Python
 - [networkX](https://networkx.github.io/) Python
 - [Sage](http://www.sagemath.org) Python
 - [Graph-Tool](https://graph-tool.skewed.de/) Python
-- [LEDA](http://www.algorithmic-solutions.com/leda/index.htm)  C/C++
+- [LEDA](http://www.algorithmic-solutions.com/leda/index.htm) C++
 - [Apache commons graph](http://commons.apache.org/sandbox/commons-graph/) Java
-- [Lemon](http://lemon.cs.elte.hu/trac/lemon) C/C++
+- [Lemon](http://lemon.cs.elte.hu/trac/lemon) C++
 - [GraphStream](http://graphstream-project.org/) Java library for the modeling and analysis of dynamic graphs.
 
 
