@@ -10,6 +10,8 @@ Here are some projects which use JGraphT (add yours here):
 - [REWOO Scope](http://www.rewoo.de) We use JGraphT as an important part of our enterprise content management system REWOO Scope, to model dependencies created by an excel-like formula language.
 - [XML Boiler](https://github.com/vporton/xml-boiler) Automatic conversion of XML documents and its parts based on RDF data for XML namespaces
 - [GAMA](http://gama-platform.org) is a modeling and simulation development environment for building spatially explicit agent-based simulations.
+- [Jungrapht-visualization](https://github.com/tomnelson/jungrapht-visualization) is modernized [JUNG](http://jung.sourceforge.net/) visualization and sample code that uses JGraphT models and algorithms.
+
 
 Maven Central allows you to [explore downstream projects](https://mvnrepository.com/artifact/org.jgrapht/jgrapht-core/usages).
 
