@@ -117,6 +117,9 @@ Add algorithms to compute a number of well-known [graph polynomials](https://en.
 ### Decompositions
    - Implement [Modular Decomposition](https://en.wikipedia.org/wiki/Modular_decomposition)
 
+### Trees
+   - Implement Lengauer-Tarjan dominator tree algorithm:  Thomas Lengauer and Robert Endre Tarjan: A fast algorithm for finding dominators in a flowgraph, ACM Transactions on Programming Language and Systems, 1(1):121-141, 1979.
+
 ### Graph Tests
 Several graph tests are still missing, including, but not limited to:
    - `GraphTests.isPerfect`, `GraphTests.isWeaklyPerfect`, `GraphTests.isStronglyPerfect`. See http://mathworld.wolfram.com/PerfectGraph.html 
