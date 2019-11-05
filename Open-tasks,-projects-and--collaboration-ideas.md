@@ -120,7 +120,6 @@ Add algorithms to compute a number of well-known [graph polynomials](https://en.
 Several graph tests are still missing, including, but not limited to:
    - `GraphTests.isPerfect`, `GraphTests.isWeaklyPerfect`, `GraphTests.isStronglyPerfect`. See http://mathworld.wolfram.com/PerfectGraph.html 
    - `GraphTests.isMedian`. See https://en.wikipedia.org/wiki/Median_graph
-   - `GraphTests.isPlanar` (see planarity topic above)
    - `GraphTests.isOuterPlanar` See https://en.wikipedia.org/wiki/Planar_graph#Outerplanar_graphs
    - `GraphTests.isMaximalPlanar` See https://en.wikipedia.org/wiki/Planar_graph#Maximal_planar_graphs. A maximal planar graph is sometimes also called a Triangulated Graph (http://mathworld.wolfram.com/TriangulatedGraph.html), so perhaps a isTriangulated method would make sense. Notice that the term 'triangulated' also occurs in the context of chords. It needs to be verified (and clarified) what the relation is, to avoid any sort of confusion (see note number 2 in this wiki article https://en.wikipedia.org/wiki/Chordal_graph). 
    - `GraphTests.isKConnected` (see connectivity topic above)
