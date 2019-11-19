@@ -122,6 +122,8 @@ mvn archetype:generate -DarchetypeGroupId=org.jgrapht.archetypes -DarchetypeArti
 ```
 2. Fill in the necessary details about your project.
 
-3. Start coding!
+3. Open `pom.xml` and adjust the version of JGraphT to your desired version.
+
+4. Start coding!
 
 
