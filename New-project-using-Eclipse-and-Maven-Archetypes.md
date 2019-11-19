@@ -40,6 +40,8 @@ your Eclipse installation has Maven support. This is the default if you download
    
    [[images/ReadyProject.png|Project]]
 
+8. The used version of JGraphT might not be the latest. Open `pom.xml` and adjust accordingly.
+
 Happy Coding!
 
 
