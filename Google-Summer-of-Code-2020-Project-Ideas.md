@@ -12,5 +12,14 @@ Java multithreading
 #### Skill level
 Medium-Hard
 
+----------
 
+### Support for GPU-accelerated algorithms
 
+The goal of this project to implement GPU-accelerated algorithms (BFS, single-source shortest path, all-pairs shortest paths, etc.) along with the necessary binding of the library to the GPU supporting packages (JCuda, etc.). The necessary part of this project is to test the performance of the implemented algorithms using modern GPUs and confirm the spead-up compared to the sequential versions.
+
+#### Knowledge prerequisite
+Java and GPU computing
+
+#### Skill level
+Hard
