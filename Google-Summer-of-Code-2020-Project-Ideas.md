@@ -1,0 +1,16 @@
+This page contains project ideas for the GSoC 2020 program. As part of the efforts of adding highly optimized algorithms to the library, several projects are focused on implementing multithreaded and GPU-accelerated graph algorithms. We encourage students to look into these projects.
+
+## Project Ideas
+
+### Support for multithreaded algorithms
+
+The main objective of this project is to develop multithreaded algorithms such as parallel BFS, DFS, all-pairs shortest paths, parallel connected components, minimum spanning tree, Johnson algorithm, etc. This also includes developing efficient graph representation/synchronization to increase the speed-up. The list of algorithms is not complete, so you can include additional algorithms in your proposal. This project also includes testing the implementation on a multicore computer to confirm the speed-up compared with the sequential implementation.
+
+#### Knowledge prerequisite
+Java multithreading
+
+#### Skill level
+Medium-Hard
+
+
+
