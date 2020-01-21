@@ -23,3 +23,25 @@ Java and GPU computing
 
 #### Skill level
 Hard
+
+----------
+
+### GraphBLAS Bindings
+
+Recent research has identified the need for a set of common algebraic primitives on which graph algorithms can be recast in the language of sparse matrix linear algebra. The GraphBLAS API and its implementations tries to define such a set of primitives.
+
+The project would be to provide Java bindings for the GraphBLAS API. 
+
+See http://faculty.cse.tamu.edu/davis/GraphBLAS.html for GraphBLAS and https://github.com/bytedeco/javacpp-presets for examples of native libraries usage in the Java world.
+
+### Expected results
+
+Java bindings for the GraphBLAS API
+
+### Knowledge prerequisite
+
+Java, JNI and bindings generation.
+
+### Skill level 
+
+Medium
