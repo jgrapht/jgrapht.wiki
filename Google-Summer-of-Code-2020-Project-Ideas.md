@@ -6,6 +6,13 @@ This page contains project ideas for the GSoC 2020 program. As part of the effor
 
 The main objective of this project is to develop multithreaded algorithms such as parallel BFS, DFS, all-pairs shortest paths, parallel connected components, minimum spanning tree, Johnson algorithm, etc. This also includes developing efficient graph representation/synchronization to increase the speed-up. The list of algorithms is not complete, so you can include additional algorithms in your proposal. This project also includes testing the implementation on a multicore computer to confirm the speed-up compared with the sequential implementation.
 
+Some material wrt parallel computing, algorithms, common synchronization techniques etc can be found here: http://www-users.cs.umn.edu/~karypis/parbook/
+
+___Note:___ this project can be separated into several disjoint parts as long as every part is a complete project on its own
+
+#### Expected result
+Efficient multithreaded algorithms, necessary data structures and benchmark results for them
+
 #### Knowledge prerequisite
 Java multithreading
 
@@ -17,6 +24,9 @@ Medium-Hard
 ### Support for GPU-accelerated algorithms
 
 The goal of this project to implement GPU-accelerated algorithms (BFS, single-source shortest path, all-pairs shortest paths, etc.) along with the necessary binding of the library to the GPU supporting packages (JCuda, etc.). The necessary part of this project is to test the performance of the implemented algorithms using modern GPUs and confirm the spead-up compared to the sequential versions.
+
+#### Expected result:
+A unified approach for developing GPU-based algorithms for JGraphT, implementation of the GPU-based algorithms and benchmark results for them
 
 #### Knowledge prerequisite
 Java and GPU computing
