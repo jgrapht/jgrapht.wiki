@@ -25,7 +25,7 @@ Medium-Hard
 
 The goal of this project to implement GPU-accelerated algorithms (BFS, single-source shortest path, all-pairs shortest paths, etc.) along with the necessary binding of the library to the GPU supporting packages (JCuda, etc.). The necessary part of this project is to test the performance of the implemented algorithms using modern GPUs and confirm the spead-up compared to the sequential versions.
 
-#### Expected result:
+#### Expected result
 A unified approach for developing GPU-based algorithms for JGraphT, implementation of the GPU-based algorithms and benchmark results for them
 
 #### Knowledge prerequisite
@@ -33,6 +33,23 @@ Java and GPU computing
 
 #### Skill level
 Hard
+
+----------
+
+### Support for efficient multithreaded or GPU-based local search algorithms
+
+The goal is to implement efficient multithreaded local search algorithms. The main target is to achieve substantial speed-up compared to the sequential implementations. The possible algorithms options are:
+* 2-opt or other type of heuristic for Traveling Salesman Problem
+* Local search algorithm for {maximum independent set}/{maximum clique} problem. The problem variant might be weighted.
+This project includes code benchmarks to confirm speed-up
+
+__Note:__ you're welcome to suggest your own algorithm option
+
+#### Expected result
+Efficient implementation of the local search algorithm for combinatorial optimization problems with benchmark results
+
+#### Knowledge prerequisite
+Java and {multithreading or GPU computing}
 
 ----------
 
@@ -44,14 +61,14 @@ The project would be to provide Java bindings for the GraphBLAS API.
 
 See http://faculty.cse.tamu.edu/davis/GraphBLAS.html for GraphBLAS and https://github.com/bytedeco/javacpp-presets for examples of native libraries usage in the Java world.
 
-### Expected results
+#### Expected results
 
 Java bindings for the GraphBLAS API
 
-### Knowledge prerequisite
+#### Knowledge prerequisite
 
 Java, JNI and bindings generation.
 
-### Skill level 
+#### Skill level 
 
 Medium
