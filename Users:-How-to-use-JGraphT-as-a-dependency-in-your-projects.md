@@ -1,4 +1,4 @@
-These instructions explain how to use JGraphT as a dependency in your projects. If you are interested in contributing to JGraphT refer to the [[contributor guidelines|How-to-setup-your-development-environment-for-JGraphT]] instead.
+These instructions explain how to use JGraphT as a dependency in your projects. If you are interested in contributing to JGraphT refer to the [[contributor guidelines|Dev-guide:-How-to-setup-your-development-environment-for-JGraphT]] instead.
 
 ## General Instructions ##
 
@@ -10,7 +10,7 @@ To **use** JGraphT as a dependency in your project, follow the instructions for 
 * [Eclipse](#developing-using-eclipse)
 * [Command Line](#command-line)
 
-Remember to [[cite|How-to-cite-JGraphT]] JGraphT in your book, paper, website, technical report if your work relies on JGraphT. This helps us track how JGraphT is used, and acknowledges the work that many JGraphT developers have put into the project.
+Remember to [[cite|Users:-How-to-cite-JGraphT]] JGraphT in your book, paper, website, technical report if your work relies on JGraphT. This helps us track how JGraphT is used, and acknowledges the work that many JGraphT developers have put into the project.
 
 ---
 
@@ -20,7 +20,7 @@ These instructions are for [Eclipse IDE](http://www.eclipse.org/downloads/) vers
 
 ### Use our Maven archetype (preferred)
 
-Use the JGraphT Maven archetype by following our [[tutorial|New-project-using-Eclipse-And-Maven-Archetypes]]. Make sure that you have 
+Use the JGraphT Maven archetype by following our [[tutorial|Users:-New-project-using-Eclipse-And-Maven-Archetypes]]. Make sure that you have 
 [Maven plugin](https://github.com/jgrapht/jgrapht/wiki/Maven-Plugin-Installation-Guide) installed in your Eclipse IDE. The simplest 
 way to ensure that is to download the JEE version of Eclipse.
 
