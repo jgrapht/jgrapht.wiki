@@ -29,7 +29,7 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
 
 # Infrastructure Pages
 
-* [[Website Deployment]]
+* [[Website Deployment|Dev-guide:-Website-Deployment]]
 
 # Historical Pages
 
