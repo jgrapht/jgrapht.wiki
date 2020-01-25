@@ -83,12 +83,14 @@ Medium
 
 ### Enhance support for network flows
 
-At the moment, the library has a capacity scaling successive shortest path for minimum cost flow. This algorithm is not the fasted one in the area (see [this](https://github.com/jgrapht/jgrapht/pull/651#issuecomment-449967584) for comparison). The goal of this project is to implement ___one___ alternative which will gain the highest speed-up. 
+At the moment, the library has a capacity scaling successive shortest path for minimum cost flow. This algorithm is not the fasted one in the area (see [this](https://github.com/jgrapht/jgrapht/pull/651#issuecomment-449967584) for comparison). The goal of this project is to implement ___one___ alternative which will gain the highest speed-up. This project includes code benchmarks.
 
-* The network simplex algorithm for minimum cost flow
-* The cost scaling algorithm for minimum cost flow
-* Improve the existing capacity scaling successive shortest path algorithm (see Ravindra K. Ahuja, Thomas L. Magnantl. James B. Orlin. Network Flows. Chapter 10: repeated capacity scaling algorithm and enhanced capacity scaling algorithm)
-* Check the performance improvement
+* The network simplex algorithm for minimum cost flow ([1], chapter 11)
+* The cost scaling algorithm for minimum cost flow ([1], chapter 10, section 3)
+* Improve the existing capacity scaling successive shortest path algorithm ([1], chapter 10, section 6)
+
+[1] - Ravindra K. Ahuja, Thomas L. Magnantl. James B. Orlin. Network Flows.
+
 
 #### Expected results
 
