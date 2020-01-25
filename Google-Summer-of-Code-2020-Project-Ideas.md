@@ -141,7 +141,7 @@ ___John Sichi___ (perfecthash@users.sourceforge.net) - JGraphT Project Administr
 
 ___Joris Kinable___ (https://github.com/jkinable) - JGraphtT Project Reviewer/Committer and Release Manager
 
-___Dimitrios Michail__ (https://github.com/d-michail) - JGraphT Project Reviewer/Committer
+___Dimitrios Michail___ (https://github.com/d-michail) - JGraphT Project Reviewer/Committer
 
 ___Timofey Chudakov___ (timofey.chudakov@gmail.com, https://www.linkedin.com/in/timofey-chudakov-02626712a/) - JGraphT Project Reviewer/Committer
 
