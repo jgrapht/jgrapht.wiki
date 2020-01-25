@@ -1,4 +1,4 @@
-This page contains project ideas for the GSoC 2020 program. As part of the efforts of adding highly optimized algorithms to the library, several projects are focused on implementing multithreaded and GPU-accelerated graph algorithms. We encourage students to look into these projects.
+This page contains project ideas for the GSoC 2020 program. As part of the efforts of adding highly optimized algorithms to the library, several projects are focused on implementing multithreaded and GPU-accelerated graph algorithms. We encourage students to look into these projects. 
 
 ## Project ideas
 
