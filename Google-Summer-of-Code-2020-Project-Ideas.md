@@ -75,8 +75,6 @@ Medium
 
 ----------
 
-## Regular project ideas
-
 ### Enhance support for network flows
 
 * Implement the network simplex algorithm for minimum cost flow
@@ -95,7 +93,9 @@ Linear programming and duality theory, ability to read and understand graph algo
 #### Skill level 
 
 Hard
+
 ----------
+
 ### Very Large Graph Algorithms
 Many conventional algorithms are simply too expensive to run on very large graphs (VLGs).  VLGs are frequently encountered in the context of social networks, communication networks, or computational biology. To resolve this, very fast heuristics, or approximation methods are needed. Some approximation algorithms rely on sampling small chunks of the graph (say k vertices at a time) and utilize statistical properties of the sampled areas. Deciding whether a large graph is 7-colorable, computing a vertex cover, or deciding whether a graph is planar are all very hard to accomplish. Some decision problems on large graphs can be expressed with an adjustable confidence interval, e.g. "with 99.95% certainty, this graph is bipartite". The level of confidence required directly affects the computational effort involved.
 A good starting point is this easy-to-read presentation: -
