@@ -11,8 +11,8 @@ For instance:
 java -cp jgrapht-demo-1.1.0.jar org.jgrapht.demo.CompleteGraphDemo
 ```
 If you want more control over the demos, e.g. you want to play around and make modifications, it is recommended that you first [download](https://github.com/jgrapht/jgrapht/releases) the source code of your desired version, or, alternatively, [download](https://github.com/jgrapht/jgrapht/archive/master.zip) the master branch. Next, follow the instructions for your specific IDE (skip the instructions pertaining the Java formatting rules and imports styles):
-* [[Intellij IDEA|How-to-setup-your-development-environment-for-JGraphT#developing-using-intellij-idea]]
-* [[Eclipse|How-to-setup-your-development-environment-for-JGraphT#developing-using-eclipse]]
-* [[Netbeans|How-to-setup-your-development-environment-for-JGraphT#developing-using-netbeans]]
+* [[Intellij IDEA|Dev-guide:-How-to-setup-your-development-environment-for-JGraphT#developing-using-intellij-idea]]
+* [[Eclipse|Dev-guide:-How-to-setup-your-development-environment-for-JGraphT#developing-using-eclipse]]
+* [[Netbeans|Dev-guide:-How-to-setup-your-development-environment-for-JGraphT#developing-using-netbeans]]
 
 For the full list of demos available, see [the demo package](https://github.com/jgrapht/jgrapht/tree/master/jgrapht-demo/src/main/java/org/jgrapht/demo).
