@@ -5,14 +5,14 @@ The command "mvn install" must run through with no errors and no warnings. We do
 The build is set up to turn on all lint warnings for all packages. Some code has explicit `@SuppressWarnings` annotations to disable the warnings for specific lines of code. If you are using Eclipse, verify that your changes do not cause any unsuppressed warnings for a full build. New code really shouldn't be adding any new warnings unless you are working on an existing class which was already failing lint, so try to avoid adding new SuppressWarnings annotations except where actually necessary.
 
 ## Unit Tests ##
-All code submitted needs to be accompanied by working JUnit tests. See [["Unit testing"|Unit-testing]] for details.
+All code submitted needs to be accompanied by working JUnit tests. See [["Unit testing"|Dev-guide:-Unit-testing]] for details.
 
 
 ## Javadoc and comments ##
-All classes and methods should be properly documented. See [["How to write documentation"|How-to-write-documentation]] for details.
+All classes and methods should be properly documented. See [["How to write documentation"|Dev-guide:-How-to-write-documentation]] for details.
 
 ## Coding and Style Conventions ##
-All classes must follow our standardized [[Coding and Style Conventions|Coding-and-Style-Conventions]]
+All classes must follow our standardized [[Coding and Style Conventions|Dev-guide:-Coding-and-Style-Conventions]]
 
 ## Deprecation policy ##
-JGraphT maintains a one-version-backwards compatibility. For details, see our [[Deprecation Policy|Deprecation-policy]]
+JGraphT maintains a one-version-backwards compatibility. For details, see our [[Deprecation Policy|Dev-guide:-Deprecation-policy]]
