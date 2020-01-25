@@ -10,7 +10,7 @@ The main objective of this project is to develop multithreaded algorithms such a
 
 Some material wrt parallel computing, algorithms, common synchronization techniques etc can be found here: http://www-users.cs.umn.edu/~karypis/parbook/
 
-___Note:___ this project can be separated into several disjoint parts as long as every part is a complete project on its own
+__Note:__ this project can be separated into several disjoint parts as long as every part is a complete project on its own
 
 #### Expected result
 Efficient multithreaded algorithms, necessary data structures and benchmark results for them
@@ -83,7 +83,7 @@ Medium
 
 ### Enhance support for network flows
 
-At the moment, the library has a capacity scaling successive shortest path for minimum cost flow. This algorithm is not the fasted one in the area (see [this](https://github.com/jgrapht/jgrapht/pull/651#issuecomment-449967584) for comparison). The goal of this project is to implement ___one___ alternative which will gain the highest speed-up. This project includes code benchmarks.
+At the moment, the library has a capacity scaling successive shortest path for minimum cost flow. This algorithm is not the fasted one in the area (see [this](https://github.com/jgrapht/jgrapht/pull/651#issuecomment-449967584) for comparison). The goal of this project is to implement __one__ alternative which will gain the highest speed-up. This project includes code benchmarks.
 
 * The network simplex algorithm for minimum cost flow ([1], chapter 11)
 * The cost scaling algorithm for minimum cost flow ([1], chapter 10, section 3)
@@ -137,12 +137,12 @@ _____
 
 ## GSoC Mentors
 
-___John Sichi___ (perfecthash@users.sourceforge.net) - JGraphT Project Administrator
+__John Sichi (perfecthash@users.sourceforge.net)__ - JGraphT Project Administrator
 
-___Joris Kinable___ (https://github.com/jkinable) - JGraphtT Project Reviewer/Committer and Release Manager
+__Joris Kinable ([profile](https://github.com/jkinable))__ - JGraphtT Project Reviewer/Committer and Release Manager
 
-___Dimitrios Michail___ (https://github.com/d-michail) - JGraphT Project Reviewer/Committer
+__Dimitrios Michail ([profile](https://github.com/d-michail))__ - JGraphT Project Reviewer/Committer
 
-___Timofey Chudakov___ (timofey.chudakov@gmail.com, https://www.linkedin.com/in/timofey-chudakov-02626712a/) - JGraphT Project Reviewer/Committer
+__Timofey Chudakov (timofey.chudakov@gmail.com | [profile](https://www.linkedin.com/in/timofey-chudakov-02626712a/))__ - JGraphT Project Reviewer/Committer
 
 
