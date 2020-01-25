@@ -143,6 +143,6 @@ __Joris Kinable ([profile](https://github.com/jkinable))__ - JGraphtT Project Re
 
 __Dimitrios Michail ([profile](https://github.com/d-michail))__ - JGraphT Project Reviewer/Committer
 
-__Timofey Chudakov (timofey.chudakov@gmail.com | [profile](https://www.linkedin.com/in/timofey-chudakov-02626712a/))__ - JGraphT Project Reviewer/Committer
+__Timofey Chudakov (timofey.chudakov@gmail.com | [profile](https://www.linkedin.com/in/timofey-chudakov-02626712a/))__ - Former GSoC Student, JGraphT Project Reviewer/Committer
 
 
