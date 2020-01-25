@@ -7,7 +7,6 @@
     * [HelloWorld](./Demos%3A-HelloWorld)
   * Dev guide
     * [Become a Contributor](./Dev-guide%3A-Become-a-Contributor)
-    * [Class Collaboration Patterns](./Dev-guide%3A-Class-Collaboration-Patterns)
     * [Coding and Style Conventions](./Dev-guide%3A-Coding-and-Style-Conventions)
     * [Contributor Guidelines](./Dev-guide%3A-Contributor-Guidelines)
     * [Deprecation policy](./Dev-guide%3A-Deprecation-policy)
@@ -26,17 +25,17 @@
     * [Google Summer of Code 2019](./GSoC%3A-Google-Summer-of-Code-2019)
     * [Google Summer of Code 2020 Project Ideas](./GSoC%3A-Google-Summer-of-Code-2020-Project-Ideas)
   * [LabeledEdges](./LabeledEdges)
-  * Misc
-    * [Projects Using JGraphT](./Misc%3A-Projects-Using-JGraphT)
-    * [Related Projects](./Misc%3A-Related-Projects)
-    * [Relicensing](./Misc%3A-Relicensing)
   * Users
+    * [Class Collaboration Patterns](./Users%3A-Class-Collaboration-Patterns)
     * [EqualsAndHashCode](./Users%3A-EqualsAndHashCode)
     * [Getting Support](./Users%3A-Getting-Support)
     * [How to cite JGraphT](./Users%3A-How-to-cite-JGraphT)
     * [How to use JGraphT as a dependency in your projects](./Users%3A-How-to-use-JGraphT-as-a-dependency-in-your-projects)
     * [MigrationTo0.7](./Users%3A-MigrationTo0.7)
     * [New project using Eclipse and Maven Archetypes](./Users%3A-New-project-using-Eclipse-and-Maven-Archetypes)
+    * [Projects Using JGraphT](./Users%3A-Projects-Using-JGraphT)
+    * [Related Projects](./Users%3A-Related-Projects)
+    * [Relicensing](./Users%3A-Relicensing)
     * [Running JGraphT demos](./Users%3A-Running-JGraphT-demos)
 
 
