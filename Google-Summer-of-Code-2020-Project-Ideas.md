@@ -23,7 +23,7 @@ Medium-Hard
 
 ### Support for GPU-accelerated algorithms
 
-The goal of this project to implement GPU-accelerated algorithms (BFS, single-source shortest path, all-pairs shortest paths, etc.) along with the necessary binding of the library to the GPU supporting packages (JCuda, etc.). The necessary part of this project is to test the performance of the implemented algorithms using modern GPUs and confirm the spead-up compared to the sequential versions.
+The goal of this project to implement GPU-accelerated algorithms (BFS, single-source shortest path, all-pairs shortest paths, etc.) along with the necessary binding of the library to the GPU supporting packages (JCuda, etc.). The necessary part of this project is to test the performance of the implemented algorithms using modern GPUs and confirm the speed-up compared to the sequential versions.
 
 Some useful information on the GPU-based graph algorithms can be found here:
 * https://www.usenix.org/system/files/atc19-liu-hang.pdf
