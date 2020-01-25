@@ -42,7 +42,7 @@ Hard
 
 ### Support for efficient multithreaded or GPU-based local search algorithms
 
-In some cases, it's reasonable to search look for suboptimal solution of NP-complete problems using heuristic approaches. Due to the exponential size of the solution space, sequential implementations don't utilize all computational capabilities of modern CPU's. The goal of this project is to implement efficient multithreaded local search algorithms. The main target is to achieve substantial speed-up compared to the sequential implementations. The possible algorithms options are:
+In some cases, it's reasonable to search look for suboptimal solution of NP-complete problems using heuristic approaches. Due to the exponential size of the solution space, sequential implementations aren't the best choice for large graphs. The goal of this project is to implement efficient multithreaded local search algorithms. The main target is to achieve substantial speed-up compared to the sequential implementations. The possible algorithms options are:
 * 2-opt or another type of heuristic for Traveling Salesman Problem
 * Local search algorithm for {maximum independent set}/{maximum clique} problem. The problem variant might be weighted.
 This project includes code benchmarks to confirm speed-up
