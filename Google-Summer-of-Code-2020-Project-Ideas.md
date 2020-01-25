@@ -1,6 +1,6 @@
 This page contains project ideas for the GSoC 2020 program. As part of the efforts of adding highly optimized algorithms to the library, several projects are focused on implementing multithreaded and GPU-accelerated graph algorithms. We encourage students to look into these projects.
 
-## Project Ideas
+## Project ideas
 
 ### Support for multithreaded algorithms
 
@@ -72,3 +72,26 @@ Java, JNI and bindings generation.
 #### Skill level 
 
 Medium
+
+----------
+
+## Regular project ideas
+
+### Enhance support for network flows
+
+* Implement the network simplex algorithm for minimum cost flow
+* Implement the cost scaling algorithm for minimum cost flow
+* Improve the existing capacity scaling successive shortest path algorithm (see Ravindra K. Ahuja, Thomas L. Magnantl. James B. Orlin. Network Flows. Chapter 10: repeated capacity scaling algorithm and enhanced capacity scaling algorithm)
+* Check the performance improvement
+
+#### Expected results
+
+Faster algorithms for the minimum cost flow problem
+
+#### Knowledge prerequisite
+
+Linear programming and duality theory, ability to read and understand graph algorithms from research papers.
+
+#### Skill level 
+
+Hard
