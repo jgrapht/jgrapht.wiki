@@ -2,6 +2,18 @@ This page contains project ideas for the GSoC 2020 program. As part of the effor
 
 The project's complexity varies depending on your background and skills. We encourage students to select the project they're most interested in. A possible choice is to propose your own project, see the last project for details. 
 
+## GSoC Mentors
+
+__John Sichi (perfecthash@users.sourceforge.net)__ - JGraphT Project Administrator
+
+__Joris Kinable ([profile](https://github.com/jkinable))__ - JGraphtT Project Reviewer/Committer and Release Manager
+
+__Dimitrios Michail ([profile](https://github.com/d-michail))__ - JGraphT Project Reviewer/Committer
+
+__Timofey Chudakov (timofey.chudakov@gmail.com | [profile](https://www.linkedin.com/in/timofey-chudakov-02626712a/))__ - Former GSoC Student, JGraphT Project Reviewer/Committer
+
+_____
+
 ## Project ideas
 
 ### Support for multithreaded algorithms
@@ -131,18 +143,7 @@ Medium/Hard
 -------- 
 
 ### Project `Open`
-Aside from the previously stated projects, we welcoming additional graph-theoretical projects. Open projects will be evaluated based on their relevance, scope, applicability and user interest. Note that new (algorithmic) projects must be based on well-established algorithms, or accepted papers in respected academic journals. 
+Aside from the previously stated projects, we welcoming additional graph-theoretical projects. Open projects will be evaluated based on their relevance, scope, applicability and user interest. Note that new (algorithmic) projects must be based on well-established algorithms or accepted papers in respected academic journals. 
 
-_____
-
-## GSoC Mentors
-
-__John Sichi (perfecthash@users.sourceforge.net)__ - JGraphT Project Administrator
-
-__Joris Kinable ([profile](https://github.com/jkinable))__ - JGraphtT Project Reviewer/Committer and Release Manager
-
-__Dimitrios Michail ([profile](https://github.com/d-michail))__ - JGraphT Project Reviewer/Committer
-
-__Timofey Chudakov (timofey.chudakov@gmail.com | [profile](https://www.linkedin.com/in/timofey-chudakov-02626712a/))__ - Former GSoC Student, JGraphT Project Reviewer/Committer
 
 
