@@ -2,10 +2,10 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
 
 #  User Pages 
 
-* [[How to use JGraphT in your projects|How-to-use-JGraphT-as-a-dependency-in-your-projects]]
-   * [[How to cite JGraphT|How-to-cite-JGraphT]]
-   * [[How are you using JGraphT|Projects-Using-JGraphT]]? Tell the world!
-   * [[Getting Support |Getting-Support]]
+* [[How to use JGraphT in your projects|Users:-How-to-use-JGraphT-as-a-dependency-in-your-projects]]
+   * [[How to cite JGraphT|Users:-How-to-cite-JGraphT]]
+   * [[How are you using JGraphT|Misc:-Projects-Using-JGraphT]]? Tell the world!
+   * [[Getting Support |Users:-Getting-Support]]
 * [Introduction to JGraphT (User guide)](http://jgrapht.org/guide/UserOverview)
 * [[Running JGraphT demo classes|Running-JGraphT-demos]]
 * JGraphT code FAQ and issues
