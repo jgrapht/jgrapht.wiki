@@ -12,20 +12,20 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
    * **Important**: Correct implementation of [[Equals and HashCode|Users:-EqualsAndHashCode]] for vertex/edge objects
    * [Visualization using JGraph](http://jgrapht.org/visualizations.html)
    * The philosophy behind the structure of JGraphT: [[Class Collaboration|Users:-Class-Collaboration-Patterns]]
-* [[Other graph libraries and related projects|Related-Projects]]
+* [[Other graph libraries and related projects|Users:-Related-Projects]]
 
 #  Developer Pages 
 
-* [[How to setup your development environment for JGraphT|How-to-setup-your-development-environment-for-JGraphT]]
-* [[Become a contributor|Become-a-Contributor]]
-* [[How to make your first (code) contribution|How-to-make-your-first-(code)-contribution]]
-  * [[Contributor Guidelines|Contributor-Guidelines]]
-  * [[Coding and Style Conventions|Coding-and-Style-Conventions]]
-  * [[How to write documentation|How-to-write-documentation]]
-  * [[How to add example code|How-to-add-example-code]]
-  * [[Unit testing|Unit-testing]]
-  * [[Deprecation Policy|Deprecation-Policy]]
-* [[Open tasks, projects and collaboration ideas|Open-tasks,-projects-and--collaboration-ideas]]
+* [[How to setup your development environment for JGraphT|Dev-guide:-How-to-setup-your-development-environment-for-JGraphT]]
+* [[Become a contributor|Dev-guide:-Become-a-Contributor]]
+* [[How to make your first (code) contribution|Dev-guide:-How-to-make-your-first-(code)-contribution]]
+  * [[Contributor Guidelines|Dev-guide:-Contributor-Guidelines]]
+  * [[Coding and Style Conventions|Dev-guide:-Coding-and-Style-Conventions]]
+  * [[How to write documentation|Dev-guide:-How-to-write-documentation]]
+  * [[How to add example code|Dev-guide:-How-to-add-example-code]]
+  * [[Unit testing|Dev-guide:-Unit-testing]]
+  * [[Deprecation Policy|Dev-guide:-Deprecation-Policy]]
+* [[Open tasks, projects and collaboration ideas|Dev-guide:-Open-tasks,-projects-and--collaboration-ideas]]
 
 # Infrastructure Pages
 
@@ -33,7 +33,7 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
 
 # Historical Pages
 
-* [[Google Summer of Code 2018 - Project Ideas|Google-Summer-Of-Code-2018]]
+* [[Google Summer of Code 2018 - Project Ideas|GSoC:-Google-Summer-Of-Code-2018]]
 * [[JGraphT Needs You|AdoptAHighway]]
-* [[Relicensing]]
-* [[MigrationTo0.7]]
+* [[Users:-Relicensing]]
+* [[Users:-MigrationTo0.7]]
