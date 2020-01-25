@@ -70,4 +70,4 @@ Although correct, the javadoc parser doesn't recognize the math block. In this c
 
 ## Example code
 
-Besides code/Javadoc comments, example code and tutorials can also be very helpful to users.  [[Learn more about how to contribute those.|How-to-add-example-code]]
+Besides code/Javadoc comments, example code and tutorials can also be very helpful to users.  [[Learn more about how to contribute those.|Dev-guide:-How-to-add-example-code]]
