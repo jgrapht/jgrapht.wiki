@@ -18,6 +18,7 @@
     * [Open tasks, projects and  collaboration ideas](./Dev-guide%3A-Open-tasks,-projects-and--collaboration-ideas)
     * [Unit testing](./Dev-guide%3A-Unit-testing)
     * [Website Deployment](./Dev-guide%3A-Website-Deployment)
+    * [Writing new wiki pages](./Dev-guide:-How-to-add-a-new-wiki-page)
   * GSoC
     * [2018 Warmup task](./GSoC%3A-2018-Warmup-task)
     * [Google Summer Of Code 2018](./GSoC%3A-Google-Summer-Of-Code-2018)
