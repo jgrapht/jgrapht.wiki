@@ -1,1 +1,0 @@
-This example has moved to https://jgrapht.org/guide/EX-LabeledEdges
