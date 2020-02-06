@@ -9,3 +9,6 @@ After these steps you have two options:
 
 * First option is to install [this utility program](https://github.com/adriantanasa/github-wiki-sidebar/wiki) to your desktop. After that, you have to clone the wiki repository (https://github.com/jgrapht/jgrapht.wiki.git) and run the utility program to regenerate the sidebar. Make sure you don't delete the JGraphT logo other wikis. To submit your changes, you have to push them to the wiki repository.
 * Second option is to add the wiki page manually to the sidebar by using the GitHub UI and editing the Markdown file (which defines the sidebar). 
+
+
+__Note:__ the approach of manually adding the link to the sidebar is currently preferable because of the redirect wiki pages. This redirect wiki pages are present in the wiki repository but aren't added to the sidebar.
