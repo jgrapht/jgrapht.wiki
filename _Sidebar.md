@@ -27,7 +27,6 @@
     * [Google Summer of Code 2019](./GSoC%3A-Google-Summer-of-Code-2019)
     * [Google Summer of Code 2020 Project Ideas](./GSoC%3A-Google-Summer-of-Code-2020-Project-Ideas)
     * [Google Summer of Code 2020](./GSoC%3A-Google-Summer-of-Code-2020)
-  * [LabeledEdges](./LabeledEdges)
   * Users
     * [Class Collaboration Patterns](./Users%3A-Class-Collaboration-Patterns)
     * [EqualsAndHashCode](./Users%3A-EqualsAndHashCode)
