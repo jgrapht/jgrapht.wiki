@@ -14,7 +14,7 @@ your Eclipse installation has Maven support. This is the default if you download
 
 3. Click on Add Remote Catalog button. 
 
-   Fill the catalog file as `http://repo1.maven.org/maven2/archetype-catalog.xml` and some custom description.
+   Fill the catalog file as `https://repo1.maven.org/maven2/archetype-catalog.xml` and some custom description.
 
    [[images/Fill-Archetype-URL-and-name.png|"Archetype Catalog URL"]]
 
