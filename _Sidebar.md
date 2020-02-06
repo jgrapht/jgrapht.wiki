@@ -1,6 +1,7 @@
 [![JGraphT](https://raw.githubusercontent.com/jgrapht/jgrapht/master/etc/logo/jgrapht-logo-transparent-cropped.png)](https://jgrapht.org)
 
   * [Home](./Home)
+  * [Adopt a highway](./AdoptAHighway.mediawiki)
   * Demos
     * [DependencyDemo](./Demos%3A-DependencyDemo)
     * [DirectedGraphDemo](./Demos%3A-DirectedGraphDemo)
