@@ -11,4 +11,4 @@ After these steps you have two options:
 * Second option is to add the wiki page manually to the sidebar by using the GitHub UI and editing the Markdown file (which defines the sidebar). 
 
 
-__Note:__ the approach of manually adding the link to the sidebar is currently preferable because of the redirect wiki pages. This redirect wiki pages are present in the wiki repository but aren't added to the sidebar.
+__Note:__ the approach of manually adding the link to the sidebar is currently preferable because of the redirect wiki pages. These redirect wiki pages are present in the wiki repository but aren't added to the sidebar. In the case you will regenerate the sidebar, they will be added and you'll need to remove them manually.
