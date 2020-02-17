@@ -44,6 +44,7 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 
 ### Shortest paths (org.jgrapht.alg.shortestpath)
    - Implement large scale routing algorithms
+      - __Note:__ a PR [#865](https://github.com/jgrapht/jgrapht/pull/865) has been submitted.
 
 ### Simple cycles (org.jgrapht.alg.cycle)
    - Add interface which returns cycles as list of edges or a GraphPath
@@ -51,6 +52,7 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 
 ### Minimum mean cycle
    - Add an efficient algorithm for finding minimum mean cycle in the directed weighted graph. Consider implementing one of the following algorithms: Karp's original algorithm, Hartman-Orlin algorithm or Howard's algorithm for minimum mean cycle.
+      - __Note:__ a PR [#862](https://github.com/jgrapht/jgrapht/pull/862) has been submitted. 
 
 ### Colorings (org.jgrapht.experimental.alg.color)
    - Consider implementing the improved backtracking algorithm by Brélaz. See the following [document](https://www.google.gr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=7&ved=0ahUKEwiF9J2HndDRAhWsNpoKHeedBRMQFggtMAY&url=https%3A%2F%2Fwww.mathematik.tu-clausthal.de%2Ffileadmin%2FAG-GraphentheorieKombinatorik%2Fpapers%2Fgca.ps&usg=AFQjCNFJjiuv1ZZsMo3V-ptpaJ_WtOtbyA&bvm=bv.144224172,d.bGs&cad=rja) for algorithmic details.
