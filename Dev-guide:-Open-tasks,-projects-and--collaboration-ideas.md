@@ -3,9 +3,6 @@ A detailed list of improvements/additions, that the JGraphT developers have alre
 identified, follows. The list is by no means exhaustive, feel free to enhance functionality in 
 some other area and submit a pull-request.
 
-## Wiki
-   - Create/generate a custom side bar for our wiki. Something like this would be nice: https://raw.githubusercontent.com/wiki/adriantanasa/github-wiki-sidebar/images/github-wiki-sidebar-generator.png
-
 ## Demos
    - Write visualization demo of various algorithms in action. For example, the 
      ability to single-step a shortest-path traversal.
