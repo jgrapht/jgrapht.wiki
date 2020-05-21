@@ -9,9 +9,17 @@ To cite JGraphT, use the following [reference](https://arxiv.org/abs/1904.08355)
 The bibtex entry for this is (don't forget to load the hyperref or url package in your latex preamble):
 ```
 @article{jgrapht,
-  title={JGraphT--A Java library for graph data structures and algorithms},
-  author={Michail, Dimitrios and Kinable, Joris and Naveh, Barak and Sichi, John V},
-  journal={arXiv preprint arXiv:1904.08355},
-  year={2019}
+title = {JGraphT—A Java Library for Graph Data Structures and Algorithms},
+author = {Michail, Dimitrios and Kinable, Joris and Naveh, Barak and Sichi, John V.},
+year = {2020},
+issue_date = {May 2020},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+volume = {46},
+number = {2},
+journal = {ACM Trans. Math. Softw.},
+month = may,
+articleno = {16},
+numpages = {29},
 }
 ```
