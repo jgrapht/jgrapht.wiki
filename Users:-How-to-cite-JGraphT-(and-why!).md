@@ -1,6 +1,6 @@
 If you use JGraphT in a book, paper, website, technical report, etc., please include a reference to JGraphT, and <a href="mailto:perfecthash@users.sf.net">
 e-mail</a> us the details of the publication, e.g. where is it published (provide a link to your publication). 
-This information provides us valuable insights as to how JGraphT is used, in what context, and which features are used. This information helps us steer the development of the library as it tells us which features are important to you!
+This information provides us valuable insights as to how JGraphT is used, in what context, and which features are used. This information helps us steer the development of the library as it tells us which features are important to you! Moreover, it increases visibility, which in turn increases the amount of users, developers, bug fixes and new features!
 
 To cite JGraphT, use the following [reference](https://doi.org/10.1145/3381449):
 
