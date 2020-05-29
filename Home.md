@@ -4,7 +4,7 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
 
 * [[How to use JGraphT in your projects|Users:-How-to-use-JGraphT-as-a-dependency-in-your-projects]]
    * [[How to cite JGraphT|Users:-How-to-cite-JGraphT]]
-   * [[How are you using JGraphT|Users:-Projects-Using-JGraphT]]? Tell the world!
+   * [[How are you using JGraphT|Users:-Projects-Using-JGraphT-(and-why!)]]? Tell the world!
    * [[Getting Support |Users:-Getting-Support]]
 * [Introduction to JGraphT (User guide)](http://jgrapht.org/guide/UserOverview)
 * [[Running JGraphT demo classes|Users:-Running-JGraphT-demos]]
