@@ -10,7 +10,7 @@ To **use** JGraphT as a dependency in your project, follow the instructions for 
 * [Eclipse](#developing-using-eclipse)
 * [Command Line](#command-line)
 
-Remember to [[cite|Users:-How-to-cite-JGraphT-(and-why!)]] JGraphT in your book, paper, website, technical report if your work relies on JGraphT. This helps us track how JGraphT is used, and acknowledges the work that many JGraphT developers have put into the project.
+Remember to [[cite|Users:-How-to-cite-JGraphT]] JGraphT in your book, paper, website, technical report if your work relies on JGraphT. This helps us track how JGraphT is used, and acknowledges the work that many JGraphT developers have put into the project.
 
 ---
 
