@@ -15,6 +15,7 @@ Here are some links to other pages and projects devoted to graph-theory-related 
 - [Lemon](http://lemon.cs.elte.hu/trac/lemon) C++
 - [GraphStream](http://graphstream-project.org/) Java library for the modeling and analysis of dynamic graphs.
 
+More information can be found [here](https://wiki.sagemath.org/graph_survey)
 
 Here are some links to other pages and projects devoted to graph visualization:
 
@@ -22,5 +23,4 @@ Here are some links to other pages and projects devoted to graph visualization:
 - [JGraph](http://www.jgraph.com/)
 - [Gephi](https://gephi.org)
 - [Big Faceless Graph Library](http://bfo.com/products/graph/)
-
-More information can be found [here](https://wiki.sagemath.org/graph_survey)
+- [jungrapht-visualization](https://github.com/tomnelson/jungrapht-visualization)
