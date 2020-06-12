@@ -20,7 +20,7 @@ More information can be found [here](https://wiki.sagemath.org/graph_survey)
 Here are some links to other pages and projects devoted to graph visualization:
 
 - [yFiles](http://www.yworks.com/en/products_yfiles_about.htm)
-- [JGraph](http://www.jgraph.com/)
+- [JGraphX](https://github.com/jgraph/jgraphx)
 - [Gephi](https://gephi.org)
 - [Big Faceless Graph Library](http://bfo.com/products/graph/)
 - [jungrapht-visualization](https://github.com/tomnelson/jungrapht-visualization)
