@@ -1,6 +1,6 @@
 ## Checkin Rules ##
 
-The command "mvn install" must run through with no errors and no warnings. We don't care whether the build seems to work from your IDE; mvn is the final criterion for a good checkin. This target will build all library code and tests, run through all tests, run javadoc, and build an archive. Unfortunately, there is no way to get the build to stop on warnings for javac and javadoc, so please scan the output carefully. (If you know of a way to fix this, please contribute a buildfile change.)
+The command "mvn install" must run through with no errors and no warnings. Regardless of whether the build seems to work from your IDE, mvn is the final criterion for a good checkin. This target will build all library code and tests, run through all tests, run javadoc, and build an archive. The build doesn't stop on javadoc warnings, so please scan the output carefully.
 
 The build is set up to turn on all lint warnings for all packages. Some code has explicit `@SuppressWarnings` annotations to disable the warnings for specific lines of code. If you are using Eclipse, verify that your changes do not cause any unsuppressed warnings for a full build. New code really shouldn't be adding any new warnings unless you are working on an existing class which was already failing lint, so try to avoid adding new SuppressWarnings annotations except where actually necessary.
 
