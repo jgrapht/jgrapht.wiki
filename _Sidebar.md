@@ -6,6 +6,7 @@
     * [DependencyDemo](./Demos%3A-DependencyDemo)
     * [DirectedGraphDemo](./Demos%3A-DirectedGraphDemo)
     * [HelloWorld](./Demos%3A-HelloWorld)
+    * [ShortestPathDemo](./Demos%3A-ShortestPathDemo)
   * Dev guide
     * [Become a Contributor](./Dev-guide%3A-Become-a-Contributor)
     * [Coding and Style Conventions](./Dev-guide%3A-Coding-and-Style-Conventions)
