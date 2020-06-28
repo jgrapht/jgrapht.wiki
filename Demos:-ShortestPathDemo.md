@@ -271,13 +271,13 @@ of source vertices (100) and a variable number of targets.
 
 ### Benchmark results for roadmap of Andorra
 
-![](./images/road_maps_get_path.png)
+![](./images/road_map_get_path.png)
 
-![](./images/road_maps_get_path_scaled.png)
+![](./images/road_map_get_path_scaled.png)
 
-![](./images/road_maps_get_weight.png)
+![](./images/road_map_get_weight.png)
 
-![](./images/road_maps_get_weight_scaled.png)
+![](./images/road_map_get_weight_scaled.png)
 
 ### Benchmark results of many-to-many algorithms for roadmap of Andorra
 
