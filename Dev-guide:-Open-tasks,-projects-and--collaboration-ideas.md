@@ -85,10 +85,6 @@ Implement exact and heuristic methods to find the largest clique in a graph. A s
    - add support for the [fully dymamic connectivity](https://en.wikipedia.org/wiki/Dynamic_connectivity#Fully_dynamic_connectivity) for acyclic and general graphs
    - attempt to unify these algorithms with a common interface
 
-### Max flow
-   - Implement Boykov-Kolmogorov max flow algorithm. See Vladimir Kolmogorov, “Graph Based Algorithms for Scene Reconstruction from Two or More Views”, PhD thesis, Cornell University, September 2003.and Yuri Boykov and Vladimir Kolmogorov, “An Experimental Comparison of Min-Cut/Max-Flow Algorithms for Energy Minimization in Vision”, IEEE Transactions on Pattern Analysis and Machine Intelligence, vol. 26, no. 9, pp. 1124-1137, Sept. 2004. DOI: [10.1109/TPAMI.2004.60](https://dx.doi.org/10.1109/TPAMI.2004.60)
-      - __Note:__ a PR [#959](https://github.com/jgrapht/jgrapht/pull/959) has been submitted.
-
 ### Graph Polynomials
 Add algorithms to compute a number of well-known [graph polynomials](https://en.wikipedia.org/wiki/Graph_polynomial). For this we need a new data structure to store and represent polynomials. This data structure needs to be compatible with other algorithmic packages. Consider using [Apache commons math](http://commons.apache.org/proper/commons-math/userguide/overview.html) and in particular the classes [PolynomialFunction](http://commons.apache.org/proper/commons-math/javadocs/api-3.6.1/org/apache/commons/math3/analysis/polynomials/PolynomialFunction.html). Need to check whether a Multivariate version of the PolynomialFunction exists.
    - Tutte Polynomial: https://en.wikipedia.org/wiki/Tutte_polynomial and Computing Tutte Polynomials. Gary Haggard, David J. Pearce and Gordon Royle. In ACM Transactions on Mathematical Software, Volume 37(3), article 24, 2010. Preprint: http://homepages.ecs.vuw.ac.nz/~djp/files/TOMS10.pdf
