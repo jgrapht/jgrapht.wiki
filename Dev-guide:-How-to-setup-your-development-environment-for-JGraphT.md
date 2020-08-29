@@ -41,9 +41,9 @@ When you use the **Run As/JUnit Test** menu option, by default Eclipse will run 
 
 ### Developing using IntelliJ IDEA ###
 
-These instructions are based on the 2016.3 version of IntelliJ IDEA.
+These instructions are based on the 2016.3 version of IntelliJ IDEA and beyond.
 
-- Select Import Project
+- Select Import Project, or alternatively, select `File | New | Project from Existing Sources`
 - Browse to jgrapht directory
 - Select the jgrapht root directory
 - In the Import Project dialog, 
