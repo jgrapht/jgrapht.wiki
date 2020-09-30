@@ -12,6 +12,7 @@ Here are some projects which use JGraphT (add yours here):
 - [GAMA](http://gama-platform.org) is a modeling and simulation development environment for building spatially explicit agent-based simulations.
 - [Jungrapht-visualization](https://github.com/tomnelson/jungrapht-visualization) is modernized [JUNG](http://jung.sourceforge.net/) visualization and sample code that uses JGraphT models and algorithms.
 - [Symja computer algebra language](https://github.com/axkr/symja_android_library) uses JGraphT to represent graphs and implemented [functions for graph algorithms](https://github.com/axkr/symja_android_library/blob/master/symja_android_library/doc/98-function-by-category.md#graph-theory).
+- [pgrServer](https://github.com/mbasa/pgrServer) uses JGraphT as its core graph engine for routing
 
 Maven Central allows you to [explore downstream projects](https://mvnrepository.com/artifact/org.jgrapht/jgrapht-core/usages).
 
