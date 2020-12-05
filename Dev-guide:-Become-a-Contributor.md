@@ -26,6 +26,8 @@ Project committers operate on a volunteer basis, and may have limited time to sp
 
 To get an idea of what a long process it can be (especially when a lot of issues are hashed out on the fly rather than up front), take a look at [this pull request](https://github.com/jgrapht/jgrapht/pull/503), which was eventually merged.
 
+And [this pull request](https://github.com/jgrapht/jgrapht/pull/1008) provides a good example of behavior to **avoid** during code review.
+
 ## Plan B
 
 If all goes well, your contribution will eventually be merged into the JGraphT codebase.  However, in some cases, this just won't happen.  Here are some typical reasons why:
