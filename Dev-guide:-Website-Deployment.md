@@ -14,7 +14,7 @@ These include:
 
 ### Website Target
 
-We use [Travis CI Deployment](https://docs.travis-ci.com/user/deployment/pages) support to update the website automatically after every successful commit on the master branch.  The deployment target is the [gh-pages branch](https://github.com/jgrapht/jgrapht/tree/gh-pages), from which the site is served via Jekyll.
+We use the [Github Pages Deployment](https://github.com/marketplace/actions/deploy-to-github-pages) action to update the website automatically after every successful commit on the master branch.  The deployment target is the [gh-pages branch](https://github.com/jgrapht/jgrapht/tree/gh-pages), from which the site is served via Jekyll.
 
 Note that site/doc updates should never be made directly on the gh-pages branch, since such changes will be overwritten and lost during the next automatic deployment.
 
@@ -64,15 +64,15 @@ Build JGraphT including SNAPSHOT Javadoc:
 
 Expand markdown and javadoc:
 
-    export TRAVIS_BUILD_DIR=/path/to/your/clone/of/jgrapht
-    cd ${TRAVIS_BUILD_DIR}
+    export JGRAPHT_BUILD_DIR=/path/to/your/clone/of/jgrapht
+    cd ${JGRAPHT_BUILD_DIR}
     etc/expandMarkdown.sh
     etc/downloadJavadoc.sh
     mv target/site/apidocs docs/javadoc-SNAPSHOT
 
 Run:
 
-    cd ${TRAVIS_BUILD_DIR}/docs
+    cd ${JGRAPHT_BUILD_DIR}/docs
     bundle exec jekyll serve
 
 Now you can browse your locally published site at http://localhost:4000
