@@ -4,7 +4,7 @@ The coding conventions for JGraphT are specified in `etc/eclipse-formatter-setti
 
 ## Style
 
-We use [checkstyle](https://github.com/checkstyle/checkstyle) to enforce a few basic rules such as the existence of proper documentation, no tab characters, etc. The checks are specified in `etc/jgrapht_checks.xml` and are executed automatically during the Travis build. To check locally that your contribution adheres to these rules, both commands
+We use [checkstyle](https://github.com/checkstyle/checkstyle) to enforce a few basic rules such as the existence of proper documentation, no tab characters, etc. The checks are specified in `etc/jgrapht_checks.xml` and are executed automatically during continuous integration via Github Actions. To check locally that your contribution adheres to these rules, both commands
 
 ```
 mvn checkstyle:check -P checkstyle
