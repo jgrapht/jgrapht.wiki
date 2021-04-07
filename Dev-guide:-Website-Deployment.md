@@ -64,15 +64,15 @@ Build JGraphT including SNAPSHOT Javadoc:
 
 Expand markdown and javadoc:
 
-    export JGRAPHT_BUILD_DIR=/path/to/your/clone/of/jgrapht
-    cd ${JGRAPHT_BUILD_DIR}
+    export GITHUB_WORKSPACE=/path/to/your/clone/of/jgrapht
+    cd ${GITHUB_WORKSPACE}
     etc/expandMarkdown.sh
     etc/downloadJavadoc.sh
     mv target/site/apidocs docs/javadoc-SNAPSHOT
 
 Run:
 
-    cd ${JGRAPHT_BUILD_DIR}/docs
+    cd ${GITHUB_WORKSPACE}/docs
     bundle exec jekyll serve
 
 Now you can browse your locally published site at http://localhost:4000
