@@ -42,6 +42,10 @@ See this [document](http://vlado.fmf.uni-lj.si/pub/networks/pajek/doc/draweps.ht
 
 ## Algorithms
 
+### Minimum cut in *directed* graphs
+   - Implement the algorithm by Hao and Orlin, A Faster Algorithm for Finding
+the Minimum Cut in a Directed Graph (1994). Note that this algorithm uses a modified version of the push-relabel algorithm by Goldberg and Tarjan (1988). JGraphT already contains an implementation of this push-relabel algorithm, so one should check whether this implementation can be re-used/extended/modified.
+
 ### Shortest paths (org.jgrapht.alg.shortestpath)
    - Implement large scale routing algorithms
       - __Note:__ a PR [#865](https://github.com/jgrapht/jgrapht/pull/865) has been submitted.
