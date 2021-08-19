@@ -105,6 +105,7 @@ Add algorithms to compute a number of well-known [graph polynomials](https://en.
    - Implement [Louvain Modularity](https://en.wikipedia.org/wiki/Louvain_Modularity)
    - Implement the [Girvan–Newman algorithm](https://en.wikipedia.org/wiki/Girvan%E2%80%93Newman_algorithm)
    - Consider adding alternative community detection algorithms: https://en.wikipedia.org/wiki/Community_structure
+   - Implement an algorithm to detect k-truss and max-truss in a graph. Note: several fast, scalable algorithms exist to solve this problem for large graphs.
 
 ### Decompositions
    - Implement [Modular Decomposition](https://en.wikipedia.org/wiki/Modular_decomposition)
