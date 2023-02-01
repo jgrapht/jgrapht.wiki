@@ -1,5 +1,3 @@
-[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
-
 This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) project. We encourage everyone in the JGraphT community to contribute to this wiki.
 
 #  User Pages 
