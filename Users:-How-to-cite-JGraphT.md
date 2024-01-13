@@ -7,7 +7,7 @@ To cite JGraphT, use the following [reference](https://doi.org/10.1145/3381449):
 > Dimitrios Michail, Joris Kinable, Barak Naveh, and John V. Sichi. 2020. JGraphT—A Java Library for Graph Data Structures and Algorithms. ACM Trans. Math. Softw. 46, 2, Article 16
 
 The bibtex entry for this is:
-```
+```bibtex
 @article{jgrapht,
 title = {JGraphT—A Java Library for Graph Data Structures and Algorithms},
 author = {Michail, Dimitrios and Kinable, Joris and Naveh, Barak and Sichi, John V.},
