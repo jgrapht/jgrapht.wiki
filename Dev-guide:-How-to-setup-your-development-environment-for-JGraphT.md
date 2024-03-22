@@ -3,21 +3,21 @@ This tutorial explains how to setup your development environment such that you c
 ## General Instructions ##
 
 1. Required software. The following software is required:
-    - recent version of [java SDK](http://www.oracle.com/technetwork/java/javase/downloads/)
-    - Some kind of IDE, e.g. [Intellij IDEA](https://www.jetbrains.com/idea/download/) or [Eclipse](https://www.eclipse.org/downloads/). We do not recommend using Netbeans due to its poor interoperability with Maven.
-    - [Apache Maven 3](https://maven.apache.org/download.cgi)
-    - [Git-scm](https://git-scm.com/download)
+   - JDK 11 or later. You can either use [Oracle JDK](https://www.oracle.com/java/technologies/downloads/) or [OpenJDK](https://adoptium.net/temurin/releases/).
+   - Some kind of IDE, e.g. [Intellij IDEA](https://www.jetbrains.com/idea/download/), [Eclipse](https://www.eclipse.org/downloads/), or [VS Code](https://code.visualstudio.com/). We do not recommend using Netbeans due to its poor interoperability with Maven.
+   - [Apache Maven 3](https://maven.apache.org/download.cgi)
+   - [Git-scm](https://git-scm.com/download)
 
 2. Since JGraphT is hosted on Github, it is essential that you learn the basics of Git version control system. Here's a nice visual [tutorial](https://learngitbranching.js.org/)
 
-3. Create a Github [account](https://github.com/), [fork](https://help.github.com/articles/fork-a-repo/) jgrapht to your own repository and make a local [clone](https://help.github.com/articles/cloning-a-repository/) of the forked repository. Don't forget to [star](https://help.github.com/articles/about-stars/) the JGraphT repository :).
+3. Create a GitHub [account](https://github.com/), [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) jgrapht to your own repository and make a local [clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) of the forked repository. Don't forget to [star](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars) the JGraphT repository :smile:.
 
-4. Before you start developing, create a new working [branch](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging). Keep your master branch clean and in [sync](https://help.github.com/articles/syncing-a-fork/) with the upstream master of jgrapht; do **NOT** make modifications to your master branch. You will thank me later for this advice!
+4. Before you start developing, create a new working [branch](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging). Keep your master branch clean and in [sync](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) with the upstream master of jgrapht; do **NOT** make modifications to your master branch. You will thank me later for this advice!
 
 5. Follow the instructions for your specific IDE:
-* [Eclipse](#developing-using-eclipse)
-* [Intellij IDEA](#developing-using-intellij-idea)
-* [Netbeans](#developing-using-netbeans)
+   * [Eclipse](#developing-using-eclipse)
+   * [Intellij IDEA](#developing-using-intellij-idea)
+   * [Netbeans](#developing-using-netbeans)
 ---
 
 ### Developing using Eclipse ###
