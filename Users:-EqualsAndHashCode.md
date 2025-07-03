@@ -74,7 +74,7 @@ This case is one of the pitfalls already associated with <code>DefaultWeightedEd
 So if you need graph equals to work correctly, then either your custom edge class should not override equals/hashCode, or else it should not subclass DefaultWeightedEdge.
 
 ### equals/hashCode for vertex/edge objects
-There are many articles available on the web (e.g. [http://www.ibm.com/developerworks/java/library/j-jtp05273.html](http://www.ibm.com/developerworks/java/library/j-jtp05273.html)) explaining the need to keep equals and hashCode methods consistent for each class, and other important rules such as avoiding the use of mutable classes as keys.
+There are many articles available on the web (e.g. [http://www.ibm.com/developerworks/java/library/j-jtp05273.html (archived)](https://web.archive.org/web/20080306053237/http://www.ibm.com/developerworks/java/library/j-jtp05273.html)) explaining the need to keep equals and hashCode methods consistent for each class, and other important rules such as avoiding the use of mutable classes as keys.
 
 This is especially important for any Vertex and Edge objects used with JGraphT since the default graph implementations rely on HashSet/HashMap for efficiently storing and accessing graph structures.
 
