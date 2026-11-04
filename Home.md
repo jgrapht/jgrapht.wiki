@@ -15,6 +15,8 @@ This is the top-level wiki page for the [JGraphT](http://www.jgrapht.org) projec
        * [Via jungrapht-visualization](https://github.com/tomnelson/jungrapht-visualization)
        * [Obsolete:  via web applet](http://jgrapht.org/visualizations.html)
    * The philosophy behind the structure of JGraphT: [[Class Collaboration|Users:-Class-Collaboration-Patterns]]
+* [Rust port of JGraphT](https://crates.io/crates/jgrapht)
+* [Python bindings for JGraphT](https://python-jgrapht.readthedocs.io)
 * [[Other graph libraries and related projects|Users:-Related-Projects]]
 
 #  Developer Pages 
